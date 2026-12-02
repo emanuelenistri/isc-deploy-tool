@@ -1,6 +1,5 @@
 # IDN Project Specific
 build/
-config/
 *.secrets.js
 *.target.js
 
