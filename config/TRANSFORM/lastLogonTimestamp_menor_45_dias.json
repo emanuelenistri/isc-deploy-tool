@@ -1,0 +1,8 @@
+{
+    "name": "lastLogonTimestamp_menor_45_dias",
+    "type": "static",
+    "attributes": {
+        "value": "133643044190000000"
+    },
+    "internal": false
+}

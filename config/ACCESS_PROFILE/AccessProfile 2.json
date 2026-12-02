@@ -1,0 +1,58 @@
+{
+    "name": "AccessProfile 2",
+    "description": "AccessProfile 2 CSV patch update 3",
+    "enabled": true,
+    "owner": {
+        "type": "IDENTITY",
+        "name": "cjoglar"
+    },
+    "source": {
+        "type": "SOURCE",
+        "name": "Active Directory LAB SIA"
+    },
+    "entitlements": [
+        {
+            "sourceName": "Active Directory LAB SIA",
+            "name": "Account Operators",
+            "value": "CN=Account Operators,CN=Builtin,DC=seri,DC=sailpointdemo,DC=com",
+            "attribute": "memberOf"
+        },
+        {
+            "sourceName": "Active Directory LAB SIA",
+            "name": "CompCommittee",
+            "value": "CN=CompCommittee,OU=Groups,OU=Demo,DC=seri,DC=sailpointdemo,DC=com",
+            "attribute": "memberOf"
+        }
+    ],
+    "requestable": true,
+    "accessRequestConfig": {
+        "commentsRequired": false,
+        "denialCommentsRequired": false,
+        "approvalSchemes": [
+            {
+                "approverType": "GOVERNANCE_GROUP",
+                "approverId": "BCC Group 1"
+            },
+            {
+                "approverType": "OWNER",
+                "approverId": null
+            }
+        ],
+        "reauthorizationRequired": false,
+        "requireEndDate": false,
+        "maxPermittedAccessDuration": null,
+        "formDefinitionId": null
+    },
+    "revocationRequestConfig": {
+        "approvalSchemes": [
+            {
+                "approverType": "OWNER",
+                "approverId": null
+            }
+        ]
+    },
+    "segments": [],
+    "provisioningCriteria": null,
+    "additionalOwners": [],
+    "privilegeLevel": null
+}

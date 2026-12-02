@@ -1,0 +1,27 @@
+{
+    "name": "Z hasCoreEntitlements Dani",
+    "type": "lookup",
+    "attributes": {
+        "input": {
+            "type": "firstValid",
+            "attributes": {
+                "values": [
+                    {
+                        "attributes": {
+                            "accountFilter": "entitlements",
+                            "attributeName": "givenName",
+                            "sourceName": "IdentityNow Admins"
+                        },
+                        "type": "accountAttribute"
+                    },
+                    "FALSE"
+                ]
+            }
+        },
+        "table": {
+            "FALSE": "FALSE",
+            "default": "TRUE"
+        }
+    },
+    "internal": false
+}

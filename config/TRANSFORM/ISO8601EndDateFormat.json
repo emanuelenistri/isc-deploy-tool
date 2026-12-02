@@ -1,0 +1,24 @@
+{
+    "name": "ISO8601EndDateFormat",
+    "type": "firstValid",
+    "attributes": {
+        "values": [
+            {
+                "attributes": {
+                    "attributeName": "endDate",
+                    "inputFormat": "MM/dd/yyyy",
+                    "outputFormat": "ISO8601",
+                    "sourceName": "Employee"
+                },
+                "type": "dateFormat"
+            },
+            {
+                "attributes": {
+                    "value": "2199-01-01T00:00:00.000Z"
+                },
+                "type": "static"
+            }
+        ]
+    },
+    "internal": false
+}

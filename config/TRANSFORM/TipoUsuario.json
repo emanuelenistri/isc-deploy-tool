@@ -1,0 +1,8 @@
+{
+    "name": "TipoUsuario",
+    "type": "static",
+    "attributes": {
+        "value": "E"
+    },
+    "internal": false
+}

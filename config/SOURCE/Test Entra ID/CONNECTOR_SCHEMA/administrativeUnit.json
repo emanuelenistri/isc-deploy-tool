@@ -1,0 +1,100 @@
+{
+    "nativeObjectType": "administrativeUnit",
+    "identityAttribute": "id",
+    "displayAttribute": "displayName",
+    "hierarchyAttribute": null,
+    "includePermissions": false,
+    "features": [],
+    "configuration": {},
+    "attributes": [
+        {
+            "name": "displayName",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": "The display name for the Administrative Unit",
+            "isMulti": false,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+        },
+        {
+            "name": "description",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": "Description of Administrative Unit",
+            "isMulti": false,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+        },
+        {
+            "name": "isMemberManagementRestricted",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": "Member Restricted Flag",
+            "isMulti": false,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+        },
+        {
+            "name": "id",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": "The unique identifier for the Administrative Units",
+            "isMulti": false,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+        },
+        {
+            "name": "membershipRule",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": "Membership Rule",
+            "isMulti": false,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+        },
+        {
+            "name": "membershipType",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": "Membership Type of Administrative Units",
+            "isMulti": false,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+        },
+        {
+            "name": "membershipRuleProcessingState",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": "Membership Rule Processing State",
+            "isMulti": false,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+        },
+        {
+            "name": "visibility",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": "Visibility",
+            "isMulti": false,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+        }
+    ],
+    "name": "administrativeUnit"
+}

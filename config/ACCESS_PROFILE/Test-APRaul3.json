@@ -1,0 +1,45 @@
+{
+    "name": "Test-APRaul3",
+    "description": "Prueba AP",
+    "enabled": true,
+    "owner": {
+        "type": "IDENTITY",
+        "name": "rcgalvez"
+    },
+    "source": {
+        "type": "SOURCE",
+        "name": "Active Directory LAB SIA"
+    },
+    "entitlements": [
+        {
+            "sourceName": "Active Directory LAB SIA",
+            "name": "$03T200-O163AANG0C2F",
+            "value": "CN=M3Ope0004M,OU=Groups,OU=PruebaPabloSync,DC=seri,DC=sailpointdemo,DC=com",
+            "attribute": "memberOf"
+        }
+    ],
+    "requestable": true,
+    "accessRequestConfig": {
+        "commentsRequired": null,
+        "denialCommentsRequired": null,
+        "approvalSchemes": [
+            {
+                "approverType": "GOVERNANCE_GROUP",
+                "approverId": "Test GG Raul"
+            }
+        ],
+        "reauthorizationRequired": false,
+        "requireEndDate": false,
+        "maxPermittedAccessDuration": null,
+        "formDefinitionId": null
+    },
+    "revocationRequestConfig": {
+        "approvalSchemes": []
+    },
+    "segments": [
+        "ab3ad559-c0c7-405e-a35a-fee0e99f5464"
+    ],
+    "provisioningCriteria": null,
+    "additionalOwners": [],
+    "privilegeLevel": null
+}

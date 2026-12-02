@@ -1,0 +1,35 @@
+{
+    "attributeAssignments": [
+        {
+            "complex": false,
+            "property": "email",
+            "operation": "EQ",
+            "value": "E-Mail",
+            "ignoreCase": false,
+            "matchMode": null,
+            "filterString": null,
+            "sequence": 1
+        },
+        {
+            "complex": false,
+            "property": "name",
+            "operation": "EQ",
+            "value": "User Name",
+            "ignoreCase": false,
+            "matchMode": null,
+            "filterString": null,
+            "sequence": 2
+        },
+        {
+            "complex": false,
+            "property": "displayName",
+            "operation": "EQ",
+            "value": "FullName",
+            "ignoreCase": false,
+            "matchMode": null,
+            "filterString": null,
+            "sequence": 3
+        }
+    ],
+    "name": "SAP LAB Account Correlation Config"
+}

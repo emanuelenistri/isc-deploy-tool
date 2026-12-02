@@ -1,0 +1,54 @@
+{
+    "name": "Test Access Profile",
+    "description": "Es una prueba",
+    "enabled": true,
+    "owner": {
+        "type": "IDENTITY",
+        "name": "dmedinay"
+    },
+    "source": {
+        "type": "SOURCE",
+        "name": "Active Directory LAB SIA"
+    },
+    "entitlements": [
+        {
+            "sourceName": "Active Directory LAB SIA",
+            "name": "$03T200-O163AANG0C2F",
+            "value": "CN=M3Ope0004M,OU=Groups,OU=PruebaPabloSync,DC=seri,DC=sailpointdemo,DC=com",
+            "attribute": "memberOf"
+        },
+        {
+            "sourceName": "Active Directory LAB SIA",
+            "name": "$06T200-E1OMILRNS4HR",
+            "value": "CN=C3Ope0013C,OU=Groups,OU=PruebaPabloSync,DC=seri,DC=sailpointdemo,DC=com",
+            "attribute": "memberOf"
+        }
+    ],
+    "requestable": true,
+    "accessRequestConfig": {
+        "commentsRequired": true,
+        "denialCommentsRequired": true,
+        "approvalSchemes": [
+            {
+                "approverType": "GOVERNANCE_GROUP",
+                "approverId": "Finance Approvers"
+            }
+        ],
+        "reauthorizationRequired": false,
+        "requireEndDate": false,
+        "maxPermittedAccessDuration": null,
+        "formDefinitionId": null
+    },
+    "revocationRequestConfig": {
+        "approvalSchemes": [
+            {
+                "approverType": "GOVERNANCE_GROUP",
+                "approverId": "Finance Approvers"
+            }
+        ]
+    },
+    "segments": [],
+    "provisioningCriteria": null,
+    "additionalOwners": [],
+    "privilegeLevel": null
+}

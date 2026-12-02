@@ -1,0 +1,51 @@
+{
+    "name": "SL-Form-SeleccionarUsuarioActivo",
+    "description": "Selección de usuarios activos de la fuente SL-Source-External",
+    "owner": {
+        "type": "IDENTITY",
+        "name": "dmedinay"
+    },
+    "formInput": [],
+    "formElements": [
+        {
+            "id": "1764663647000001",
+            "elementType": "SECTION",
+            "config": {
+                "alignment": "LEFT",
+                "description": "Seleccione el usuario activo que desea dar de baja.",
+                "formElements": [
+                    {
+                        "config": {
+                            "dataSource": {
+                                "config": {
+                                    "aggregationBucketField": "id",
+                                    "indices": [
+                                        "identities"
+                                    ],
+                                    "query": "@accounts(source.name:\"SL-Source-External\" AND attributes.fechaDeBaja:{now/d TO *])"
+                                },
+                                "dataSourceType": "SEARCH"
+                            },
+                            "description": "",
+                            "helpText": "Seleccione un usuario de SL cuya fecha de baja sea posterior al día de hoy.",
+                            "label": "Seleccionar usuario activo",
+                            "maximumSelection": 1,
+                            "placeholder": "Buscar usuario activo...",
+                            "requireSelection": true,
+                            "required": true
+                        },
+                        "elementType": "SELECT",
+                        "id": "1764663647000002",
+                        "key": "selectedUser",
+                        "validations": []
+                    }
+                ],
+                "label": "Selección de usuario activo",
+                "labelStyle": "h2",
+                "showLabel": true
+            },
+            "validations": []
+        }
+    ],
+    "formConditions": []
+}

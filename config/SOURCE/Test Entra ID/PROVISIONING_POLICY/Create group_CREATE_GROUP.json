@@ -1,0 +1,32 @@
+{
+    "subtypeId": null,
+    "name": "Create group",
+    "description": null,
+    "usageType": "CREATE_GROUP",
+    "fields": [
+        {
+            "name": "displayName",
+            "transform": null,
+            "attributes": {},
+            "isRequired": true,
+            "type": "string",
+            "isMultiValued": false
+        },
+        {
+            "name": "mailNickname",
+            "transform": null,
+            "attributes": {},
+            "isRequired": true,
+            "type": "string",
+            "isMultiValued": false
+        },
+        {
+            "name": "description",
+            "transform": null,
+            "attributes": {},
+            "isRequired": false,
+            "type": "string",
+            "isMultiValued": false
+        }
+    ]
+}

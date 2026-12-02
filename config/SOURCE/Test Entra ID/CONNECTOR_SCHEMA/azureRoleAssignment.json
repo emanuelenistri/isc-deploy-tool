@@ -1,0 +1,56 @@
+{
+    "nativeObjectType": "azureRoleAssignment",
+    "identityAttribute": "id",
+    "displayAttribute": "displayName",
+    "hierarchyAttribute": null,
+    "includePermissions": false,
+    "features": [],
+    "configuration": {},
+    "attributes": [
+        {
+            "name": "id",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": "Azure Role Assignment ID",
+            "isMulti": false,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+        },
+        {
+            "name": "displayName",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": "Display Name",
+            "isMulti": false,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+        },
+        {
+            "name": "resource",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": "Display name of the resource on which role can be assigned",
+            "isMulti": false,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+        },
+        {
+            "name": "roleName",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": "Display name of the role which can be assigned on resource",
+            "isMulti": false,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+        }
+    ],
+    "name": "azureRoleAssignment"
+}

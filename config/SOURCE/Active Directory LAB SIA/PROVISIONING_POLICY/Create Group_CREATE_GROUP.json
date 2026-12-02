@@ -1,0 +1,24 @@
+{
+    "subtypeId": null,
+    "name": "Create Group",
+    "description": null,
+    "usageType": "CREATE_GROUP",
+    "fields": [
+        {
+            "name": "distinguishedName",
+            "transform": null,
+            "attributes": {},
+            "isRequired": true,
+            "type": "string",
+            "isMultiValued": false
+        },
+        {
+            "name": "sAMAccountName",
+            "transform": null,
+            "attributes": {},
+            "isRequired": true,
+            "type": "string",
+            "isMultiValued": false
+        }
+    ]
+}

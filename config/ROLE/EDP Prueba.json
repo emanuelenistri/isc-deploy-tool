@@ -1,0 +1,52 @@
+{
+    "name": "EDP Prueba",
+    "description": "Prueba 2 Patch",
+    "owner": {
+        "type": "IDENTITY",
+        "name": "lmmartinez"
+    },
+    "entitlements": [],
+    "accessProfiles": [
+        {
+            "type": "ACCESS_PROFILE",
+            "name": "acceso_AD"
+        },
+        {
+            "type": "ACCESS_PROFILE",
+            "name": "Test AP"
+        }
+    ],
+    "membership": null,
+    "legacyMembershipInfo": null,
+    "enabled": false,
+    "requestable": false,
+    "accessRequestConfig": {
+        "commentsRequired": false,
+        "denialCommentsRequired": false,
+        "approvalSchemes": [
+            {
+                "approverType": "OWNER",
+                "approverId": null
+            },
+            {
+                "approverType": "MANAGER",
+                "approverId": null
+            }
+        ],
+        "reauthorizationRequired": false,
+        "requireEndDate": false,
+        "maxPermittedAccessDuration": null,
+        "formDefinitionId": null
+    },
+    "revocationRequestConfig": {
+        "approvalSchemes": []
+    },
+    "segments": [],
+    "dimensional": false,
+    "dimensionRefs": [],
+    "accessModelMetadata": {
+        "attributes": []
+    },
+    "additionalOwners": [],
+    "privilegeLevel": null
+}

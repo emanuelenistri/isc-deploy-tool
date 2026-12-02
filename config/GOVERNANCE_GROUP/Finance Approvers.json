@@ -1,0 +1,12 @@
+{
+    "description": "Finance stakeholders",
+    "owner": {
+        "displayName": "etribaldos etribaldos",
+        "emailAddress": "etribaldos@sia.es",
+        "type": "IDENTITY",
+        "name": "etribaldos"
+    },
+    "memberCount": 2,
+    "connectionCount": 1,
+    "name": "Finance Approvers"
+}

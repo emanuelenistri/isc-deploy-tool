@@ -1,0 +1,456 @@
+{
+    "name": "SL-Form-ApproveUserCreation",
+    "description": "Formulario para aprobacion del manager en creacion de cuentas para el workflow: SL-Workflow-CreateUserViaForm2",
+    "owner": {
+        "type": "IDENTITY",
+        "name": "dmedinay"
+    },
+    "formInput": [
+        {
+            "id": "userId",
+            "type": "STRING",
+            "label": "User Id",
+            "description": ""
+        },
+        {
+            "id": "firstName",
+            "type": "STRING",
+            "label": "First Name",
+            "description": ""
+        },
+        {
+            "id": "lastName",
+            "type": "STRING",
+            "label": "Last Name",
+            "description": ""
+        },
+        {
+            "id": "email",
+            "type": "STRING",
+            "label": "Email",
+            "description": ""
+        },
+        {
+            "id": "nifNie",
+            "type": "STRING",
+            "label": "NIF NIE",
+            "description": ""
+        },
+        {
+            "id": "managerName",
+            "type": "STRING",
+            "label": "Manager Name",
+            "description": ""
+        }
+    ],
+    "formElements": [
+        {
+            "id": "592416364359",
+            "elementType": "SECTION",
+            "config": {
+                "alignment": "LEFT",
+                "description": "Review the information of the new SL user before approving the account creation.",
+                "formElements": [
+                    {
+                        "config": {
+                            "columnCount": 2,
+                            "columns": [
+                                [
+                                    {
+                                        "config": {
+                                            "default": "",
+                                            "description": "",
+                                            "helpText": "",
+                                            "label": "User ID",
+                                            "placeholder": "",
+                                            "required": false
+                                        },
+                                        "elementType": "TEXT",
+                                        "id": "730373772073",
+                                        "key": "userId",
+                                        "validations": []
+                                    }
+                                ],
+                                [
+                                    {
+                                        "config": {
+                                            "default": "",
+                                            "description": "",
+                                            "helpText": "",
+                                            "label": "Manager",
+                                            "placeholder": "",
+                                            "required": false
+                                        },
+                                        "elementType": "TEXT",
+                                        "id": "1082201321893",
+                                        "key": "managerName",
+                                        "validations": []
+                                    }
+                                ]
+                            ],
+                            "description": "",
+                            "label": "Column Set",
+                            "labelStyle": "h5",
+                            "showLabel": false
+                        },
+                        "elementType": "COLUMN_SET",
+                        "id": "819247799062",
+                        "key": "",
+                        "validations": []
+                    },
+                    {
+                        "config": {
+                            "columnCount": 2,
+                            "columns": [
+                                [
+                                    {
+                                        "config": {
+                                            "default": "",
+                                            "description": "",
+                                            "helpText": "",
+                                            "label": "First Name",
+                                            "placeholder": "",
+                                            "required": false
+                                        },
+                                        "elementType": "TEXT",
+                                        "id": "856571406675",
+                                        "key": "firstName",
+                                        "validations": []
+                                    }
+                                ],
+                                [
+                                    {
+                                        "config": {
+                                            "default": "",
+                                            "description": "",
+                                            "helpText": "",
+                                            "label": "Last Name",
+                                            "placeholder": "",
+                                            "required": false
+                                        },
+                                        "elementType": "TEXT",
+                                        "id": "1309497961428",
+                                        "key": "lastName",
+                                        "validations": []
+                                    }
+                                ]
+                            ],
+                            "description": "",
+                            "label": "Column Set",
+                            "labelStyle": "h5",
+                            "showLabel": false
+                        },
+                        "elementType": "COLUMN_SET",
+                        "id": "424803395431",
+                        "key": "",
+                        "validations": []
+                    },
+                    {
+                        "config": {
+                            "columnCount": 2,
+                            "columns": [
+                                [
+                                    {
+                                        "config": {
+                                            "default": "",
+                                            "description": "",
+                                            "helpText": "",
+                                            "label": "Email Field",
+                                            "placeholder": "",
+                                            "required": false
+                                        },
+                                        "elementType": "EMAIL",
+                                        "id": "1283023686952",
+                                        "key": "emailField",
+                                        "validations": [
+                                            {
+                                                "validationType": "EMAIL"
+                                            }
+                                        ]
+                                    }
+                                ],
+                                [
+                                    {
+                                        "config": {
+                                            "default": "",
+                                            "description": "",
+                                            "helpText": "",
+                                            "label": "NIF/NIE",
+                                            "placeholder": "",
+                                            "required": false
+                                        },
+                                        "elementType": "TEXT",
+                                        "id": "91165256905",
+                                        "key": "nifNie",
+                                        "validations": [
+                                            {
+                                                "config": {
+                                                    "min": 9
+                                                },
+                                                "validationType": "MIN_LENGTH"
+                                            },
+                                            {
+                                                "config": {
+                                                    "max": 9
+                                                },
+                                                "validationType": "MAX_LENGTH"
+                                            },
+                                            {
+                                                "config": {
+                                                    "message": "Invalid format. Enter a valid DNI or NIE.",
+                                                    "regex": "^([0-9]{8}|[XYZ][0-9]{7})[TRWAGMYFPDXBNJZSQVHLCKE]$"
+                                                },
+                                                "validationType": "REGEX"
+                                            }
+                                        ]
+                                    }
+                                ]
+                            ],
+                            "description": "",
+                            "label": "Column Set",
+                            "labelStyle": "h5",
+                            "showLabel": false
+                        },
+                        "elementType": "COLUMN_SET",
+                        "id": "1538457563504",
+                        "key": "",
+                        "validations": []
+                    }
+                ],
+                "label": "Review user Information",
+                "labelStyle": "h2",
+                "showLabel": true
+            },
+            "validations": []
+        },
+        {
+            "id": "33876615060",
+            "elementType": "SECTION",
+            "config": {
+                "alignment": "LEFT",
+                "description": "Review the user information and approve or reject the account creation request.",
+                "formElements": [
+                    {
+                        "config": {
+                            "dataSource": {
+                                "config": {
+                                    "options": [
+                                        {
+                                            "label": "APPROVED",
+                                            "sublabel": "",
+                                            "value": "APPROVED"
+                                        },
+                                        {
+                                            "label": "REJECTED",
+                                            "sublabel": "",
+                                            "value": "REJECTED"
+                                        }
+                                    ]
+                                },
+                                "dataSourceType": "STATIC"
+                            },
+                            "forceSelect": true,
+                            "helpText": "Approve or reject the new user creation request.",
+                            "label": "Approval Decision",
+                            "maximum": 1,
+                            "placeholder": "Select your decision",
+                            "required": false
+                        },
+                        "elementType": "SELECT",
+                        "id": "644924206475",
+                        "key": "decision",
+                        "validations": [
+                            {
+                                "validationType": "DATA_SOURCE"
+                            }
+                        ]
+                    },
+                    {
+                        "config": {
+                            "default": "",
+                            "description": "",
+                            "helpText": "Provide additional information about your decision.",
+                            "label": "Comments",
+                            "placeholder": "Enter your comments...",
+                            "required": false,
+                            "resize": false,
+                            "rows": 2
+                        },
+                        "elementType": "TEXTAREA",
+                        "id": "687269463578",
+                        "key": "comments",
+                        "validations": []
+                    }
+                ],
+                "label": "Manager Approval",
+                "labelStyle": "h2",
+                "showLabel": true
+            },
+            "validations": []
+        }
+    ],
+    "formConditions": [
+        {
+            "ruleOperator": "AND",
+            "rules": [
+                {
+                    "sourceType": "INPUT",
+                    "source": "userId",
+                    "operator": "NOT_EM",
+                    "valueType": "STRING",
+                    "value": ""
+                }
+            ],
+            "effects": [
+                {
+                    "config": {
+                        "defaultValueLabel": "userId",
+                        "element": "730373772073"
+                    },
+                    "effectType": "SET_DEFAULT_VALUE"
+                },
+                {
+                    "config": {
+                        "element": "730373772073"
+                    },
+                    "effectType": "DISABLE"
+                }
+            ]
+        },
+        {
+            "ruleOperator": "AND",
+            "rules": [
+                {
+                    "sourceType": "INPUT",
+                    "source": "firstName",
+                    "operator": "NOT_EM",
+                    "valueType": "STRING",
+                    "value": ""
+                }
+            ],
+            "effects": [
+                {
+                    "config": {
+                        "defaultValueLabel": "firstName",
+                        "element": "856571406675"
+                    },
+                    "effectType": "SET_DEFAULT_VALUE"
+                },
+                {
+                    "config": {
+                        "element": "856571406675"
+                    },
+                    "effectType": "DISABLE"
+                }
+            ]
+        },
+        {
+            "ruleOperator": "AND",
+            "rules": [
+                {
+                    "sourceType": "INPUT",
+                    "source": "lastName",
+                    "operator": "NOT_EM",
+                    "valueType": "STRING",
+                    "value": ""
+                }
+            ],
+            "effects": [
+                {
+                    "config": {
+                        "defaultValueLabel": "lastName",
+                        "element": "1309497961428"
+                    },
+                    "effectType": "SET_DEFAULT_VALUE"
+                },
+                {
+                    "config": {
+                        "element": "1309497961428"
+                    },
+                    "effectType": "DISABLE"
+                }
+            ]
+        },
+        {
+            "ruleOperator": "AND",
+            "rules": [
+                {
+                    "sourceType": "INPUT",
+                    "source": "email",
+                    "operator": "NOT_EM",
+                    "valueType": "STRING",
+                    "value": ""
+                }
+            ],
+            "effects": [
+                {
+                    "config": {
+                        "defaultValueLabel": "email",
+                        "element": "1283023686952"
+                    },
+                    "effectType": "SET_DEFAULT_VALUE"
+                },
+                {
+                    "config": {
+                        "element": "1283023686952"
+                    },
+                    "effectType": "DISABLE"
+                }
+            ]
+        },
+        {
+            "ruleOperator": "AND",
+            "rules": [
+                {
+                    "sourceType": "INPUT",
+                    "source": "nifNie",
+                    "operator": "NOT_EM",
+                    "valueType": "STRING",
+                    "value": ""
+                }
+            ],
+            "effects": [
+                {
+                    "config": {
+                        "defaultValueLabel": "nifNie",
+                        "element": "91165256905"
+                    },
+                    "effectType": "SET_DEFAULT_VALUE"
+                },
+                {
+                    "config": {
+                        "element": "91165256905"
+                    },
+                    "effectType": "DISABLE"
+                }
+            ]
+        },
+        {
+            "ruleOperator": "AND",
+            "rules": [
+                {
+                    "sourceType": "INPUT",
+                    "source": "managerName",
+                    "operator": "NOT_EM",
+                    "valueType": "STRING",
+                    "value": ""
+                }
+            ],
+            "effects": [
+                {
+                    "config": {
+                        "defaultValueLabel": "managerName",
+                        "element": "1082201321893"
+                    },
+                    "effectType": "SET_DEFAULT_VALUE"
+                },
+                {
+                    "config": {
+                        "element": "1082201321893"
+                    },
+                    "effectType": "DISABLE"
+                }
+            ]
+        }
+    ]
+}

@@ -1,0 +1,12 @@
+{
+    "description": "Prueba",
+    "owner": {
+        "displayName": "cjoglar cjoglar",
+        "emailAddress": "cjoglar@sia.es",
+        "type": "IDENTITY",
+        "name": "cjoglar"
+    },
+    "memberCount": 2,
+    "connectionCount": 0,
+    "name": "Test CJP"
+}

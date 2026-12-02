@@ -1,0 +1,492 @@
+{
+    "name": "SL-Form-ModifyUser",
+    "description": "Form to modify existing SL user information.",
+    "owner": {
+        "type": "IDENTITY",
+        "name": "dmedinay"
+    },
+    "formInput": [
+        {
+            "id": "userId",
+            "type": "STRING",
+            "label": "User  ID",
+            "description": "Current user identifier"
+        },
+        {
+            "id": "nombre",
+            "type": "STRING",
+            "label": "Nombre",
+            "description": "Current first name"
+        },
+        {
+            "id": "apellido",
+            "type": "STRING",
+            "label": "Apellido",
+            "description": "Current last name"
+        },
+        {
+            "id": "correo",
+            "type": "STRING",
+            "label": "Correo",
+            "description": "Current email"
+        },
+        {
+            "id": "nif",
+            "type": "STRING",
+            "label": "NIF",
+            "description": "Current NIF/NIE"
+        },
+        {
+            "id": "curentManager",
+            "type": "STRING",
+            "label": "Curent Manager",
+            "description": "Current manager name"
+        },
+        {
+            "id": "fechaDeInicio",
+            "type": "STRING",
+            "label": "Fecha de inicio",
+            "description": "Fecha de incorporación"
+        },
+        {
+            "id": "fechaDeBaja",
+            "type": "STRING",
+            "label": "Fecha de baja",
+            "description": "Fecha de finalización"
+        }
+    ],
+    "formElements": [
+        {
+            "id": "592416364359",
+            "elementType": "SECTION",
+            "config": {
+                "alignment": "LEFT",
+                "description": "Review and update the existing SL user information.",
+                "formElements": [
+                    {
+                        "config": {
+                            "columnCount": 2,
+                            "columns": [
+                                [
+                                    {
+                                        "config": {
+                                            "default": "",
+                                            "description": "",
+                                            "helpText": "Current user identifier",
+                                            "label": "User ID",
+                                            "placeholder": "",
+                                            "required": false
+                                        },
+                                        "elementType": "TEXT",
+                                        "id": "730373772073",
+                                        "key": "userId",
+                                        "validations": []
+                                    }
+                                ],
+                                [
+                                    {
+                                        "config": {
+                                            "default": "",
+                                            "description": "",
+                                            "helpText": "Modify the email address if necessary",
+                                            "label": "Email Field",
+                                            "placeholder": "",
+                                            "required": false
+                                        },
+                                        "elementType": "EMAIL",
+                                        "id": "1283023686952",
+                                        "key": "correo",
+                                        "validations": [
+                                            {
+                                                "validationType": "EMAIL"
+                                            }
+                                        ]
+                                    }
+                                ]
+                            ],
+                            "description": "",
+                            "label": "Column Set",
+                            "labelStyle": "h5",
+                            "showLabel": false
+                        },
+                        "elementType": "COLUMN_SET",
+                        "id": "819247799062",
+                        "key": "",
+                        "validations": []
+                    },
+                    {
+                        "config": {
+                            "columnCount": 2,
+                            "columns": [
+                                [
+                                    {
+                                        "config": {
+                                            "default": "",
+                                            "description": "",
+                                            "helpText": "Modify the first name if necessary",
+                                            "label": "First Name",
+                                            "placeholder": "",
+                                            "required": false
+                                        },
+                                        "elementType": "TEXT",
+                                        "id": "856571406675",
+                                        "key": "nombre",
+                                        "validations": []
+                                    }
+                                ],
+                                [
+                                    {
+                                        "config": {
+                                            "default": "",
+                                            "description": "",
+                                            "helpText": "Modify the last name if necessary",
+                                            "label": "Last Name",
+                                            "placeholder": "",
+                                            "required": false
+                                        },
+                                        "elementType": "TEXT",
+                                        "id": "1309497961428",
+                                        "key": "apellido",
+                                        "validations": []
+                                    }
+                                ]
+                            ],
+                            "description": "",
+                            "label": "Column Set",
+                            "labelStyle": "h5",
+                            "showLabel": false
+                        },
+                        "elementType": "COLUMN_SET",
+                        "id": "424803395431",
+                        "key": "",
+                        "validations": []
+                    },
+                    {
+                        "config": {
+                            "columnCount": 2,
+                            "columns": [
+                                [
+                                    {
+                                        "config": {
+                                            "default": "",
+                                            "description": "",
+                                            "helpText": "Current manager of the selected user",
+                                            "label": "Current Manager",
+                                            "placeholder": "",
+                                            "required": false
+                                        },
+                                        "elementType": "TEXT",
+                                        "id": "1311678080371",
+                                        "key": "currentManager",
+                                        "validations": []
+                                    }
+                                ],
+                                [
+                                    {
+                                        "config": {
+                                            "dataSource": {
+                                                "config": {
+                                                    "objectType": "IDENTITY"
+                                                },
+                                                "dataSourceType": "INTERNAL"
+                                            },
+                                            "forceSelect": true,
+                                            "helpText": "Leave empty to keep the current manager.",
+                                            "label": "New Manager",
+                                            "maximum": 1,
+                                            "placeholder": "Select a new manager",
+                                            "required": false
+                                        },
+                                        "elementType": "SELECT",
+                                        "id": "249373906755",
+                                        "key": "newManager",
+                                        "validations": [
+                                            {
+                                                "validationType": "DATA_SOURCE"
+                                            }
+                                        ]
+                                    }
+                                ]
+                            ],
+                            "description": "",
+                            "label": "Column Set",
+                            "labelStyle": "h5",
+                            "showLabel": false
+                        },
+                        "elementType": "COLUMN_SET",
+                        "id": "1538457563504",
+                        "key": "",
+                        "validations": []
+                    },
+                    {
+                        "config": {
+                            "columnCount": 2,
+                            "columns": [
+                                [
+                                    {
+                                        "config": {
+                                            "default": "",
+                                            "description": "",
+                                            "helpText": "modifica la fecha de icorporación",
+                                            "label": "Fecha de inicio",
+                                            "placeholder": "DD-MM-YYYY",
+                                            "required": false
+                                        },
+                                        "elementType": "TEXT",
+                                        "id": "966704004827",
+                                        "key": "fechaDeInicio",
+                                        "validations": []
+                                    }
+                                ],
+                                [
+                                    {
+                                        "config": {
+                                            "default": "",
+                                            "description": "",
+                                            "helpText": "Modifica la fecha de finalización",
+                                            "label": "Fecha de baja",
+                                            "placeholder": "DD-MM-YYYY",
+                                            "required": false
+                                        },
+                                        "elementType": "TEXT",
+                                        "id": "999377726719",
+                                        "key": "fechaDeBaja",
+                                        "validations": []
+                                    }
+                                ]
+                            ],
+                            "description": "",
+                            "label": "Column Set",
+                            "labelStyle": "h5",
+                            "showLabel": true
+                        },
+                        "elementType": "COLUMN_SET",
+                        "id": "1062635266486",
+                        "key": "",
+                        "validations": []
+                    },
+                    {
+                        "config": {
+                            "default": "",
+                            "description": "",
+                            "helpText": "Modify the NIF/NIE if necessary. Use uppercase letters",
+                            "label": "NIF/NIE",
+                            "placeholder": "",
+                            "required": false
+                        },
+                        "elementType": "TEXT",
+                        "id": "91165256905",
+                        "key": "NIF",
+                        "validations": [
+                            {
+                                "config": {
+                                    "min": 9
+                                },
+                                "validationType": "MIN_LENGTH"
+                            },
+                            {
+                                "config": {
+                                    "max": 9
+                                },
+                                "validationType": "MAX_LENGTH"
+                            },
+                            {
+                                "config": {
+                                    "message": "Invalid format. Enter a valid DNI or NIE.",
+                                    "regex": "^([0-9]{8}|[XYZ][0-9]{7})[TRWAGMYFPDXBNJZSQVHLCKE]$"
+                                },
+                                "validationType": "REGEX"
+                            }
+                        ]
+                    }
+                ],
+                "label": "Modify User Information",
+                "labelStyle": "h2",
+                "showLabel": true
+            },
+            "validations": []
+        }
+    ],
+    "formConditions": [
+        {
+            "ruleOperator": "AND",
+            "rules": [
+                {
+                    "sourceType": "INPUT",
+                    "source": "userId",
+                    "operator": "NOT_EM",
+                    "valueType": "STRING",
+                    "value": ""
+                }
+            ],
+            "effects": [
+                {
+                    "config": {
+                        "defaultValueLabel": "userId",
+                        "element": "730373772073"
+                    },
+                    "effectType": "SET_DEFAULT_VALUE"
+                },
+                {
+                    "config": {
+                        "element": "730373772073"
+                    },
+                    "effectType": "DISABLE"
+                }
+            ]
+        },
+        {
+            "ruleOperator": "AND",
+            "rules": [
+                {
+                    "sourceType": "INPUT",
+                    "source": "nombre",
+                    "operator": "NOT_EM",
+                    "valueType": "STRING",
+                    "value": ""
+                }
+            ],
+            "effects": [
+                {
+                    "config": {
+                        "defaultValueLabel": "nombre",
+                        "element": "856571406675"
+                    },
+                    "effectType": "SET_DEFAULT_VALUE"
+                }
+            ]
+        },
+        {
+            "ruleOperator": "AND",
+            "rules": [
+                {
+                    "sourceType": "INPUT",
+                    "source": "apellido",
+                    "operator": "NOT_EM",
+                    "valueType": "STRING",
+                    "value": ""
+                }
+            ],
+            "effects": [
+                {
+                    "config": {
+                        "defaultValueLabel": "apellido",
+                        "element": "1309497961428"
+                    },
+                    "effectType": "SET_DEFAULT_VALUE"
+                }
+            ]
+        },
+        {
+            "ruleOperator": "AND",
+            "rules": [
+                {
+                    "sourceType": "INPUT",
+                    "source": "correo",
+                    "operator": "NOT_EM",
+                    "valueType": "STRING",
+                    "value": ""
+                }
+            ],
+            "effects": [
+                {
+                    "config": {
+                        "defaultValueLabel": "correo",
+                        "element": "1283023686952"
+                    },
+                    "effectType": "SET_DEFAULT_VALUE"
+                }
+            ]
+        },
+        {
+            "ruleOperator": "AND",
+            "rules": [
+                {
+                    "sourceType": "INPUT",
+                    "source": "nif",
+                    "operator": "NOT_EM",
+                    "valueType": "STRING",
+                    "value": ""
+                }
+            ],
+            "effects": [
+                {
+                    "config": {
+                        "defaultValueLabel": "nif",
+                        "element": "91165256905"
+                    },
+                    "effectType": "SET_DEFAULT_VALUE"
+                }
+            ]
+        },
+        {
+            "ruleOperator": "AND",
+            "rules": [
+                {
+                    "sourceType": "INPUT",
+                    "source": "curentManager",
+                    "operator": "NOT_EM",
+                    "valueType": "STRING",
+                    "value": ""
+                }
+            ],
+            "effects": [
+                {
+                    "config": {
+                        "defaultValueLabel": "curentManager",
+                        "element": "1311678080371"
+                    },
+                    "effectType": "SET_DEFAULT_VALUE"
+                },
+                {
+                    "config": {
+                        "element": "1311678080371"
+                    },
+                    "effectType": "DISABLE"
+                }
+            ]
+        },
+        {
+            "ruleOperator": "AND",
+            "rules": [
+                {
+                    "sourceType": "INPUT",
+                    "source": "fechaDeInicio",
+                    "operator": "NOT_EM",
+                    "valueType": "STRING",
+                    "value": ""
+                }
+            ],
+            "effects": [
+                {
+                    "config": {
+                        "defaultValueLabel": "fechaDeInicio",
+                        "element": "966704004827"
+                    },
+                    "effectType": "SET_DEFAULT_VALUE"
+                }
+            ]
+        },
+        {
+            "ruleOperator": "AND",
+            "rules": [
+                {
+                    "sourceType": "INPUT",
+                    "source": "fechaDeBaja",
+                    "operator": "NOT_EM",
+                    "valueType": "STRING",
+                    "value": ""
+                }
+            ],
+            "effects": [
+                {
+                    "config": {
+                        "defaultValueLabel": "fechaDeBaja",
+                        "element": "999377726719"
+                    },
+                    "effectType": "SET_DEFAULT_VALUE"
+                }
+            ]
+        }
+    ]
+}

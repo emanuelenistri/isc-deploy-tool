@@ -1,0 +1,26 @@
+{
+    "enabled": false,
+    "technicalName": "leaveOfAbsence",
+    "description": null,
+    "emailNotificationOption": {
+        "notifyManagers": false,
+        "notifyAllAdmins": false,
+        "notifySpecificUsers": false,
+        "emailAddressList": []
+    },
+    "accountActions": [
+        {
+            "action": "DISABLE",
+            "sourceIds": null,
+            "excludeSourceIds": null,
+            "allSources": true
+        }
+    ],
+    "accessProfileIds": [],
+    "identityState": "INACTIVE_SHORT_TERM",
+    "accessActionConfiguration": {
+        "removeAllAccessEnabled": false
+    },
+    "priority": 30,
+    "name": "Leave of Absence"
+}

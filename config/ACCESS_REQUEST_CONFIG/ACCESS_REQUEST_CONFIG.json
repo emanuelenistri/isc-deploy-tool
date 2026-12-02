@@ -1,0 +1,25 @@
+{
+    "approvalsMustBeExternal": false,
+    "reauthorizationEnabled": false,
+    "requestOnBehalfOfConfig": {
+        "allowRequestOnBehalfOfAnyoneByAnyone": true,
+        "allowRequestOnBehalfOfEmployeeByManager": false,
+        "allowRequestOnBehalfOfForMachineIdentity": true,
+        "allowRequestForMachineByOwner": false
+    },
+    "entitlementRequestConfig": {
+        "allowEntitlementRequest": true,
+        "requestCommentsRequired": false,
+        "deniedCommentsRequired": false,
+        "grantRequestApprovalSchemes": null,
+        "revokeRequestApprovalSchemes": null
+    },
+    "govGroupVisibilityEnabled": false,
+    "fallbackAccessDurationInDays": null,
+    "machineIdentityAccessRequestEnabled": true,
+    "sodConfig": {
+        "blockRequestOnISCViolations": false,
+        "blockRequestOnARMViolations": false,
+        "blockRequestOnSAPGRCViolations": false
+    }
+}

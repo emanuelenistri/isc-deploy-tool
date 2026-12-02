@@ -1,0 +1,15 @@
+{
+    "description": null,
+    "type": "JDBCProvision",
+    "signature": {
+        "input": [],
+        "output": null
+    },
+    "sourceCode": {
+        "version": "2021-06-03 12:07:33"
+    },
+    "attributes": {
+        "sourceVersion": "2021-06-03 12:07:33"
+    },
+    "name": "PrismProvisioning Rule Adapter"
+}

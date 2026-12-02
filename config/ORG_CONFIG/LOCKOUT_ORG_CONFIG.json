@@ -1,0 +1,5 @@
+{
+    "maximumAttempts": 4,
+    "lockoutDuration": 5,
+    "lockoutWindow": 5
+}

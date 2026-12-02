@@ -1,0 +1,177 @@
+{
+    "nativeObjectType": "group",
+    "identityAttribute": "objectId",
+    "displayAttribute": "displayName",
+    "hierarchyAttribute": "memberOf",
+    "includePermissions": false,
+    "features": [],
+    "configuration": {},
+    "attributes": [
+        {
+            "name": "description",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": "Description for the group",
+            "isMulti": false,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+        },
+        {
+            "name": "dirSyncEnabled",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": "Indicates whether this object was synced from the on-premises directory.",
+            "isMulti": false,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+        },
+        {
+            "name": "displayName",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": "The display name for the group",
+            "isMulti": false,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+        },
+        {
+            "name": "groupTypes",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": "Type of the group",
+            "isMulti": true,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+        },
+        {
+            "name": "lastDirSyncTime",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": "Indicates the last time at which the object was synced with the\n\t\t\t\t\ton-premises directory",
+            "isMulti": false,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+        },
+        {
+            "name": "mail",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": "The SMTP address for the group",
+            "isMulti": false,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+        },
+        {
+            "name": "mailEnabled",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": "Specifies whether the group is mail-enabled",
+            "isMulti": false,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+        },
+        {
+            "name": "mailNickname",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": "The mail alias for the group",
+            "isMulti": false,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+        },
+        {
+            "name": "objectId",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": "Group ID",
+            "isMulti": false,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+        },
+        {
+            "name": "onPremisesSecurityIdentifier",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": "Contains the on-premises security identifier (SID) for the group that was synchronized from on-premises to the cloud",
+            "isMulti": false,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+        },
+        {
+            "name": "proxyAddresses",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": "Proxy addresses of the group",
+            "isMulti": true,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+        },
+        {
+            "name": "securityEnabled",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": "Specifies whether the group is a security group",
+            "isMulti": false,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+        },
+        {
+            "name": "teamsEnabled",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": "Specifies whether teams has been enabled for the group",
+            "isMulti": false,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+        },
+        {
+            "name": "owners",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": "Owners of the group",
+            "isMulti": true,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+        },
+        {
+            "name": "memberOf",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": "Group Membership",
+            "isMulti": true,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+        }
+    ],
+    "name": "group"
+}

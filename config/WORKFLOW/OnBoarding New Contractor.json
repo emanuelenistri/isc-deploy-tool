@@ -1,0 +1,60 @@
+{
+    "definition": {
+        "start": "Compare Strings",
+        "steps": {
+            "Compare Strings": {
+                "choiceList": [
+                    {
+                        "nextStep": "Send Email",
+                        "variableA.$": "$.trigger.attributes.userType",
+                        "variableB": "Employee"
+                    }
+                ],
+                "type": "choice"
+            },
+            "HTTP Request": {
+                "actionId": "sp:http",
+                "attributes": {
+                    "url": null
+                },
+                "type": "action",
+                "versionNumber": 1
+            },
+            "Send Email": {
+                "actionId": "sp:send-email",
+                "attributes": {
+                    "recipientId": null
+                },
+                "nextStep": "Send Email 1",
+                "type": "action",
+                "versionNumber": 1
+            },
+            "Send Email 1": {
+                "actionId": "sp:send-email",
+                "attributes": {
+                    "body": "Hey, you have a new employee in your team!",
+                    "recipientId.$": "$.trigger.attributes.manager.id"
+                },
+                "nextStep": "HTTP Request",
+                "type": "action",
+                "versionNumber": 1
+            }
+        }
+    },
+    "owner": {
+        "type": "IDENTITY",
+        "name": "alejandro.fernandez"
+    },
+    "trigger": {
+        "type": "EVENT",
+        "attributes": {
+            "id": "idn:identity-created",
+            "integrationId": null
+        }
+    },
+    "name": "OnBoarding New Contractor",
+    "description": "",
+    "executionCount": 0,
+    "failureCount": 0,
+    "enabled": false
+}

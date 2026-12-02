@@ -1,0 +1,30 @@
+{
+    "description": "Default Password Policy",
+    "firstExpirationReminder": 1,
+    "accountIdMinWordLength": -1,
+    "accountNameMinWordLength": -1,
+    "maxLength": 0,
+    "maxRepeatedChars": -1,
+    "minAlpha": 1,
+    "minCharacterTypes": 3,
+    "minLength": 10,
+    "minLower": 1,
+    "minNumeric": 1,
+    "minSpecial": 1,
+    "minUpper": 1,
+    "passwordExpiration": 90,
+    "defaultPolicy": true,
+    "enablePasswdExpiration": true,
+    "requireStrongAuthn": true,
+    "requireStrongAuthOffNetwork": false,
+    "requireStrongAuthUntrustedGeographies": false,
+    "useAccountAttributes": true,
+    "useDictionary": false,
+    "useIdentityAttributes": true,
+    "validateAgainstAccountId": false,
+    "validateAgainstAccountName": true,
+    "sourceIds": [
+        "ba081b1a03dd40b5b855cb306cc7a7a5"
+    ],
+    "name": "Default"
+}

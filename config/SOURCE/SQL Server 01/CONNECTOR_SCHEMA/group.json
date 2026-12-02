@@ -1,0 +1,102 @@
+{
+    "nativeObjectType": "group",
+    "identityAttribute": "native_identity",
+    "displayAttribute": "native_identity",
+    "hierarchyAttribute": null,
+    "includePermissions": false,
+    "features": [
+        "PROVISIONING"
+    ],
+    "configuration": {},
+    "attributes": [
+        {
+            "name": "native_identity",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": "Native identity represented by default as groupName@serverName or groupName@databaseName",
+            "isMulti": false,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+        },
+        {
+            "name": "name",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": "Group name",
+            "isMulti": false,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+        },
+        {
+            "name": "database_name",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": "Database name in which group exists",
+            "isMulti": false,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+        },
+        {
+            "name": "database_id",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": "Database ID in which group exists",
+            "isMulti": false,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+        },
+        {
+            "name": "principal_id",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": "Id of database principal",
+            "isMulti": false,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+        },
+        {
+            "name": "roles",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": "Roles assigned to the group",
+            "isMulti": true,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+        },
+        {
+            "name": "server_name",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": "Server name of the group",
+            "isMulti": false,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+        },
+        {
+            "name": "type_desc",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": "Description type of the group",
+            "isMulti": false,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+        }
+    ],
+    "name": "group"
+}

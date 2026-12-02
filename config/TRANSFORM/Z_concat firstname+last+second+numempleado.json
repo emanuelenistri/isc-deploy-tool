@@ -1,0 +1,29 @@
+{
+    "name": "Z_concat firstname+last+second+numempleado",
+    "type": "concat",
+    "attributes": {
+        "values": [
+            {
+                "attributes": {
+                    "name": "firstname"
+                },
+                "type": "identityAttribute"
+            },
+            ".",
+            {
+                "attributes": {
+                    "name": "lastname"
+                },
+                "type": "identityAttribute"
+            },
+            ".",
+            {
+                "attributes": {
+                    "name": "secondlastname"
+                },
+                "type": "identityAttribute"
+            }
+        ]
+    },
+    "internal": false
+}

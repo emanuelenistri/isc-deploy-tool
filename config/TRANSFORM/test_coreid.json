@@ -1,0 +1,15 @@
+{
+    "name": "test_coreid",
+    "type": "static",
+    "attributes": {
+        "tipoEmpleado": {
+            "type": "accountAttribute",
+            "attributes": {
+                "sourceName": "BCC-Source-Internal",
+                "attributeName": "documentTypeId"
+            }
+        },
+        "value": "#if($tipoEmpleado == \"1\")E#{else}$tipoEmpleado#end"
+    },
+    "internal": false
+}

@@ -1,0 +1,222 @@
+{
+    "name": "SL-Form-CreateUser",
+    "description": "Formulario para pruebas",
+    "owner": {
+        "type": "IDENTITY",
+        "name": "dmedinay"
+    },
+    "formInput": [],
+    "formElements": [
+        {
+            "id": "592416364359",
+            "elementType": "SECTION",
+            "config": {
+                "alignment": "LEFT",
+                "description": "Enter the information required to register a new SL user.",
+                "formElements": [
+                    {
+                        "config": {
+                            "columnCount": 2,
+                            "columns": [
+                                [
+                                    {
+                                        "config": {
+                                            "default": "",
+                                            "description": "",
+                                            "helpText": "Enter a unique UserID identifier",
+                                            "label": "User ID",
+                                            "placeholder": "",
+                                            "required": true
+                                        },
+                                        "elementType": "TEXT",
+                                        "id": "730373772073",
+                                        "key": "userId",
+                                        "validations": [
+                                            {
+                                                "validationType": "REQUIRED"
+                                            }
+                                        ]
+                                    }
+                                ],
+                                [
+                                    {
+                                        "config": {
+                                            "dataSource": {
+                                                "config": {
+                                                    "objectType": "IDENTITY"
+                                                },
+                                                "dataSourceType": "INTERNAL"
+                                            },
+                                            "forceSelect": true,
+                                            "helpText": "Select the manager responsible for the new SL user.",
+                                            "label": "Manager",
+                                            "maximum": 1,
+                                            "placeholder": "",
+                                            "required": true
+                                        },
+                                        "elementType": "SELECT",
+                                        "id": "535464351548",
+                                        "key": "manager",
+                                        "validations": [
+                                            {
+                                                "validationType": "DATA_SOURCE"
+                                            },
+                                            {
+                                                "validationType": "REQUIRED"
+                                            }
+                                        ]
+                                    }
+                                ]
+                            ],
+                            "description": "",
+                            "label": "Column Set",
+                            "labelStyle": "h5",
+                            "showLabel": false
+                        },
+                        "elementType": "COLUMN_SET",
+                        "id": "819247799062",
+                        "key": "",
+                        "validations": []
+                    },
+                    {
+                        "config": {
+                            "columnCount": 2,
+                            "columns": [
+                                [
+                                    {
+                                        "config": {
+                                            "default": "",
+                                            "description": "",
+                                            "helpText": "Enter the first name",
+                                            "label": "First Name",
+                                            "placeholder": "",
+                                            "required": true
+                                        },
+                                        "elementType": "TEXT",
+                                        "id": "856571406675",
+                                        "key": "firstName",
+                                        "validations": [
+                                            {
+                                                "validationType": "REQUIRED"
+                                            }
+                                        ]
+                                    }
+                                ],
+                                [
+                                    {
+                                        "config": {
+                                            "default": "",
+                                            "description": "",
+                                            "helpText": "Enter the Last Name",
+                                            "label": "Last Name",
+                                            "placeholder": "",
+                                            "required": true
+                                        },
+                                        "elementType": "TEXT",
+                                        "id": "1309497961428",
+                                        "key": "lastName",
+                                        "validations": [
+                                            {
+                                                "validationType": "REQUIRED"
+                                            }
+                                        ]
+                                    }
+                                ]
+                            ],
+                            "description": "",
+                            "label": "Column Set",
+                            "labelStyle": "h5",
+                            "showLabel": false
+                        },
+                        "elementType": "COLUMN_SET",
+                        "id": "424803395431",
+                        "key": "",
+                        "validations": []
+                    },
+                    {
+                        "config": {
+                            "columnCount": 2,
+                            "columns": [
+                                [
+                                    {
+                                        "config": {
+                                            "default": "",
+                                            "description": "",
+                                            "helpText": "Enter the email",
+                                            "label": "Email Field",
+                                            "placeholder": "example.test@domain.com",
+                                            "required": true
+                                        },
+                                        "elementType": "EMAIL",
+                                        "id": "1283023686952",
+                                        "key": "emailField",
+                                        "validations": [
+                                            {
+                                                "validationType": "EMAIL"
+                                            },
+                                            {
+                                                "validationType": "REQUIRED"
+                                            }
+                                        ]
+                                    }
+                                ],
+                                [
+                                    {
+                                        "config": {
+                                            "default": "",
+                                            "description": "",
+                                            "helpText": "Enter a DNI or NIE using uppercase letters",
+                                            "label": "NIF/NIE",
+                                            "placeholder": "12345678Z ",
+                                            "required": true
+                                        },
+                                        "elementType": "TEXT",
+                                        "id": "91165256905",
+                                        "key": "nifNie",
+                                        "validations": [
+                                            {
+                                                "validationType": "REQUIRED"
+                                            },
+                                            {
+                                                "config": {
+                                                    "min": 9
+                                                },
+                                                "validationType": "MIN_LENGTH"
+                                            },
+                                            {
+                                                "config": {
+                                                    "max": 9
+                                                },
+                                                "validationType": "MAX_LENGTH"
+                                            },
+                                            {
+                                                "config": {
+                                                    "message": "Invalid format. Enter a valid DNI or NIE.",
+                                                    "regex": "^([0-9]{8}|[XYZ][0-9]{7})[TRWAGMYFPDXBNJZSQVHLCKE]$"
+                                                },
+                                                "validationType": "REGEX"
+                                            }
+                                        ]
+                                    }
+                                ]
+                            ],
+                            "description": "",
+                            "label": "Column Set",
+                            "labelStyle": "h5",
+                            "showLabel": false
+                        },
+                        "elementType": "COLUMN_SET",
+                        "id": "1538457563504",
+                        "key": "",
+                        "validations": []
+                    }
+                ],
+                "label": "User Information",
+                "labelStyle": "h2",
+                "showLabel": true
+            },
+            "validations": []
+        }
+    ],
+    "formConditions": []
+}

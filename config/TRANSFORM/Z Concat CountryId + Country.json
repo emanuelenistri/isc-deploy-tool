@@ -1,0 +1,21 @@
+{
+    "name": "Z Concat CountryId + Country",
+    "type": "concat",
+    "attributes": {
+        "values": [
+            {
+                "attributes": {
+                    "name": "countryId"
+                },
+                "type": "identityAttribute"
+            },
+            {
+                "attributes": {
+                    "name": "country"
+                },
+                "type": "identityAttribute"
+            }
+        ]
+    },
+    "internal": false
+}

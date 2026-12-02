@@ -1,0 +1,89 @@
+{
+    "nativeObjectType": "subscription",
+    "identityAttribute": "subscriptionId",
+    "displayAttribute": "name",
+    "hierarchyAttribute": null,
+    "includePermissions": false,
+    "features": [],
+    "configuration": {},
+    "attributes": [
+        {
+            "name": "subscriptionId",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": "Object Id of the subscription",
+            "isMulti": false,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+        },
+        {
+            "name": "displayName",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": "Subscription display name.",
+            "isMulti": false,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+        },
+        {
+            "name": "state",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": "Subscription state",
+            "isMulti": false,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+        },
+        {
+            "name": "authorizationSource",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": "Authorization source of request",
+            "isMulti": false,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+        },
+        {
+            "name": "id",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": "Fully qualified ID for the subscription",
+            "isMulti": false,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+        },
+        {
+            "name": "tenantId",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": "Subscription tenant ID",
+            "isMulti": false,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+        },
+        {
+            "name": "managedByTenants",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": "List of tenants managing subscription",
+            "isMulti": true,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+        }
+    ],
+    "name": "subscription"
+}

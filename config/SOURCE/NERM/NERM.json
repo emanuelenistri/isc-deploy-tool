@@ -1,0 +1,72 @@
+{
+    "description": "Test",
+    "owner": {
+        "type": "IDENTITY",
+        "name": "smenendezp"
+    },
+    "cluster": {
+        "type": "CLUSTER",
+        "name": "sp_connect_proxy_cluster"
+    },
+    "accountCorrelationConfig": null,
+    "accountCorrelationRule": null,
+    "managerCorrelationMapping": {
+        "identityAttributeName": "uid",
+        "accountAttributeName": "user_id"
+    },
+    "managerCorrelationRule": null,
+    "beforeProvisioningRule": null,
+    "schemas": [
+        {
+            "configuration": {},
+            "type": "CONNECTOR_SCHEMA",
+            "name": "account"
+        }
+    ],
+    "passwordPolicies": null,
+    "features": [],
+    "type": "39946170-edb9-46ac-b5f4-3c9bccef4cbb",
+    "connector": "39946170-edb9-46ac-b5f4-3c9bccef4cbb",
+    "connectorClass": "",
+    "connectorAttributes": {
+        "healthCheckTimeout": 30,
+        "idnProxyType": "sp-connect",
+        "apiKey": "********",
+        "profileStatus": "All",
+        "iscApiUrl": null,
+        "profileTypeId": "01d23343-943e-4e8c-bc93-a5277d9c10d5",
+        "checkDeletedDisabled": true,
+        "connectionType": "direct",
+        "enableProvisioningFeature": false,
+        "recommendationStatus": "ERROR",
+        "clientSecret": null,
+        "cloudIdentityProfileName": "NERM TEST",
+        "sourceConnected": true,
+        "clientId": null,
+        "deleteThresholdPercentage": 100,
+        "tenantDomain": "partner8943.mynonemployee.com",
+        "cloudAuthoritativeSourcePrecedence": 50,
+        "formPath": null,
+        "templateApplication": "SailPoint Non-Employee Risk Management",
+        "uiMarkAsAuthoritative": true,
+        "cloudDisplayName": "NERM",
+        "connectorName": "SailPoint Non-Employee Risk Management",
+        "authMethod": "apiKey",
+        "beforeProvisioningRule": null
+    },
+    "deleteThreshold": 100,
+    "authoritative": true,
+    "connectorId": "39946170-edb9-46ac-b5f4-3c9bccef4cbb",
+    "connectorName": "SailPoint Non-Employee Risk Management",
+    "connectionType": "direct",
+    "connectorImplementationId": "39946170-edb9-46ac-b5f4-3c9bccef4cbb",
+    "managementWorkgroup": {
+        "type": "GOVERNANCE_GROUP",
+        "id": "ae32e58b-af6f-4137-9a0c-4a9232ef020f",
+        "name": "Accounting"
+    },
+    "credentialProviderEnabled": false,
+    "category": null,
+    "meta": null,
+    "name": "NERM"
+}

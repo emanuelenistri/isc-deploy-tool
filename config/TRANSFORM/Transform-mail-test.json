@@ -1,0 +1,30 @@
+{
+    "name": "Transform-mail-test",
+    "type": "concat",
+    "attributes": {
+        "values": [
+            {
+                "type": "replace",
+                "attributes": {
+                    "input": {
+                        "type": "accountAttribute",
+                        "attributes": {
+                            "sourceName": "Active Directory LAB SIA",
+                            "attributeName": "mail"
+                        }
+                    },
+                    "regex": "@.*",
+                    "replacement": ""
+                }
+            },
+            "@",
+            {
+                "attributes": {
+                    "id": "emailDomain"
+                },
+                "type": "reference"
+            }
+        ]
+    },
+    "internal": false
+}

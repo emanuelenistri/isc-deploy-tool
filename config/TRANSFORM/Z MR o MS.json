@@ -1,0 +1,15 @@
+{
+    "name": "Z MR o MS",
+    "type": "static",
+    "attributes": {
+        "GESCH_Value": {
+            "type": "accountAttribute",
+            "attributes": {
+                "sourceName": "BCC-Source-External",
+                "attributeName": "absentismo"
+            }
+        },
+        "value": "#if($GESCH_Value == \"true\")Mr.#elseif($GESCH_Value == \"false\")Ms.#end"
+    },
+    "internal": false
+}

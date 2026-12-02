@@ -1,0 +1,17 @@
+{
+    "name": "Z OfficeType 03",
+    "type": "lookup",
+    "attributes": {
+        "input": {
+            "type": "identityAttribute",
+            "attributes": {
+                "name": "officeType"
+            }
+        },
+        "table": {
+            "SSCC": "oficina",
+            "default": " "
+        }
+    },
+    "internal": false
+}

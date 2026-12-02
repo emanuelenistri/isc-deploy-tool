@@ -1,0 +1,138 @@
+{
+    "nativeObjectType": "Role",
+    "identityAttribute": "Name",
+    "displayAttribute": "Name",
+    "hierarchyAttribute": "Child Roles",
+    "includePermissions": false,
+    "features": [
+        "NO_PERMISSIONS_PROVISIONING"
+    ],
+    "configuration": {
+        "childHierarchy": "true",
+        "descriptionAttribute": "Description"
+    },
+    "attributes": [
+        {
+            "name": "Name",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": "Role Name",
+            "isMulti": false,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+        },
+        {
+            "name": "Type",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": "Role Type",
+            "isMulti": false,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+        },
+        {
+            "name": "Description",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": "Role Description",
+            "isMulti": false,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+        },
+        {
+            "name": "Subsystem",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": "System Name for CUA System Aggregation",
+            "isMulti": false,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+        },
+        {
+            "name": "Child Roles",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": "Sub Role List",
+            "isMulti": true,
+            "isEntitlement": true,
+            "isGroup": false,
+            "isManaged": false
+        },
+        {
+            "name": "Long Description",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": "Role Long Description",
+            "isMulti": false,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+        },
+        {
+            "name": "Generated Profile",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": "System Generated Profile associated to Role which in turn has Authorizations.",
+            "isMulti": false,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+        },
+        {
+            "name": "TCodes assigned through menu",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": "Transaction Codes added through Role Menu",
+            "isMulti": true,
+            "isEntitlement": true,
+            "isGroup": false,
+            "isManaged": false
+        },
+        {
+            "name": "TCodes assigned directly",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": "TCodes assigned directly, and not through the Role menu",
+            "isMulti": true,
+            "isEntitlement": true,
+            "isGroup": false,
+            "isManaged": false
+        },
+        {
+            "name": "Other Menu Items",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": "Non transactional items added through the Role menu",
+            "isMulti": true,
+            "isEntitlement": true,
+            "isGroup": false,
+            "isManaged": false
+        },
+        {
+            "name": "Authorization Objects",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": "Authorization objects associated with role.",
+            "isMulti": false,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+        }
+    ],
+    "name": "group"
+}

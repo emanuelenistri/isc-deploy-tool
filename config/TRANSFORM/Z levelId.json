@@ -1,0 +1,20 @@
+{
+    "name": "Z levelId",
+    "type": "static",
+    "attributes": {
+        "ESTRUC_RED_SSCC_DT_Value": {
+            "type": "identityAttribute",
+            "attributes": {
+                "name": "ESTRUC_RED_SSCC_DT"
+            }
+        },
+        "STELL_Value": {
+            "type": "identityAttribute",
+            "attributes": {
+                "name": "STELL"
+            }
+        },
+        "value": "#if($ESTRUC_RED_SSCC_DT_Value == \"03\")Nivel: O#elseif($ESTRUC_RED_SSCC_DT_Value == \"01\" || $ESTRUC_RED_SSCC_DT_Value == \"04\")Nivel: E#elseif($ESTRUC_RED_SSCC_DT_Value == \"02\" && $STELL_Value == \"50000177\")Nivel: Z#elseif($ESTRUC_RED_SSCC_DT_Value == \"02\" && $STELL_Value != \"50000177\")Nivel: D#end"
+    },
+    "internal": false
+}

@@ -1,0 +1,65 @@
+{
+    "name": "ETG_Role1",
+    "description": "Rol de pertenencia creado para tester (Role1)",
+    "owner": {
+        "type": "IDENTITY",
+        "name": "etribaldos"
+    },
+    "entitlements": [
+        {
+            "sourceName": "Active Directory LAB SIA",
+            "name": "Group Policy Creator Owners",
+            "value": "CN=Group Policy Creator Owners,CN=Users,DC=seri,DC=sailpointdemo,DC=com",
+            "attribute": "memberOf"
+        }
+    ],
+    "accessProfiles": [],
+    "membership": {
+        "type": "STANDARD",
+        "criteria": {
+            "operation": "OR",
+            "key": null,
+            "values": null,
+            "stringValue": null,
+            "children": [
+                {
+                    "operation": "EQUALS",
+                    "key": {
+                        "type": "IDENTITY",
+                        "property": "attribute.jobId",
+                        "sourceId": null
+                    },
+                    "values": [
+                        "12"
+                    ],
+                    "stringValue": null,
+                    "children": null
+                }
+            ]
+        },
+        "identities": null
+    },
+    "legacyMembershipInfo": null,
+    "enabled": false,
+    "requestable": false,
+    "accessRequestConfig": {
+        "commentsRequired": null,
+        "denialCommentsRequired": null,
+        "approvalSchemes": [],
+        "reauthorizationRequired": false,
+        "requireEndDate": false,
+        "maxPermittedAccessDuration": null,
+        "formDefinitionId": null
+    },
+    "revocationRequestConfig": {
+        "approvalSchemes": []
+    },
+    "segments": [],
+    "dimensional": false,
+    "dimensionRefs": [],
+    "accessModelMetadata": {
+        "attributes": []
+    },
+    "additionalOwners": [],
+    "privilegeLevel": null
+}

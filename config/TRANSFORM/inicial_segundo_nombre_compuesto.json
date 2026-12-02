@@ -1,0 +1,14 @@
+{
+    "name": "inicial_segundo_nombre_compuesto",
+    "type": "lower",
+    "attributes": {
+        "input": {
+            "type": "substring",
+            "attributes": {
+                "begin": 0,
+                "end": 1
+            }
+        }
+    },
+    "internal": false
+}

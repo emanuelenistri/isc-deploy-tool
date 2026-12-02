@@ -1,0 +1,83 @@
+{
+    "description": "SQL Server 01",
+    "owner": {
+        "type": "IDENTITY",
+        "name": "lmmartinez"
+    },
+    "cluster": {
+        "type": "CLUSTER",
+        "name": "SL-LAB-CLUSTER"
+    },
+    "accountCorrelationConfig": {
+        "type": "ACCOUNT_CORRELATION_CONFIG",
+        "name": "SQL Server 01 Account Correlation Config"
+    },
+    "accountCorrelationRule": null,
+    "managerCorrelationMapping": null,
+    "managerCorrelationRule": null,
+    "beforeProvisioningRule": null,
+    "schemas": [
+        {
+            "configuration": {},
+            "type": "CONNECTOR_SCHEMA",
+            "name": "account"
+        },
+        {
+            "configuration": {},
+            "type": "CONNECTOR_SCHEMA",
+            "name": "group"
+        }
+    ],
+    "passwordPolicies": null,
+    "features": [
+        "DIRECT_PERMISSIONS",
+        "ENABLE",
+        "GROUP_PROVISIONING",
+        "PASSWORD",
+        "PROVISIONING",
+        "SEARCH",
+        "SYNC_PROVISIONING",
+        "UNLOCK"
+    ],
+    "type": "Microsoft SQL Server - Direct",
+    "connector": "microsoft-sql-server-angularsc",
+    "connectorClass": "sailpoint.connector.MSSQLServerConnector",
+    "connectorAttributes": {
+        "healthCheckTimeout": 30,
+        "includeDatabases": null,
+        "excludeDatabases": null,
+        "pageSize": "1000",
+        "appendHostName": false,
+        "connectionType": "direct",
+        "enableProvisioningFeature": true,
+        "password": null,
+        "appTemplateData": "{\"whiteListedAttributes\":[\"enableProvisioningFeature\"]}",
+        "driverClass": "com.microsoft.sqlserver.jdbc.SQLServerDriver",
+        "additionalConnProperties": null,
+        "connector_files": "mssql-jdbc-13.6.0.jre8.jar",
+        "authType": "SQLAuthentication",
+        "connectorFileUploadHistory": {
+            "mssql-jdbc-13.6.0.jre8.jar": "2026-11-05T10:48:00.709948436Z"
+        },
+        "deleteThresholdPercentage": 10,
+        "url": "jdbc:sqlserver://<server\\[instance]>:<port>",
+        "formPath": null,
+        "templateApplication": "Microsoft SQL Server Template",
+        "cloudDisplayName": "SQL Server 01",
+        "useEnhancedConnector": true,
+        "connectorName": "Microsoft SQL Server",
+        "user": "sailpoint",
+        "beforeProvisioningRule": null
+    },
+    "deleteThreshold": 10,
+    "authoritative": false,
+    "connectorId": "microsoft-sql-server-angularsc",
+    "connectorName": "Microsoft SQL Server",
+    "connectionType": "direct",
+    "connectorImplementationId": "microsoft-sql-server-angularsc",
+    "managementWorkgroup": null,
+    "credentialProviderEnabled": false,
+    "category": null,
+    "meta": null,
+    "name": "SQL Server 01"
+}

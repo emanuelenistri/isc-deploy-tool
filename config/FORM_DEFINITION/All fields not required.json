@@ -1,0 +1,66 @@
+{
+    "name": "All fields not required",
+    "description": "description",
+    "owner": {
+        "type": "IDENTITY",
+        "name": ""
+    },
+    "formInput": [
+        {
+            "id": "input1",
+            "type": "STRING",
+            "label": "input1",
+            "description": "A single dynamic scalar value (i.e. number, string, date, etc) that can be passed into the form for use in conditional logic"
+        }
+    ],
+    "formElements": [
+        {
+            "id": "3069272797630701",
+            "elementType": "SECTION",
+            "config": {
+                "formElements": [
+                    {
+                        "config": {
+                            "label": "First Name"
+                        },
+                        "elementType": "TEXT",
+                        "id": "3069272797630700",
+                        "key": "firstName"
+                    },
+                    {
+                        "config": {
+                            "label": "Last Name"
+                        },
+                        "elementType": "TEXT",
+                        "id": "3498415402897539",
+                        "key": "lastName"
+                    }
+                ],
+                "label": "First Section"
+            },
+            "validations": []
+        }
+    ],
+    "formConditions": [
+        {
+            "ruleOperator": "AND",
+            "rules": [
+                {
+                    "sourceType": "INPUT",
+                    "source": "Department",
+                    "operator": "EQ",
+                    "valueType": "STRING",
+                    "value": "Sales"
+                }
+            ],
+            "effects": [
+                {
+                    "config": {
+                        "element": "2614088730489570"
+                    },
+                    "effectType": "HIDE"
+                }
+            ]
+        }
+    ]
+}

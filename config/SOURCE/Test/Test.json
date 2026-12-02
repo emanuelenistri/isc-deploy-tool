@@ -1,0 +1,76 @@
+{
+    "description": "para preparar documento",
+    "owner": {
+        "type": "IDENTITY",
+        "name": "cjoglar"
+    },
+    "cluster": {
+        "type": "CLUSTER",
+        "name": "SL-LAB-CLUSTER"
+    },
+    "accountCorrelationConfig": {
+        "type": "ACCOUNT_CORRELATION_CONFIG",
+        "name": "c14ab18539694ffb85b6d57f1c11c145 Account Correlation Config"
+    },
+    "accountCorrelationRule": null,
+    "managerCorrelationMapping": null,
+    "managerCorrelationRule": null,
+    "beforeProvisioningRule": null,
+    "schemas": [
+        {
+            "configuration": {},
+            "type": "CONNECTOR_SCHEMA",
+            "name": "account"
+        }
+    ],
+    "passwordPolicies": null,
+    "features": [
+        "MANAGER_LOOKUP",
+        "UNLOCK"
+    ],
+    "type": "SAP HR/HCM",
+    "connector": "sap-hrhcm-angular",
+    "connectorClass": "sailpoint.connector.SAPHRConnector",
+    "connectorAttributes": {
+        "healthCheckTimeout": 30,
+        "load-by-sysclassloader": [
+            "sapjco3.jar"
+        ],
+        "supportsDeltaAgg": "true",
+        "managerRelationshipModel": "OOSP",
+        "systemID": "00",
+        "connectionType": "direct",
+        "terminationOffset": "30",
+        "clientLanguage": "EN",
+        "futureOffset": "30",
+        "deleteThresholdPercentage": 10,
+        "clientNumber": "001",
+        "labels": [
+            "AccountsOnly"
+        ],
+        "commConfig": {
+            "0001": "System user name (SY-UNAME)",
+            "0020": "Telephone",
+            "0010": "Email"
+        },
+        "formPath": null,
+        "templateApplication": "SAP HR/HCM Template",
+        "uiMarkAsAuthoritative": true,
+        "cloudDisplayName": "Test",
+        "connectorName": "SAP HR/HCM",
+        "spFMName": "/SAILPOIN/SAIL_READ_TABLE",
+        "beforeProvisioningRule": null,
+        "formPathRules": "SAPHRRulesForm.xhtml"
+    },
+    "deleteThreshold": 10,
+    "authoritative": false,
+    "connectorId": "sap-hrhcm-angular",
+    "connectorName": "SAP HR/HCM",
+    "connectionType": "direct",
+    "connectorImplementationId": "sap-hrhcm-angular",
+    "managementWorkgroup": null,
+    "credentialProviderEnabled": false,
+    "category": null,
+    "meta": null,
+    "name": "Test"
+}

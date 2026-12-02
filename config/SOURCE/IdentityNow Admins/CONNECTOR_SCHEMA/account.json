@@ -1,0 +1,111 @@
+{
+    "nativeObjectType": "User",
+    "identityAttribute": "id",
+    "displayAttribute": "name",
+    "hierarchyAttribute": null,
+    "includePermissions": false,
+    "features": [],
+    "configuration": {},
+    "attributes": [
+        {
+            "name": "id",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": null,
+            "isMulti": false,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+        },
+        {
+            "name": "name",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": null,
+            "isMulti": false,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+        },
+        {
+            "name": "givenName",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": null,
+            "isMulti": false,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+        },
+        {
+            "name": "familyName",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": null,
+            "isMulti": false,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+        },
+        {
+            "name": "e-mail",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": null,
+            "isMulti": false,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+        },
+        {
+            "name": "location",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": null,
+            "isMulti": false,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+        },
+        {
+            "name": "manager",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": null,
+            "isMulti": false,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+        },
+        {
+            "name": "groups",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": null,
+            "isMulti": false,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+        },
+        {
+            "name": "phone",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": null,
+            "isMulti": false,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+        }
+    ],
+    "name": "account"
+}

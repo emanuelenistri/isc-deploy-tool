@@ -1,0 +1,8 @@
+{
+    "name": "lastLogonTimestamp_mayor_45_dias",
+    "type": "static",
+    "attributes": {
+        "value": "133485372000000000"
+    },
+    "internal": false
+}

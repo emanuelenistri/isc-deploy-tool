@@ -1,0 +1,42 @@
+{
+    "definition": {
+        "start": "Send Email",
+        "steps": {
+            "End Step - Success": {
+                "actionId": "sp:operator-success",
+                "displayName": "",
+                "type": "success"
+            },
+            "Send Email": {
+                "actionId": "sp:send-email",
+                "attributes": {
+                    "body": "<p>Prueba de access request decision</p>",
+                    "context": {},
+                    "recipientEmailList": [
+                        "cjoglar@minsait.com"
+                    ]
+                },
+                "displayName": "",
+                "nextStep": "End Step - Success",
+                "type": "action",
+                "versionNumber": 2
+            }
+        }
+    },
+    "owner": {
+        "type": "IDENTITY",
+        "name": "cjoglar"
+    },
+    "trigger": {
+        "type": "EVENT",
+        "attributes": {
+            "id": "idn:access-request-post-approval",
+            "integrationId": null
+        }
+    },
+    "name": "Access request decision",
+    "description": "",
+    "executionCount": 0,
+    "failureCount": 0,
+    "enabled": false
+}

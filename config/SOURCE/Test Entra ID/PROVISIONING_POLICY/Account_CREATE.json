@@ -1,0 +1,379 @@
+{
+    "subtypeId": null,
+    "name": "Account",
+    "description": null,
+    "usageType": "CREATE",
+    "fields": [
+        {
+            "name": "accountType",
+            "transform": {
+                "type": "static",
+                "attributes": {
+                    "value": "User"
+                }
+            },
+            "attributes": {},
+            "isRequired": false,
+            "type": "string",
+            "isMultiValued": false
+        },
+        {
+            "name": "userPrincipalName",
+            "transform": {
+                "type": "rule",
+                "attributes": {
+                    "name": "Create Unique Account ID"
+                }
+            },
+            "attributes": {
+                "template": "$(firstname).$(lastname)$(uniqueCounter)@YOURDOMAIN.COM",
+                "cloudMaxUniqueChecks": "50",
+                "cloudRequired": "true"
+            },
+            "isRequired": true,
+            "type": "string",
+            "isMultiValued": false
+        },
+        {
+            "name": "password",
+            "transform": {
+                "type": "rule",
+                "attributes": {
+                    "name": "Create Password"
+                }
+            },
+            "attributes": {
+                "cloudRequired": "true"
+            },
+            "isRequired": true,
+            "type": "secret",
+            "isMultiValued": false
+        },
+        {
+            "name": "displayName",
+            "transform": {
+                "type": "identityAttribute",
+                "attributes": {
+                    "name": "displayName"
+                }
+            },
+            "attributes": {
+                "cloudRequired": "true"
+            },
+            "isRequired": true,
+            "type": "string",
+            "isMultiValued": false
+        },
+        {
+            "name": "mailNickname",
+            "transform": {
+                "type": "rule",
+                "attributes": {
+                    "name": "Create Unique Account ID"
+                }
+            },
+            "attributes": {
+                "template": "$(firstname).$(lastname)$(uniqueCounter)",
+                "cloudMaxUniqueChecks": "50",
+                "cloudRequired": "true"
+            },
+            "isRequired": true,
+            "type": "string",
+            "isMultiValued": false
+        },
+        {
+            "name": "accountEnabled",
+            "transform": {
+                "type": "static",
+                "attributes": {
+                    "value": "true"
+                }
+            },
+            "attributes": {},
+            "isRequired": false,
+            "type": "boolean",
+            "isMultiValued": false
+        },
+        {
+            "name": "department",
+            "transform": null,
+            "attributes": {},
+            "isRequired": false,
+            "type": "string",
+            "isMultiValued": false
+        },
+        {
+            "name": "jobTitle",
+            "transform": null,
+            "attributes": {},
+            "isRequired": false,
+            "type": "string",
+            "isMultiValued": false
+        },
+        {
+            "name": "isFederatedDomain",
+            "transform": {
+                "type": "static",
+                "attributes": {
+                    "value": "false"
+                }
+            },
+            "attributes": {},
+            "isRequired": false,
+            "type": "boolean",
+            "isMultiValued": false
+        },
+        {
+            "name": "immutableId",
+            "transform": null,
+            "attributes": {},
+            "isRequired": false,
+            "type": "string",
+            "isMultiValued": false
+        },
+        {
+            "name": "passwordPolicies",
+            "transform": null,
+            "attributes": {},
+            "isRequired": false,
+            "type": "string",
+            "isMultiValued": false
+        },
+        {
+            "name": "otherMails",
+            "transform": null,
+            "attributes": {},
+            "isRequired": false,
+            "type": "string",
+            "isMultiValued": true
+        },
+        {
+            "name": "givenName",
+            "transform": {
+                "type": "identityAttribute",
+                "attributes": {
+                    "name": "firstname"
+                }
+            },
+            "attributes": {},
+            "isRequired": false,
+            "type": "string",
+            "isMultiValued": false
+        },
+        {
+            "name": "surname",
+            "transform": {
+                "type": "identityAttribute",
+                "attributes": {
+                    "name": "lastname"
+                }
+            },
+            "attributes": {},
+            "isRequired": false,
+            "type": "string",
+            "isMultiValued": false
+        },
+        {
+            "name": "usageLocation",
+            "transform": {
+                "type": "static",
+                "attributes": {
+                    "value": "United States;US"
+                }
+            },
+            "attributes": {},
+            "isRequired": false,
+            "type": "string",
+            "isMultiValued": false
+        },
+        {
+            "name": "forceChangePasswordNextLogin",
+            "transform": {
+                "type": "static",
+                "attributes": {
+                    "value": "true"
+                }
+            },
+            "attributes": {},
+            "isRequired": false,
+            "type": "boolean",
+            "isMultiValued": false
+        },
+        {
+            "name": "country",
+            "transform": null,
+            "attributes": {},
+            "isRequired": false,
+            "type": "string",
+            "isMultiValued": false
+        },
+        {
+            "name": "state",
+            "transform": null,
+            "attributes": {},
+            "isRequired": false,
+            "type": "string",
+            "isMultiValued": false
+        },
+        {
+            "name": "city",
+            "transform": null,
+            "attributes": {},
+            "isRequired": false,
+            "type": "string",
+            "isMultiValued": false
+        },
+        {
+            "name": "streetAddress",
+            "transform": null,
+            "attributes": {},
+            "isRequired": false,
+            "type": "string",
+            "isMultiValued": false
+        },
+        {
+            "name": "postalCode",
+            "transform": null,
+            "attributes": {},
+            "isRequired": false,
+            "type": "string",
+            "isMultiValued": false
+        },
+        {
+            "name": "physicalDeliveryOfficeName",
+            "transform": null,
+            "attributes": {},
+            "isRequired": false,
+            "type": "string",
+            "isMultiValued": false
+        },
+        {
+            "name": "preferredLanguage",
+            "transform": null,
+            "attributes": {},
+            "isRequired": false,
+            "type": "string",
+            "isMultiValued": false
+        },
+        {
+            "name": "telephoneNumber",
+            "transform": null,
+            "attributes": {},
+            "isRequired": false,
+            "type": "string",
+            "isMultiValued": false
+        },
+        {
+            "name": "mobile",
+            "transform": null,
+            "attributes": {},
+            "isRequired": false,
+            "type": "string",
+            "isMultiValued": false
+        },
+        {
+            "name": "facsimileTelephoneNumber",
+            "transform": null,
+            "attributes": {},
+            "isRequired": false,
+            "type": "string",
+            "isMultiValued": false
+        },
+        {
+            "name": "invitedUserEmailAddress",
+            "transform": null,
+            "attributes": {},
+            "isRequired": false,
+            "type": "string",
+            "isMultiValued": false
+        },
+        {
+            "name": "inviteRedirectUrl",
+            "transform": null,
+            "attributes": {},
+            "isRequired": false,
+            "type": "string",
+            "isMultiValued": false
+        },
+        {
+            "name": "sendInvitationMessage",
+            "transform": null,
+            "attributes": {},
+            "isRequired": false,
+            "type": "boolean",
+            "isMultiValued": false
+        },
+        {
+            "name": "customizedMessageBody",
+            "transform": null,
+            "attributes": {},
+            "isRequired": false,
+            "type": "string",
+            "isMultiValued": false
+        },
+        {
+            "name": "invitedUserDisplayName",
+            "transform": null,
+            "attributes": {},
+            "isRequired": false,
+            "type": "string",
+            "isMultiValued": false
+        },
+        {
+            "name": "invitedUserUsageLocation",
+            "transform": null,
+            "attributes": {},
+            "isRequired": false,
+            "type": "string",
+            "isMultiValued": false
+        },
+        {
+            "name": "signInNameType",
+            "transform": null,
+            "attributes": {},
+            "isRequired": false,
+            "type": "string",
+            "isMultiValued": false
+        },
+        {
+            "name": "signInNameValue",
+            "transform": null,
+            "attributes": {},
+            "isRequired": false,
+            "type": "string",
+            "isMultiValued": false
+        },
+        {
+            "name": "localAccountDisplayName",
+            "transform": null,
+            "attributes": {},
+            "isRequired": false,
+            "type": "string",
+            "isMultiValued": false
+        },
+        {
+            "name": "enableLocalAccount",
+            "transform": null,
+            "attributes": {},
+            "isRequired": false,
+            "type": "boolean",
+            "isMultiValued": false
+        },
+        {
+            "name": "b2cPassword",
+            "transform": null,
+            "attributes": {},
+            "isRequired": false,
+            "type": "secret",
+            "isMultiValued": false
+        },
+        {
+            "name": "b2cForceChangePasswordNextLogin",
+            "transform": null,
+            "attributes": {},
+            "isRequired": false,
+            "type": "boolean",
+            "isMultiValued": false
+        }
+    ]
+}

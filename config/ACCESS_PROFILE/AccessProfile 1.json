@@ -1,0 +1,62 @@
+{
+    "name": "AccessProfile 1",
+    "description": "AccessProfile 1 CSV patch update 2",
+    "enabled": true,
+    "owner": {
+        "type": "IDENTITY",
+        "name": "vmayo"
+    },
+    "source": {
+        "type": "SOURCE",
+        "name": "SAP LAB"
+    },
+    "entitlements": [
+        {
+            "sourceName": "SAP LAB",
+            "name": "SAP_BC_LVC_ALL",
+            "value": "SAP_BC_LVC_ALL",
+            "attribute": "Roles"
+        },
+        {
+            "sourceName": "SAP LAB",
+            "name": "SAP_B_ALE_GRP_AD_T_56184456",
+            "value": "SAP_B_ALE_GRP_AD_T_56184456",
+            "attribute": "Roles"
+        }
+    ],
+    "requestable": true,
+    "accessRequestConfig": {
+        "commentsRequired": false,
+        "denialCommentsRequired": false,
+        "approvalSchemes": [
+            {
+                "approverType": "OWNER",
+                "approverId": null
+            },
+            {
+                "approverType": "GOVERNANCE_GROUP",
+                "approverId": "BCC Group 1"
+            },
+            {
+                "approverType": "MANAGER",
+                "approverId": null
+            }
+        ],
+        "reauthorizationRequired": false,
+        "requireEndDate": false,
+        "maxPermittedAccessDuration": null,
+        "formDefinitionId": null
+    },
+    "revocationRequestConfig": {
+        "approvalSchemes": [
+            {
+                "approverType": "GOVERNANCE_GROUP",
+                "approverId": "BCC Group 2"
+            }
+        ]
+    },
+    "segments": [],
+    "provisioningCriteria": null,
+    "additionalOwners": [],
+    "privilegeLevel": null
+}

@@ -1,0 +1,6 @@
+
+import sailpoint.services.PRISMProvisioning;
+
+
+return PRISMProvisioning.provision( application, connection, plan );
+

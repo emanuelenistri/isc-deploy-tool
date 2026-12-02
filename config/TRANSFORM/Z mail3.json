@@ -1,0 +1,57 @@
+{
+    "name": "Z mail3",
+    "type": "static",
+    "attributes": {
+        "mailValue": {
+            "type": "firstValid",
+            "attributes": {
+                "ignoreErrors": true,
+                "values": [
+                    {
+                        "type": "substring",
+                        "attributes": {
+                            "begin": 0,
+                            "end": {
+                                "type": "indexOf",
+                                "attributes": {
+                                    "substring": "@",
+                                    "input": {
+                                        "type": "accountAttribute",
+                                        "attributes": {
+                                            "sourceName": "Cajamar-IDNow",
+                                            "attributeName": "email"
+                                        }
+                                    }
+                                }
+                            },
+                            "input": {
+                                "type": "accountAttribute",
+                                "attributes": {
+                                    "sourceName": "Cajamar-IDNow",
+                                    "attributeName": "email"
+                                }
+                            }
+                        }
+                    },
+                    "vacio"
+                ]
+            }
+        },
+        "domainValue": {
+            "type": "concat",
+            "attributes": {
+                "values": [
+                    "@",
+                    {
+                        "attributes": {
+                            "id": "emailDomain"
+                        },
+                        "type": "reference"
+                    }
+                ]
+            }
+        },
+        "value": "#if($mailValue == \"vacio\")#else$mailValue$domainValue#end"
+    },
+    "internal": false
+}

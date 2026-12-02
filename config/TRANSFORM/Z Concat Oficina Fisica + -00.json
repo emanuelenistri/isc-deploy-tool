@@ -1,0 +1,16 @@
+{
+    "name": "Z Concat Oficina Fisica + -00",
+    "type": "concat",
+    "attributes": {
+        "values": [
+            {
+                "type": "identityAttribute",
+                "attributes": {
+                    "name": "physicalOffice"
+                }
+            },
+            "-00"
+        ]
+    },
+    "internal": false
+}

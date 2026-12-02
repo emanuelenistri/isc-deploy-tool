@@ -1,0 +1,51 @@
+{
+    "name": "Transform-mail-test-firstValid",
+    "type": "firstValid",
+    "attributes": {
+        "values": [
+            {
+                "type": "concat",
+                "attributes": {
+                    "values": [
+                        {
+                            "type": "substring",
+                            "attributes": {
+                                "begin": 0,
+                                "end": {
+                                    "type": "indexOf",
+                                    "attributes": {
+                                        "substring": "@",
+                                        "input": {
+                                            "type": "accountAttribute",
+                                            "attributes": {
+                                                "sourceName": "Active Directory LAB SIA",
+                                                "attributeName": "givenName"
+                                            }
+                                        }
+                                    }
+                                },
+                                "input": {
+                                    "type": "accountAttribute",
+                                    "attributes": {
+                                        "sourceName": "Active Directory LAB SIA",
+                                        "attributeName": "givenName"
+                                    }
+                                }
+                            }
+                        },
+                        "@",
+                        {
+                            "type": "reference",
+                            "attributes": {
+                                "id": "emailDomain"
+                            }
+                        }
+                    ]
+                }
+            },
+            ""
+        ],
+        "ignoreErrors": true
+    },
+    "internal": false
+}

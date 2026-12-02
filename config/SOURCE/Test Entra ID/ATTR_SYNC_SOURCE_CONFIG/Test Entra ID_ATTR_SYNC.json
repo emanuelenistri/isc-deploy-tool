@@ -1,0 +1,26 @@
+{
+    "attributes": [
+        {
+            "displayName": "att_display_name",
+            "name": "displayName",
+            "target": "displayName",
+            "enabled": false
+        },
+        {
+            "displayName": "att_first_name",
+            "name": "firstname",
+            "target": "givenName",
+            "enabled": false
+        },
+        {
+            "displayName": "att_last_name",
+            "name": "lastname",
+            "target": "surname",
+            "enabled": false
+        }
+    ],
+    "source": {
+        "name": null,
+        "type": "SOURCE"
+    }
+}

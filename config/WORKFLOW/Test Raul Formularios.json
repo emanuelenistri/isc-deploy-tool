@@ -1,0 +1,72 @@
+{
+    "definition": {
+        "start": "HTTP Request",
+        "steps": {
+            "End Step - Success": {
+                "actionId": "sp:operator-success",
+                "displayName": "",
+                "type": "success"
+            },
+            "HTTP Request": {
+                "actionId": "sp:http",
+                "attributes": {
+                    "jsonRequestBody": {
+                        "attributes": {
+                            "apellido": "{{$.trigger.formData.apellido}}",
+                            "correo": "{{$.trigger.formData.correo}}",
+                            "id": "{{$.trigger.formData.id}}",
+                            "nombre": "{{$.trigger.formData.nombre}}",
+                            "sourceId": "a57560a1baaa487f81ec2acfae52d0c0"
+                        }
+                    },
+                    "method": "post",
+                    "param_authenticationRef": "oauth",
+                    "param_oauth": {
+                        "mapping": {
+                            "auth_client_id": "clientId",
+                            "auth_client_secret": "clientSecret",
+                            "auth_credential_location": "credentialLocation",
+                            "auth_token_url": "tokenURL"
+                        },
+                        "paramID": "Token Workflows Raul",
+                        "paramType": "1.4",
+                        "refID": "fae82893-82c0-47a8-9f0e-8831810b1ff9"
+                    },
+                    "param_oauth_scopes": {
+                        "mapping": {
+                            "auth_scopes": "scopes"
+                        },
+                        "paramID": "",
+                        "paramType": "3.1"
+                    },
+                    "requestContentType": "json",
+                    "requestHeaders": {},
+                    "url": "https://partner8943.api.identitynow-demo.com/v2025/accounts"
+                },
+                "displayName": "",
+                "nextStep": "End Step - Success",
+                "type": "action",
+                "versionNumber": 3
+            }
+        }
+    },
+    "owner": {
+        "type": "IDENTITY",
+        "name": "rcgalvez"
+    },
+    "trigger": {
+        "type": "EVENT",
+        "mode": "basic",
+        "attributes": {
+            "filter.$": "$[?(@.formDefinitionId == 'Test Raúl')]",
+            "formDefinitionId": "Test Raúl",
+            "id": "sp:form-submitted",
+            "integrationId": null
+        }
+    },
+    "name": "Test Raul Formularios",
+    "description": "Workflow para crear usuarios cuando se lance un formulario",
+    "executionCount": 0,
+    "failureCount": 0,
+    "enabled": true
+}

@@ -1,0 +1,45 @@
+{
+    "definition": {
+        "start": "Get Accounts",
+        "steps": {
+            "Get Accounts": {
+                "actionId": "sp:get-accounts",
+                "attributes": {},
+                "nextStep": "Manage Access",
+                "type": "action",
+                "versionNumber": 1
+            },
+            "Manage Access": {
+                "actionId": "sp:access:manage",
+                "attributes": {
+                    "requestType": "REVOKE_ACCESS"
+                },
+                "nextStep": "Manage ServiceNow Ticket",
+                "type": "action",
+                "versionNumber": 1
+            },
+            "Manage ServiceNow Ticket": {
+                "actionId": "sp:snow",
+                "attributes": {},
+                "type": "action",
+                "versionNumber": 1
+            }
+        }
+    },
+    "owner": {
+        "type": "IDENTITY",
+        "name": "alejandro.fernandez"
+    },
+    "trigger": {
+        "type": "EXTERNAL",
+        "attributes": {
+            "id": "idn:external-http",
+            "integrationId": null
+        }
+    },
+    "name": "Movement",
+    "description": "",
+    "executionCount": 0,
+    "failureCount": 0,
+    "enabled": false
+}

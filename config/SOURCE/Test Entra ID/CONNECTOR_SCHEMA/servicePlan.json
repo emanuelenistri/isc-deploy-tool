@@ -1,0 +1,100 @@
+{
+    "nativeObjectType": "servicePlan",
+    "identityAttribute": "objectId",
+    "displayAttribute": "displayName",
+    "hierarchyAttribute": null,
+    "includePermissions": false,
+    "features": [],
+    "configuration": {},
+    "attributes": [
+        {
+            "name": "objectId",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": "Unique identifier for the service plan which is a combination of skuId and servicePlanId separated by colon (:).",
+            "isMulti": false,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+        },
+        {
+            "name": "skuId",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": "Unique identifier (GUID) for the License Pack.",
+            "isMulti": false,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+        },
+        {
+            "name": "skuPartNumber",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": "The SKU part number of the License Pack. For example, AAD_PREMIUM.",
+            "isMulti": false,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+        },
+        {
+            "name": "appliesTo",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": "Object types to which the license pack can be assigned. For example: User, Company.",
+            "isMulti": false,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+        },
+        {
+            "name": "displayName",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": "Display name of service plan which is a combination of skuPartNumber and servicePlanName separated by colon (:).",
+            "isMulti": false,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+        },
+        {
+            "name": "servicePlanId",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": "Unique identifier of the service plan.",
+            "isMulti": false,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+        },
+        {
+            "name": "servicePlanName",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": "The name of the service plan.",
+            "isMulti": false,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+        },
+        {
+            "name": "provisioningStatus",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": "The provisioning status of the service plan.",
+            "isMulti": false,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+        }
+    ],
+    "name": "servicePlan"
+}

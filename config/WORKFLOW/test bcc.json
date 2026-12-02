@@ -1,0 +1,15 @@
+{
+    "definition": {
+        "steps": {}
+    },
+    "owner": {
+        "type": "IDENTITY",
+        "name": "smenendezp"
+    },
+    "trigger": null,
+    "name": "test bcc",
+    "description": "",
+    "executionCount": 0,
+    "failureCount": 0,
+    "enabled": false
+}

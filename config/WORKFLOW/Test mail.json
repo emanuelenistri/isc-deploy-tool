@@ -1,0 +1,50 @@
+{
+    "definition": {
+        "start": "Send Email",
+        "steps": {
+            "End Step - Success": {
+                "displayName": "",
+                "type": "success"
+            },
+            "Send Email": {
+                "actionId": "sp:send-email",
+                "attributes": {
+                    "body": "HOLA",
+                    "context": {},
+                    "from": "",
+                    "recipientEmailList": [
+                        "smenendezp@sia.es"
+                    ],
+                    "subject": "Test"
+                },
+                "description": "",
+                "displayName": "",
+                "nextStep": "End Step - Success",
+                "type": "action",
+                "versionNumber": 2
+            }
+        }
+    },
+    "owner": {
+        "type": "IDENTITY",
+        "name": "rcgalvez"
+    },
+    "trigger": {
+        "type": "SCHEDULED",
+        "attributes": {
+            "cronString": "0 0 * * *",
+            "dailyTimes": [
+                "1969-12-31T23:00:00.000Z"
+            ],
+            "frequency": "daily",
+            "id": "idn:cron-schedule",
+            "integrationId": null,
+            "timeZone": "Europe/Madrid"
+        }
+    },
+    "name": "Test mail",
+    "description": "",
+    "executionCount": 0,
+    "failureCount": 0,
+    "enabled": false
+}

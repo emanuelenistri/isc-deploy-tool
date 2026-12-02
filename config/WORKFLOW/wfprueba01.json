@@ -1,0 +1,64 @@
+{
+    "definition": {
+        "start": "Compare Strings",
+        "steps": {
+            "Compare Strings": {
+                "choiceList": [
+                    {
+                        "comparator": "StringEquals",
+                        "nextStep": "Send Email",
+                        "variableA.$": "$.trigger.attributes.department",
+                        "variableB": "Sales"
+                    }
+                ],
+                "defaultStep": "End Step - Failure",
+                "description": "Test Welcome Email Trigger",
+                "displayName": "",
+                "type": "choice"
+            },
+            "End Step - Failure": {
+                "description": "Test workflow failed",
+                "displayName": "",
+                "failureDetails": "Test workflow failed",
+                "failureName": "Sales Email Send Failure",
+                "type": "failure"
+            },
+            "End Step - Success": {
+                "displayName": "",
+                "type": "success"
+            },
+            "Send Email": {
+                "actionId": "sp:send-email",
+                "attributes": {
+                    "body": "Hello, and welcome to the Sales team!",
+                    "context": {},
+                    "recipientEmailList": [
+                        "lmmartinez@sia.es"
+                    ],
+                    "subject": null
+                },
+                "description": "Welcome New Hire",
+                "displayName": "",
+                "nextStep": "End Step - Success",
+                "type": "action",
+                "versionNumber": 2
+            }
+        }
+    },
+    "owner": {
+        "type": "IDENTITY",
+        "name": "lmmartinez"
+    },
+    "trigger": {
+        "type": "EVENT",
+        "attributes": {
+            "id": "idn:identity-created",
+            "integrationId": null
+        }
+    },
+    "name": "wfprueba01",
+    "description": "",
+    "executionCount": 0,
+    "failureCount": 0,
+    "enabled": false
+}

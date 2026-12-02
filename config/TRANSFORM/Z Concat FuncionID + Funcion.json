@@ -1,0 +1,22 @@
+{
+    "name": "Z Concat FuncionID + Funcion",
+    "type": "concat",
+    "attributes": {
+        "values": [
+            {
+                "attributes": {
+                    "name": "jobId"
+                },
+                "type": "identityAttribute"
+            },
+            ".",
+            {
+                "attributes": {
+                    "name": "job"
+                },
+                "type": "identityAttribute"
+            }
+        ]
+    },
+    "internal": false
+}

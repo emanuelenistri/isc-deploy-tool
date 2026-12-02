@@ -1,0 +1,659 @@
+{
+    "nativeObjectType": "account",
+    "identityAttribute": "objectId",
+    "displayAttribute": "userPrincipalName",
+    "hierarchyAttribute": null,
+    "includePermissions": false,
+    "features": [],
+    "configuration": {},
+    "attributes": [
+        {
+            "name": "accountEnabled",
+            "nativeName": null,
+            "type": "BOOLEAN",
+            "schema": null,
+            "description": "True if the account is enabled; otherwise, false",
+            "isMulti": false,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+        },
+        {
+            "name": "assignedLicenses",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": "The licenses that are assigned to the user",
+            "isMulti": false,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+        },
+        {
+            "name": "assignedPlans",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": {
+                "type": "CONNECTOR_SCHEMA",
+                "name": "servicePlan"
+            },
+            "description": "The plans that are assigned to the user",
+            "isMulti": true,
+            "isEntitlement": true,
+            "isGroup": true,
+            "isManaged": false
+        },
+        {
+            "name": "azureRoleAssignments",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": {
+                "type": "CONNECTOR_SCHEMA",
+                "name": "azureRoleAssignment"
+            },
+            "description": "Azure Role Assignments assigned to user",
+            "isMulti": true,
+            "isEntitlement": true,
+            "isGroup": true,
+            "isManaged": false
+        },
+        {
+            "name": "city",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": "The city in which the user is located",
+            "isMulti": false,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+        },
+        {
+            "name": "country",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": "The country/region in which the user is located",
+            "isMulti": false,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+        },
+        {
+            "name": "department",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": "The name for the department in which the user works",
+            "isMulti": false,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+        },
+        {
+            "name": "dirSyncEnabled",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": "Indicates whether this object was synced from the on-premises directory",
+            "isMulti": false,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+        },
+        {
+            "name": "disabledPlans",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": "The plans that are not assigned to user",
+            "isMulti": true,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+        },
+        {
+            "name": "displayName",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": "The name displayed in the address book for the user",
+            "isMulti": false,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+        },
+        {
+            "name": "facsimileTelephoneNumber",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": "The telephone number of the user's business fax machine",
+            "isMulti": false,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+        },
+        {
+            "name": "givenName",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": "First name of user",
+            "isMulti": false,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+        },
+        {
+            "name": "groups",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": {
+                "type": "CONNECTOR_SCHEMA",
+                "name": "group"
+            },
+            "description": "Groups assigned to a user",
+            "isMulti": true,
+            "isEntitlement": true,
+            "isGroup": true,
+            "isManaged": false
+        },
+        {
+            "name": "appRoleAssignments",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": {
+                "type": "CONNECTOR_SCHEMA",
+                "name": "applicationRole"
+            },
+            "description": "Application roles assigned to a user",
+            "isMulti": true,
+            "isEntitlement": true,
+            "isGroup": true,
+            "isManaged": false
+        },
+        {
+            "name": "immutableId",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": "This property is used to associate an on-premises Active\n\t\t\t\t\tDirectory user account to their Microsoft Entra user object",
+            "isMulti": false,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+        },
+        {
+            "name": "jobTitle",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": "The user’s job title",
+            "isMulti": false,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+        },
+        {
+            "name": "lastDirSyncTime",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": "Indicates the last time at which the object was synced with the on-premises directory",
+            "isMulti": false,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+        },
+        {
+            "name": "mail",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": "The SMTP address for the user, for example, \"john@contoso.onmicrosoft.com\"",
+            "isMulti": false,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+        },
+        {
+            "name": "signInNames",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": "Specifies the collection of sign-in names for a local account in an Azure Active Directory B2C tenant",
+            "isMulti": true,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+        },
+        {
+            "name": "userIdentities",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": "Specifies the collection of userIdentities for a social user account in an Azure Active Directory B2C tenant",
+            "isMulti": true,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+        },
+        {
+            "name": "creationType",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": "Indicates whether the user account is a local account for an Azure Active Directory B2C tenant",
+            "isMulti": false,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+        },
+        {
+            "name": "mailNickname",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": "The mail alias for the user",
+            "isMulti": false,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+        },
+        {
+            "name": "mobile",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": "The primary cellular telephone number for the user",
+            "isMulti": false,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+        },
+        {
+            "name": "objectId",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": "The unique identifier for the user",
+            "isMulti": false,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+        },
+        {
+            "name": "onPremisesSecurityIdentifier",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": "Contains the on-premises security identifier (SID) for the user that was synchronized from on-premises to the cloud",
+            "isMulti": false,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+        },
+        {
+            "name": "otherMails",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": "A list of additional email addresses for the user",
+            "isMulti": true,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+        },
+        {
+            "name": "passwordPolicies",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": "Specifies password policies for the user",
+            "isMulti": false,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+        },
+        {
+            "name": "physicalDeliveryOfficeName",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": "The office location in the user's place of business",
+            "isMulti": false,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+        },
+        {
+            "name": "postalCode",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": "The ZIP OR postal code for the user's postal address",
+            "isMulti": false,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+        },
+        {
+            "name": "preferredLanguage",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": "Preferred written or spoken language for a person",
+            "isMulti": false,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+        },
+        {
+            "name": "proxyAddresses",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": "Proxy addresses, for example: [\"SMTP: bob@contoso.com\", \"smtp: bob@sales.contoso.com\"]",
+            "isMulti": true,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+        },
+        {
+            "name": "roles",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": {
+                "type": "CONNECTOR_SCHEMA",
+                "name": "role"
+            },
+            "description": "Administrator Role assigned to user",
+            "isMulti": true,
+            "isEntitlement": true,
+            "isGroup": true,
+            "isManaged": false
+        },
+        {
+            "name": "sipProxyAddress",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": "Specifies the voice over IP (VOIP) session initiation protocol (SIP) address for the user",
+            "isMulti": false,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+        },
+        {
+            "name": "state",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": "The state or province in the user's address",
+            "isMulti": false,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+        },
+        {
+            "name": "streetAddress",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": "The street address of the user's place of business",
+            "isMulti": false,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+        },
+        {
+            "name": "surname",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": "Last name of the user",
+            "isMulti": false,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+        },
+        {
+            "name": "telephoneNumber",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": "The primary telephone number of the user's place of business",
+            "isMulti": false,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+        },
+        {
+            "name": "usageLocation",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": "A two letter country code indicating usage location",
+            "isMulti": false,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+        },
+        {
+            "name": "userPrincipalName",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": "The user principal name (UPN) of the user",
+            "isMulti": false,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+        },
+        {
+            "name": "userType",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": "Type of the user",
+            "isMulti": false,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+        },
+        {
+            "name": "manager",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": "Manager of the user",
+            "isMulti": false,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+        },
+        {
+            "name": "riskLevel",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": "Level of the detected risky user",
+            "isMulti": false,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+        },
+        {
+            "name": "riskState",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": "State of the user's risk",
+            "isMulti": false,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+        },
+        {
+            "name": "riskDetail",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": "Details of the detected risk",
+            "isMulti": false,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+        },
+        {
+            "name": "riskLastUpdatedDateTime",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": "The date and time that the risky user was last updated",
+            "isMulti": false,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+        },
+        {
+            "name": "channels",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": {
+                "type": "CONNECTOR_SCHEMA",
+                "name": "channel"
+            },
+            "description": "List of channel membership of a user",
+            "isMulti": true,
+            "isEntitlement": true,
+            "isGroup": true,
+            "isManaged": false
+        },
+        {
+            "name": "azureEligibleRoles",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": {
+                "type": "CONNECTOR_SCHEMA",
+                "name": "azureEligibleRole"
+            },
+            "description": "List of Azure Eligible Roles",
+            "isMulti": true,
+            "isEntitlement": true,
+            "isGroup": true,
+            "isManaged": false
+        },
+        {
+            "name": "azureActiveRoles",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": {
+                "type": "CONNECTOR_SCHEMA",
+                "name": "azureActiveRole"
+            },
+            "description": "List of Azure Active Roles",
+            "isMulti": true,
+            "isEntitlement": true,
+            "isGroup": true,
+            "isManaged": false
+        },
+        {
+            "name": "azureADEligibleRoles",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": {
+                "type": "CONNECTOR_SCHEMA",
+                "name": "azureADEligibleRole"
+            },
+            "description": "List of Microsoft Entra ID Eligible Roles",
+            "isMulti": true,
+            "isEntitlement": true,
+            "isGroup": true,
+            "isManaged": false
+        },
+        {
+            "name": "azureADActiveRoles",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": {
+                "type": "CONNECTOR_SCHEMA",
+                "name": "azureADActiveRole"
+            },
+            "description": "List of Microsoft Entra ID Active Roles",
+            "isMulti": true,
+            "isEntitlement": true,
+            "isGroup": true,
+            "isManaged": false
+        },
+        {
+            "name": "azureADEligibleGroups",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": {
+                "type": "CONNECTOR_SCHEMA",
+                "name": "azureADEligibleGroup"
+            },
+            "description": "List of group object IDs for which the principal has PIM eligible membership (Entra PIM for Groups)",
+            "isMulti": true,
+            "isEntitlement": true,
+            "isGroup": true,
+            "isManaged": false
+        },
+        {
+            "name": "azureADActiveGroups",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": {
+                "type": "CONNECTOR_SCHEMA",
+                "name": "azureADActiveGroup"
+            },
+            "description": "List of group object IDs for which the principal has PIM active membership (Entra PIM for Groups)",
+            "isMulti": true,
+            "isEntitlement": true,
+            "isGroup": true,
+            "isManaged": false
+        },
+        {
+            "name": "accessPackages",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": {
+                "type": "CONNECTOR_SCHEMA",
+                "name": "accessPackage"
+            },
+            "description": "List of Access Packages assigned to user",
+            "isMulti": true,
+            "isEntitlement": true,
+            "isGroup": true,
+            "isManaged": false
+        },
+        {
+            "name": "employeeId",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": "Numerically identifies an employee within an organization",
+            "isMulti": false,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+        },
+        {
+            "name": "administrativeUnits",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": {
+                "type": "CONNECTOR_SCHEMA",
+                "name": "administrativeUnit"
+            },
+            "description": "List of Administrative Units to which user belongs to",
+            "isMulti": true,
+            "isEntitlement": true,
+            "isGroup": true,
+            "isManaged": false
+        }
+    ],
+    "name": "account"
+}

@@ -1,0 +1,13 @@
+{
+    "enabled": false,
+    "operations": [
+        "ACCOUNT_UPDATED",
+        "ACCOUNT_CREATED",
+        "ACCOUNT_DELETED"
+    ],
+    "allEntitlements": true,
+    "allNonEntitlementAttributes": false,
+    "selectedEntitlements": [],
+    "selectedNonEntitlementAttributes": [],
+    "caseSensitive": true
+}

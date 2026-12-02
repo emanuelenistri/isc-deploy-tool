@@ -1,0 +1,89 @@
+{
+    "nativeObjectType": "applicationRole",
+    "identityAttribute": "id",
+    "displayAttribute": "displayName",
+    "hierarchyAttribute": null,
+    "includePermissions": false,
+    "features": [],
+    "configuration": {},
+    "attributes": [
+        {
+            "name": "displayName",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": "The display name for the application role",
+            "isMulti": false,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+        },
+        {
+            "name": "spn_description",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": "Description of service principal",
+            "isMulti": false,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+        },
+        {
+            "name": "appRole_description",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": "Description of application role",
+            "isMulti": false,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+        },
+        {
+            "name": "id",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": "The unique identifier for the application role",
+            "isMulti": false,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+        },
+        {
+            "name": "allowedMemberTypes",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": "Allowed member types for application role",
+            "isMulti": true,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+        },
+        {
+            "name": "isEnabled",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": "States whether the application role is enabled or not",
+            "isMulti": false,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+        },
+        {
+            "name": "value",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": "Value of the application role",
+            "isMulti": false,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+        }
+    ],
+    "name": "applicationRole"
+}

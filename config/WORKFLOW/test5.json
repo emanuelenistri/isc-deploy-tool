@@ -1,0 +1,51 @@
+{
+    "definition": {
+        "start": "Send Email",
+        "steps": {
+            "End Step - Success": {
+                "actionId": "sp:operator-success",
+                "displayName": "",
+                "type": "success"
+            },
+            "Send Email": {
+                "actionId": "sp:send-email",
+                "attributes": {
+                    "body": "<p>Hola</p>",
+                    "context": {},
+                    "recipientEmailList": [
+                        "dmedinay@sia.es"
+                    ]
+                },
+                "displayName": "",
+                "nextStep": "End Step - Success",
+                "type": "action",
+                "versionNumber": 2
+            }
+        }
+    },
+    "owner": {
+        "type": "IDENTITY",
+        "name": "dmedinay"
+    },
+    "trigger": {
+        "type": "SCHEDULED",
+        "attributes": {
+            "cronString": "0 11,10,12,13 * * *",
+            "dailyTimes": [
+                "1970-01-01T10:00:00.000Z",
+                "1970-01-01T09:00:00.000Z",
+                "1970-01-01T11:00:00.000Z",
+                "1970-01-01T12:00:00.000Z"
+            ],
+            "frequency": "daily",
+            "id": "idn:cron-schedule",
+            "integrationId": null,
+            "timeZone": "Europe/Madrid"
+        }
+    },
+    "name": "test5",
+    "description": "",
+    "executionCount": 0,
+    "failureCount": 0,
+    "enabled": false
+}

@@ -1,0 +1,44 @@
+{
+    "name": "test E",
+    "description": "Es una prueba",
+    "enabled": true,
+    "owner": {
+        "type": "IDENTITY",
+        "name": "dmedinay"
+    },
+    "source": {
+        "type": "SOURCE",
+        "name": "Active Directory LAB SIA"
+    },
+    "entitlements": [
+        {
+            "sourceName": "Active Directory LAB SIA",
+            "name": "Account Operators",
+            "value": "CN=Account Operators,CN=Builtin,DC=seri,DC=sailpointdemo,DC=com",
+            "attribute": "memberOf"
+        },
+        {
+            "sourceName": "Active Directory LAB SIA",
+            "name": "AccountsPayable",
+            "value": "CN=AccountsPayable,OU=Groups,OU=Demo,DC=seri,DC=sailpointdemo,DC=com",
+            "attribute": "memberOf"
+        }
+    ],
+    "requestable": true,
+    "accessRequestConfig": {
+        "commentsRequired": null,
+        "denialCommentsRequired": null,
+        "approvalSchemes": [],
+        "reauthorizationRequired": false,
+        "requireEndDate": false,
+        "maxPermittedAccessDuration": null,
+        "formDefinitionId": null
+    },
+    "revocationRequestConfig": {
+        "approvalSchemes": []
+    },
+    "segments": [],
+    "provisioningCriteria": null,
+    "additionalOwners": [],
+    "privilegeLevel": null
+}

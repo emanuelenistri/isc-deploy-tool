@@ -1,0 +1,35 @@
+{
+    "name": "Z Comprobar y Asignar DNI",
+    "type": "conditional",
+    "attributes": {
+        "expression": "$dniValor eq vacio",
+        "positiveCondition": "$displayNameGenerado",
+        "negativeCondition": "$dniValor",
+        "dniValor": {
+            "type": "firstValid",
+            "attributes": {
+                "values": [
+                    {
+                        "type": "identityAttribute",
+                        "attributes": {
+                            "name": "uid"
+                        }
+                    },
+                    {
+                        "type": "static",
+                        "attributes": {
+                            "value": "vacio"
+                        }
+                    }
+                ]
+            }
+        },
+        "displayNameGenerado": {
+            "type": "reference",
+            "attributes": {
+                "id": "displayName"
+            }
+        }
+    },
+    "internal": false
+}

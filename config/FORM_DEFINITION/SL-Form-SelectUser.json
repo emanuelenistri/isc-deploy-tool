@@ -1,0 +1,59 @@
+{
+    "name": "SL-Form-SelectUser",
+    "description": "Select an existing SL user",
+    "owner": {
+        "type": "IDENTITY",
+        "name": "dmedinay"
+    },
+    "formInput": [],
+    "formElements": [
+        {
+            "id": "1184384881260",
+            "elementType": "SECTION",
+            "config": {
+                "alignment": "CENTER",
+                "description": "",
+                "formElements": [
+                    {
+                        "config": {
+                            "dataSource": {
+                                "config": {
+                                    "indices": [
+                                        "identities"
+                                    ],
+                                    "label": "attributes.displayName",
+                                    "query": "identityProfile.name:\"SL-IdentityProfile-External\"",
+                                    "sublabel": "attributes.email",
+                                    "value": "id"
+                                },
+                                "dataSourceType": "SEARCH_V2"
+                            },
+                            "forceSelect": true,
+                            "helpText": "Select the user.",
+                            "label": "Select SL User",
+                            "maximum": 1,
+                            "placeholder": "Search for a user",
+                            "required": true
+                        },
+                        "elementType": "SELECT",
+                        "id": "1572257056466",
+                        "key": "selectedUser",
+                        "validations": [
+                            {
+                                "validationType": "DATA_SOURCE"
+                            },
+                            {
+                                "validationType": "REQUIRED"
+                            }
+                        ]
+                    }
+                ],
+                "label": "Select User",
+                "labelStyle": "h2",
+                "showLabel": true
+            },
+            "validations": []
+        }
+    ],
+    "formConditions": []
+}

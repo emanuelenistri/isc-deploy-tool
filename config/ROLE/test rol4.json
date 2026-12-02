@@ -1,0 +1,34 @@
+{
+    "name": "test rol4",
+    "description": null,
+    "owner": {
+        "type": "IDENTITY",
+        "name": "dmedinay"
+    },
+    "entitlements": [],
+    "accessProfiles": [],
+    "membership": null,
+    "legacyMembershipInfo": null,
+    "enabled": false,
+    "requestable": false,
+    "accessRequestConfig": {
+        "commentsRequired": null,
+        "denialCommentsRequired": null,
+        "approvalSchemes": [],
+        "reauthorizationRequired": false,
+        "requireEndDate": false,
+        "maxPermittedAccessDuration": null,
+        "formDefinitionId": null
+    },
+    "revocationRequestConfig": {
+        "approvalSchemes": []
+    },
+    "segments": [],
+    "dimensional": false,
+    "dimensionRefs": [],
+    "accessModelMetadata": {
+        "attributes": []
+    },
+    "additionalOwners": [],
+    "privilegeLevel": null
+}

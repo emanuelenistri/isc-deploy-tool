@@ -1,0 +1,54 @@
+{
+    "definition": {
+        "start": "HTTP Request",
+        "steps": {
+            "End Step - Success": {
+                "actionId": "sp:operator-success",
+                "displayName": "",
+                "type": "success"
+            },
+            "HTTP Request": {
+                "actionId": "sp:http",
+                "attributes": {
+                    "jsonRequestBody": "{workflow_id:\"123456\"\n}",
+                    "method": "post",
+                    "param_authenticationRef": "header",
+                    "param_header": {
+                        "mapping": {
+                            "auth_header_name": "headerName",
+                            "auth_header_value": "headerValue"
+                        },
+                        "paramID": "token",
+                        "paramType": "1.3",
+                        "refID": "95df2bdf-f23a-4951-8576-3f4bc9c736aa"
+                    },
+                    "requestContentType": "json",
+                    "requestHeaders": {
+                        "content-type": "application/json"
+                    },
+                    "url": "https://htttp:\\\\"
+                },
+                "displayName": "",
+                "nextStep": "End Step - Success",
+                "type": "action",
+                "versionNumber": 3
+            }
+        }
+    },
+    "owner": {
+        "type": "IDENTITY",
+        "name": "cjoglar"
+    },
+    "trigger": {
+        "type": "EVENT",
+        "attributes": {
+            "id": "idn:account-updated",
+            "integrationId": null
+        }
+    },
+    "name": "testCJP",
+    "description": "",
+    "executionCount": 0,
+    "failureCount": 0,
+    "enabled": false
+}

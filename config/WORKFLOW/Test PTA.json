@@ -1,0 +1,15 @@
+{
+    "definition": {
+        "steps": {}
+    },
+    "owner": {
+        "type": "IDENTITY",
+        "name": "cjoglar"
+    },
+    "trigger": null,
+    "name": "Test PTA",
+    "description": "",
+    "executionCount": 0,
+    "failureCount": 0,
+    "enabled": false
+}

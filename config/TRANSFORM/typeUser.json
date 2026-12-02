@@ -1,0 +1,38 @@
+{
+    "name": "typeUser",
+    "type": "static",
+    "attributes": {
+        "internal": {
+            "attributes": {
+                "values": [
+                    {
+                        "attributes": {
+                            "sourceName": "BCC-Source-Internal",
+                            "attributeName": "firstName"
+                        },
+                        "type": "accountAttribute"
+                    },
+                    "null"
+                ]
+            },
+            "type": "firstValid"
+        },
+        "external": {
+            "attributes": {
+                "values": [
+                    {
+                        "attributes": {
+                            "sourceName": "BCC-Source-External",
+                            "attributeName": "firstName"
+                        },
+                        "type": "accountAttribute"
+                    },
+                    "null"
+                ]
+            },
+            "type": "firstValid"
+        },
+        "value": "#if($internal!=\"null\")Empleado#elseif($external!=\"null\")Externo#{else}otros#end"
+    },
+    "internal": false
+}

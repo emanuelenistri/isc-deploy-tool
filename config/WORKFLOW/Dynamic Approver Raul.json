@@ -1,0 +1,57 @@
+{
+    "definition": {
+        "start": "Approve Access Request",
+        "steps": {
+            "Approve Access Request": {
+                "actionId": "sp:approve-request",
+                "attributes": {
+                    "approvalId.$": "$.trigger.accessRequestId",
+                    "comment": "Comentario de prueba."
+                },
+                "displayName": "",
+                "nextStep": "Send Email",
+                "type": "action",
+                "versionNumber": 1
+            },
+            "End Step - Success": {
+                "actionId": "sp:operator-success",
+                "displayName": "",
+                "type": "success"
+            },
+            "Send Email": {
+                "actionId": "sp:send-email",
+                "attributes": {
+                    "body": "<p>${body}</p>",
+                    "context": {
+                        "body.$": "$"
+                    },
+                    "from": null,
+                    "recipientEmailList": [
+                        "cjoglar@sia.es"
+                    ],
+                    "subject": "Test"
+                },
+                "displayName": "",
+                "nextStep": "End Step - Success",
+                "type": "action",
+                "versionNumber": 2
+            }
+        }
+    },
+    "owner": {
+        "type": "IDENTITY",
+        "name": "rcgalvez"
+    },
+    "trigger": {
+        "type": "AccessRequestTrigger",
+        "attributes": {
+            "id": "idn:access-request-trigger",
+            "integrationId": null
+        }
+    },
+    "name": "Dynamic Approver Raul",
+    "description": "",
+    "executionCount": 0,
+    "failureCount": 0,
+    "enabled": false
+}

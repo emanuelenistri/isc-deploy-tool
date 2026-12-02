@@ -1,0 +1,9 @@
+{
+    "name": "Timestamp To Date",
+    "type": "dateFormat",
+    "attributes": {
+        "inputFormat": "MMM dd yyyy, HH:mm:ss.SSS",
+        "outputFormat": "yyyy/dd/MM"
+    },
+    "internal": false
+}

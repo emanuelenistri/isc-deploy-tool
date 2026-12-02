@@ -1,0 +1,75 @@
+{
+    "definition": {
+        "start": "Get Identity",
+        "steps": {
+            "End Step - Success": {
+                "displayName": "",
+                "type": "success"
+            },
+            "Get Identity": {
+                "actionId": "sp:get-identity",
+                "attributes": {
+                    "id.$": "$.trigger.identity.id"
+                },
+                "displayName": "",
+                "nextStep": "Get Identity 1",
+                "type": "action",
+                "versionNumber": 2
+            },
+            "Get Identity 1": {
+                "actionId": "sp:get-identity",
+                "attributes": {
+                    "id.$": "$.getIdentity.managerRef.id"
+                },
+                "displayName": "",
+                "nextStep": "Send Email",
+                "type": "action",
+                "versionNumber": 2
+            },
+            "Send Email": {
+                "actionId": "sp:send-email",
+                "attributes": {
+                    "body": "Hola {{$.getIdentity1.attributes.firstname}}, se ha creado la identidad {{$.trigger.attributes.name}} que tiene el atributo 'type' establecido en {{$.trigger.attributes.type}}.",
+                    "context": {},
+                    "from.$": "",
+                    "recipientEmailList.$": "$.getIdentity1.attributes.email",
+                    "subject": ""
+                },
+                "displayName": "",
+                "nextStep": "End Step - Success",
+                "type": "action",
+                "versionNumber": 2
+            }
+        }
+    },
+    "owner": {
+        "type": "IDENTITY",
+        "name": "smenendezp"
+    },
+    "trigger": {
+        "type": "EVENT",
+        "mode": "basic",
+        "attributes": {
+            "filter.$": "$.attributes[?(@.type == \"externo\")]",
+            "filterDefinition": {
+                "conditions": [
+                    {
+                        "operator": "==",
+                        "path": "type",
+                        "type": "string",
+                        "value": "externo"
+                    }
+                ],
+                "logic": "and",
+                "path": "attributes"
+            },
+            "id": "idn:identity-created",
+            "integrationId": null
+        }
+    },
+    "name": "becarios_atributo_type_externo_enviar_mail_a_manager",
+    "description": "",
+    "executionCount": 0,
+    "failureCount": 0,
+    "enabled": false
+}

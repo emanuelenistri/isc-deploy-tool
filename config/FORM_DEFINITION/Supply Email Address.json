@@ -1,0 +1,51 @@
+{
+    "name": "Supply Email Address",
+    "description": "An interactive form that allows the user to provide an email address for the user who is assigned as the group manager.",
+    "owner": {
+        "type": "IDENTITY",
+        "name": "cjoglar"
+    },
+    "formInput": [
+        {
+            "id": "comment",
+            "type": "STRING",
+            "label": "comment",
+            "description": ""
+        }
+    ],
+    "formElements": [
+        {
+            "id": "795112953218",
+            "elementType": "SECTION",
+            "config": {
+                "alignment": "LEFT",
+                "description": "",
+                "formElements": [
+                    {
+                        "config": {
+                            "default": "",
+                            "description": "",
+                            "helpText": "Provide the manager's email address.",
+                            "label": "{{ $.form.input.comment }}",
+                            "placeholder": "",
+                            "required": false
+                        },
+                        "elementType": "EMAIL",
+                        "id": "210389602543",
+                        "key": "managerEmailAddress",
+                        "validations": [
+                            {
+                                "validationType": "EMAIL"
+                            }
+                        ]
+                    }
+                ],
+                "label": "Email Address",
+                "labelStyle": "h5",
+                "showLabel": true
+            },
+            "validations": []
+        }
+    ],
+    "formConditions": []
+}

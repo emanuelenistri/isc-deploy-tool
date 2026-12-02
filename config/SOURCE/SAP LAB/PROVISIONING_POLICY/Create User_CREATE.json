@@ -1,0 +1,56 @@
+{
+    "subtypeId": null,
+    "name": "Create User",
+    "description": null,
+    "usageType": "CREATE",
+    "fields": [
+        {
+            "name": "User Name",
+            "transform": {
+                "type": "rule",
+                "attributes": {
+                    "name": "Create Unique Account ID"
+                }
+            },
+            "attributes": {
+                "template": "$(firstname)$(uniqueCounter)",
+                "cloudMaxUniqueChecks": "50",
+                "cloudMaxSize": "12",
+                "cloudRequired": "true"
+            },
+            "isRequired": true,
+            "type": "string",
+            "isMultiValued": false
+        },
+        {
+            "name": "password",
+            "transform": {
+                "type": "rule",
+                "attributes": {
+                    "name": "Create Password"
+                }
+            },
+            "attributes": {
+                "cloudRequired": "true"
+            },
+            "isRequired": true,
+            "type": "secret",
+            "isMultiValued": false
+        },
+        {
+            "name": "Last name",
+            "transform": {
+                "type": "identityAttribute",
+                "attributes": {
+                    "name": "lastname"
+                }
+            },
+            "attributes": {
+                "cloudRequired": "true"
+            },
+            "isRequired": true,
+            "type": "string",
+            "isMultiValued": false
+        }
+    ]
+}

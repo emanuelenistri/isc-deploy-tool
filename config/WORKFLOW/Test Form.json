@@ -1,0 +1,48 @@
+{
+    "definition": {
+        "start": "Send Email",
+        "steps": {
+            "End Step - Success": {
+                "actionId": "sp:operator-success",
+                "displayName": "",
+                "type": "success"
+            },
+            "Send Email": {
+                "actionId": "sp:send-email",
+                "attributes": {
+                    "body": "<p>Buenos dias,<br>Se ha inciado el formulario de creacion de Externos.</p>\n<p>El nombre de usuario es {{$.trigger.formData.nombre}}</p>\n<p>Un saludo,</p>",
+                    "context": {},
+                    "from": null,
+                    "recipientEmailList": [
+                        "cjoglar@sia.es"
+                    ],
+                    "replyTo": null,
+                    "subject": "Prueba Inicio Formulario"
+                },
+                "displayName": "",
+                "nextStep": "End Step - Success",
+                "type": "action",
+                "versionNumber": 2
+            }
+        }
+    },
+    "owner": {
+        "type": "IDENTITY",
+        "name": "cjoglar"
+    },
+    "trigger": {
+        "type": "EVENT",
+        "mode": "basic",
+        "attributes": {
+            "filter.$": "$[?(@.formDefinitionId == 'Test Ceci')]",
+            "formDefinitionId": "Test Ceci",
+            "id": "sp:form-submitted",
+            "integrationId": null
+        }
+    },
+    "name": "Test Form",
+    "description": "",
+    "executionCount": 0,
+    "failureCount": 0,
+    "enabled": true
+}

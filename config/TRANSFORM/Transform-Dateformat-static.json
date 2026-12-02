@@ -1,0 +1,21 @@
+{
+    "name": "Transform-Dateformat-static",
+    "type": "static",
+    "attributes": {
+        "fecha": {
+            "type": "dateFormat",
+            "attributes": {
+                "input": {
+                    "type": "identityAttribute",
+                    "attributes": {
+                        "name": "startDate"
+                    }
+                },
+                "inputFormat": "dd/MM/yyyy",
+                "outputFormat": "ddMMyyyy"
+            }
+        },
+        "value": "$fecha"
+    },
+    "internal": false
+}

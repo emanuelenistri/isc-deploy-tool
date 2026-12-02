@@ -1,0 +1,9 @@
+{
+    "name": "dateFormat_dd-MM-yyyy",
+    "type": "dateFormat",
+    "attributes": {
+        "inputFormat": "MM/d/yyyy h:mm:ss a z",
+        "outputFormat": "dd-MM-yyyy"
+    },
+    "internal": false
+}

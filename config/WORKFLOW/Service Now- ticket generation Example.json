@@ -1,0 +1,55 @@
+{
+    "definition": {
+        "start": "Manage ServiceNow Ticket",
+        "steps": {
+            "Manage ServiceNow Ticket": {
+                "actionId": "sp:snow",
+                "attributes": {
+                    "action": "create"
+                },
+                "nextStep": "Wait",
+                "type": "action",
+                "versionNumber": 1
+            },
+            "Manage ServiceNow Ticket 1": {
+                "actionId": "sp:snow",
+                "attributes": {
+                    "action": "update",
+                    "stateUpdate": "6"
+                },
+                "nextStep": "failure",
+                "type": "action",
+                "versionNumber": 1
+            },
+            "Wait": {
+                "actionId": "sp:sleep",
+                "attributes": {
+                    "duration": "20m",
+                    "type": "waitFor"
+                },
+                "nextStep": "Manage ServiceNow Ticket 1",
+                "type": "action",
+                "versionNumber": 1
+            },
+            "failure": {
+                "type": "failure"
+            }
+        }
+    },
+    "owner": {
+        "type": "IDENTITY",
+        "name": "alejandro.fernandez"
+    },
+    "trigger": {
+        "type": "EVENT",
+        "attributes": {
+            "id": "idn:access-request-post-approval",
+            "integrationId": null
+        }
+    },
+    "name": "Service Now- ticket generation Example",
+    "description": "Creates a ticket on every access request",
+    "executionCount": 0,
+    "failureCount": 0,
+    "enabled": false
+}

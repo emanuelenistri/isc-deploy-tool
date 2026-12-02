@@ -1,0 +1,294 @@
+{
+    "definition": {
+        "start": "Interactive Form",
+        "steps": {
+            "Compare Strings": {
+                "actionId": "sp:compare-strings",
+                "choiceList": [
+                    {
+                        "comparator": "StringEquals",
+                        "nextStep": "Interactive Form 1",
+                        "variableA": "{{$.hTTPRequest.body.length()}}",
+                        "variableB": "1"
+                    }
+                ],
+                "defaultStep": "End Step - No Change",
+                "displayName": "Validar una sola cuenta SL",
+                "type": "choice"
+            },
+            "Compare Strings 1": {
+                "actionId": "sp:compare-strings",
+                "choiceList": [
+                    {
+                        "comparator": "StringEquals",
+                        "nextStep": "HTTP Request 2",
+                        "variableA.$": "$.interactiveForm1.formData.confirmarBaja",
+                        "variableB": "SI"
+                    }
+                ],
+                "defaultStep": "End Step - No Change",
+                "displayName": "Confirmar baja",
+                "type": "choice"
+            },
+            "Compare Strings 2": {
+                "actionId": "sp:compare-strings",
+                "choiceList": [
+                    {
+                        "comparator": "StringEquals",
+                        "nextStep": "Compare Strings 3",
+                        "variableA": "{{$.hTTPRequest2.body.length()}}",
+                        "variableB": "1"
+                    }
+                ],
+                "defaultStep": "End Step - No Change",
+                "displayName": "Revalidar una sola cuenta SL",
+                "type": "choice"
+            },
+            "Compare Strings 3": {
+                "actionId": "sp:compare-strings",
+                "choiceList": [
+                    {
+                        "comparator": "StringEquals",
+                        "nextStep": "Define Variable",
+                        "variableA.$": "$.hTTPRequest2.body[0].id",
+                        "variableB.$": "$.hTTPRequest.body[0].id"
+                    }
+                ],
+                "defaultStep": "End Step - No Change",
+                "displayName": "Revalidar ID de cuenta",
+                "type": "choice"
+            },
+            "Compare Strings 4": {
+                "actionId": "sp:compare-strings",
+                "choiceList": [
+                    {
+                        "comparator": "StringGreaterThan",
+                        "nextStep": "HTTP Request 3",
+                        "variableA.$": "$.hTTPRequest2.body[0].attributes.fechaDeBaja",
+                        "variableB.$": "$.defineVariable.today"
+                    }
+                ],
+                "defaultStep": "End Step - No Change",
+                "displayName": "Validar fecha futura (ISO yyyy-MM-dd)",
+                "type": "choice"
+            },
+            "Compare Strings 5": {
+                "actionId": "sp:compare-strings",
+                "choiceList": [
+                    {
+                        "comparator": "StringMatches",
+                        "nextStep": "Compare Strings 6",
+                        "variableA.$": "$.hTTPRequest2.body[0].attributes.fechaDeBaja",
+                        "variableB": "^\\d{4}-\\d{2}-\\d{2}$"
+                    }
+                ],
+                "defaultStep": "End Step - No Change",
+                "displayName": "Validar formato fechaDeBaja",
+                "type": "choice"
+            },
+            "Compare Strings 6": {
+                "actionId": "sp:compare-strings",
+                "choiceList": [
+                    {
+                        "comparator": "StringMatches",
+                        "nextStep": "Compare Strings 4",
+                        "variableA.$": "$.defineVariable.today",
+                        "variableB": "^\\d{4}-\\d{2}-\\d{2}$"
+                    }
+                ],
+                "defaultStep": "End Step - No Change",
+                "displayName": "Validar formato fecha actual",
+                "type": "choice"
+            },
+            "Define Variable": {
+                "actionId": "sp:define-variable",
+                "attributes": {
+                    "id": "sp:define-variable",
+                    "variables": [
+                        {
+                            "description": "Fecha UTC actual yyyy-MM-dd",
+                            "name": "today",
+                            "transforms": [
+                                {
+                                    "id": "sp:transform:replace:string",
+                                    "input": {
+                                        "pattern": "^([0-9]{4}-[0-9]{2}-[0-9]{2})T.*$",
+                                        "replacement": "$1"
+                                    }
+                                }
+                            ],
+                            "variableA": "{{$.now()}}"
+                        }
+                    ]
+                },
+                "displayName": "Define Variable (Fecha actual UTC)",
+                "nextStep": "Compare Strings 5",
+                "type": "Mutation"
+            },
+            "End Step - No Change": {
+                "actionId": "sp:operator-success",
+                "displayName": "Fin sin modificación",
+                "type": "success"
+            },
+            "End Step - Success": {
+                "actionId": "sp:operator-success",
+                "displayName": "",
+                "type": "success"
+            },
+            "Get Identity": {
+                "actionId": "sp:get-identity",
+                "attributes": {
+                    "id.$": "$.interactiveForm.formData.selectedUser"
+                },
+                "description": "Retrieves the selected SL user identity",
+                "displayName": "",
+                "nextStep": "HTTP Request",
+                "type": "action",
+                "versionNumber": 2
+            },
+            "HTTP Request": {
+                "actionId": "sp:http",
+                "attributes": {
+                    "method": "get",
+                    "param_authenticationRef": "oauth",
+                    "param_oauth": {
+                        "mapping": {
+                            "auth_client_id": "clientId",
+                            "auth_client_secret": "clientSecret",
+                            "auth_credential_location": "credentialLocation",
+                            "auth_token_url": "tokenURL"
+                        },
+                        "paramID": "SL-Parameter-APISailPointOAuth2Credentials",
+                        "paramType": "1.4",
+                        "refID": "81c085f4-fff4-4421-872b-1545156a5b47"
+                    },
+                    "requestContentType": "json",
+                    "url": "https://partner8943.api.identitynow-demo.com/accounts/v1",
+                    "urlParams": {
+                        "filters": "identityId eq \"{{$.getIdentity.id}}\" and sourceId eq \"a57560a1baaa487f81ec2acfae52d0c0\""
+                    }
+                },
+                "description": "Retrieves the current attributes of the SL source account",
+                "displayName": "HTTP Request (Get SL Account)",
+                "nextStep": "Compare Strings",
+                "type": "action",
+                "versionNumber": 3
+            },
+            "HTTP Request 2": {
+                "actionId": "sp:http",
+                "attributes": {
+                    "method": "get",
+                    "param_authenticationRef": "oauth",
+                    "param_oauth": {
+                        "mapping": {
+                            "auth_client_id": "clientId",
+                            "auth_client_secret": "clientSecret",
+                            "auth_credential_location": "credentialLocation",
+                            "auth_token_url": "tokenURL"
+                        },
+                        "paramID": "SL-Parameter-APISailPointOAuth2Credentials",
+                        "paramType": "1.4",
+                        "refID": "81c085f4-fff4-4421-872b-1545156a5b47"
+                    },
+                    "requestContentType": "json",
+                    "url": "https://partner8943.api.identitynow-demo.com/accounts/v1",
+                    "urlParams": {
+                        "filters": "identityId eq \"{{$.getIdentity.id}}\" and sourceId eq \"a57560a1baaa487f81ec2acfae52d0c0\""
+                    }
+                },
+                "description": "Retrieves the current attributes of the SL source account",
+                "displayName": "HTTP Request (Revalidar cuenta SL)",
+                "nextStep": "Compare Strings 2",
+                "type": "action",
+                "versionNumber": 3
+            },
+            "HTTP Request 3": {
+                "actionId": "sp:http",
+                "attributes": {
+                    "jsonPatchRequestBody": [
+                        {
+                            "op": "add",
+                            "path": "/attributes/fechaDeBaja",
+                            "value.$": "$.defineVariable.today"
+                        }
+                    ],
+                    "method": "patch",
+                    "param_authenticationRef": "oauth",
+                    "param_oauth": {
+                        "mapping": {
+                            "auth_client_id": "clientId",
+                            "auth_client_secret": "clientSecret",
+                            "auth_credential_location": "credentialLocation",
+                            "auth_token_url": "tokenURL"
+                        },
+                        "paramID": "SL-Parameter-APISailPointOAuth2Credentials",
+                        "paramType": "1.4",
+                        "refID": "81c085f4-fff4-4421-872b-1545156a5b47"
+                    },
+                    "requestContentType": "json-patch+json",
+                    "requestHeaders": {
+                        "Content-Type": "application/json-patch+json"
+                    },
+                    "url": "https://partner8943.api.identitynow-demo.com/accounts/v1/{{$.hTTPRequest2.body[0].id}}"
+                },
+                "description": "Establece la fecha de fin al día actual",
+                "displayName": "HTTP Request (Dar de baja)",
+                "nextStep": "End Step - Success",
+                "type": "action",
+                "versionNumber": 3
+            },
+            "Interactive Form": {
+                "actionId": "sp:interactive-form",
+                "attributes": {
+                    "formDefinitionId": "SL-Form-SelectUser",
+                    "interactiveProcessId.$": "$.trigger.interactiveProcessId",
+                    "message": "<p>Selecciona el usuario SL que deseas dar de baja.</p>",
+                    "ownerId.$": "$.trigger.launchedBy.id",
+                    "title": "Seleccionar usuario activo"
+                },
+                "displayName": "Interactive Form (Select User)",
+                "nextStep": "Get Identity",
+                "type": "action",
+                "versionNumber": 1
+            },
+            "Interactive Form 1": {
+                "actionId": "sp:interactive-form",
+                "attributes": {
+                    "formDefinitionId": "SL-Form-ModifyUser",
+                    "inputForForm_apellido.$": "$.hTTPRequest.body[0].attributes.apellido",
+                    "inputForForm_correo.$": "$.hTTPRequest.body[0].attributes.correo",
+                    "inputForForm_curentManager.$": "$.getIdentity.managerRef.name",
+                    "inputForForm_nif.$": "$.hTTPRequest.body[0].attributes.NIF",
+                    "inputForForm_nombre.$": "$.hTTPRequest.body[0].attributes.nombre",
+                    "inputForForm_userId.$": "$.hTTPRequest.body[0].attributes.id",
+                    "interactiveProcessId.$": "$.trigger.interactiveProcessId",
+                    "message": "<p>Formulario provisional. Sustituir por el formulario de confirmación de baja antes de habilitar.</p>",
+                    "ownerId.$": "$.trigger.launchedBy.id",
+                    "title": "Confirmar baja (formulario provisional; no ejecutar)"
+                },
+                "description": "Solicita confirmación de la baja",
+                "displayName": "Interactive Form (Sustituir por confirmación de baja)",
+                "nextStep": "Compare Strings 1",
+                "type": "action",
+                "versionNumber": 1
+            }
+        }
+    },
+    "owner": {
+        "type": "IDENTITY",
+        "name": "dmedinay"
+    },
+    "trigger": {
+        "type": "EVENT",
+        "attributes": {
+            "filter.$": "$[?(@.workflowId == 'SL-Workflow-DeshabilitarUsuario')]",
+            "id": "idn:interactive-process-launched",
+            "integrationId": null
+        }
+    },
+    "name": "SL-Workflow-DeshabilitarUsuario",
+    "description": "Baja de usuario de SL: establece fechaDeBaja al día actual UTC, previa confirmación y validación.",
+    "executionCount": 0,
+    "failureCount": 0,
+    "enabled": false
+}

@@ -1,0 +1,12 @@
+{
+    "description": "Es una prueba para importar roles",
+    "owner": {
+        "displayName": "rcgalvez rcgalvez",
+        "emailAddress": "rcgalvez@sia.es",
+        "type": "IDENTITY",
+        "name": "rcgalvez"
+    },
+    "memberCount": 1,
+    "connectionCount": 7,
+    "name": "Test GG Raul"
+}

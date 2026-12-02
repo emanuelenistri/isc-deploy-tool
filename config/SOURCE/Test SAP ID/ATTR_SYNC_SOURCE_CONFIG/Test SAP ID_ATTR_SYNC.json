@@ -1,0 +1,44 @@
+{
+    "attributes": [
+        {
+            "displayName": "IdentityNow Username",
+            "name": "uid",
+            "target": "User Name",
+            "enabled": false
+        },
+        {
+            "displayName": "att_first_name",
+            "name": "firstname",
+            "target": "First Name",
+            "enabled": false
+        },
+        {
+            "displayName": "att_last_name",
+            "name": "lastname",
+            "target": "Last Name",
+            "enabled": false
+        },
+        {
+            "displayName": "att_display_name",
+            "name": "displayName",
+            "target": "Display Name",
+            "enabled": false
+        },
+        {
+            "displayName": "att_email",
+            "name": "email",
+            "target": "Email",
+            "enabled": false
+        },
+        {
+            "displayName": "userType",
+            "name": "userType",
+            "target": "User Type",
+            "enabled": false
+        }
+    ],
+    "source": {
+        "name": null,
+        "type": "SOURCE"
+    }
+}

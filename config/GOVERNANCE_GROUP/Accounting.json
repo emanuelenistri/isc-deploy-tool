@@ -1,0 +1,12 @@
+{
+    "description": "Accounting",
+    "owner": {
+        "displayName": "Aaron.Nichols",
+        "emailAddress": null,
+        "type": "IDENTITY",
+        "name": "Aaron.Nichols"
+    },
+    "memberCount": 0,
+    "connectionCount": 1,
+    "name": "Accounting"
+}

@@ -1,0 +1,114 @@
+{
+    "description": "Prueba conexion SAP LAB",
+    "owner": {
+        "type": "IDENTITY",
+        "name": "cjoglar"
+    },
+    "cluster": {
+        "type": "CLUSTER",
+        "name": "SL-LAB-CLUSTER"
+    },
+    "accountCorrelationConfig": {
+        "type": "ACCOUNT_CORRELATION_CONFIG",
+        "name": "SAP LAB Account Correlation Config"
+    },
+    "accountCorrelationRule": null,
+    "managerCorrelationMapping": null,
+    "managerCorrelationRule": null,
+    "beforeProvisioningRule": null,
+    "schemas": [
+        {
+            "configuration": {},
+            "type": "CONNECTOR_SCHEMA",
+            "name": "account"
+        },
+        {
+            "configuration": {},
+            "type": "CONNECTOR_SCHEMA",
+            "name": "contractualusertype"
+        },
+        {
+            "configuration": {},
+            "type": "CONNECTOR_SCHEMA",
+            "name": "profile"
+        },
+        {
+            "configuration": {
+                "childHierarchy": "true",
+                "descriptionAttribute": "Description"
+            },
+            "type": "CONNECTOR_SCHEMA",
+            "name": "group"
+        }
+    ],
+    "passwordPolicies": null,
+    "features": [
+        "ARM_CHANGELOG_EXTRACT",
+        "ARM_SECURITY_EXTRACT",
+        "ARM_UTILIZATION_EXTRACT",
+        "AUTHENTICATE",
+        "ENABLE",
+        "NO_GROUP_PERMISSIONS_PROVISIONING",
+        "PASSWORD",
+        "PROVISIONING",
+        "SEARCH",
+        "SYNC_PROVISIONING",
+        "UNLOCK"
+    ],
+    "type": "SAP - Direct",
+    "connector": "sap-angularsc",
+    "connectorClass": "sailpoint.connector.SAPConnector",
+    "connectorAttributes": {
+        "healthCheckTimeout": 30,
+        "jco.client.snc_qop": "8",
+        "load-by-sysclassloader": [
+            "sapjco3.jar"
+        ],
+        "supportsDeltaAgg": "true",
+        "BasisVersion": "700",
+        "systemID": "42",
+        "skipInactiveRoles": "true",
+        "pageSize": "50000",
+        "useClientLanguageForLicense": "true",
+        "connectionType": "direct",
+        "retryableErrors": [
+            "Server is not operational",
+            "Connect to SAP gateway failed"
+        ],
+        "enableProvisioningFeature": true,
+        "password": "********",
+        "appTemplateData": "{\"whiteListedAttributes\":[\"enableProvisioningFeature\"]}",
+        "hasFullAggregationCompleted": true,
+        "connector_files": "libsapjco3.so,sapjco3.jar",
+        "host": "10.10.3.123",
+        "sourceConnected": true,
+        "clientLanguage": "EN",
+        "connectorFileUploadHistory": {
+            "libsapjco3.so": "2024-08-12T08:16:27.895485Z",
+            "sapjco3.jar": "2024-08-12T08:16:26.357988Z"
+        },
+        "deleteThresholdPercentage": 10,
+        "clientNumber": "001",
+        "formPath": null,
+        "unlockOnChangePassword": true,
+        "templateApplication": "SAP Template",
+        "encrypted": "password",
+        "queryInClauseRange": "64",
+        "cloudDisplayName": "SAP LAB",
+        "connectorName": "SAP",
+        "spFMName": "RFC_READ_TABLE",
+        "user": "SAP*",
+        "beforeProvisioningRule": null
+    },
+    "deleteThreshold": 10,
+    "authoritative": false,
+    "connectorId": "sap-angularsc",
+    "connectorName": "SAP",
+    "connectionType": "direct",
+    "connectorImplementationId": "sap-angularsc",
+    "managementWorkgroup": null,
+    "credentialProviderEnabled": false,
+    "category": null,
+    "meta": null,
+    "name": "SAP LAB"
+}

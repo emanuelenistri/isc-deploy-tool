@@ -1,0 +1,66 @@
+{
+    "definition": {
+        "start": "Get Identity",
+        "steps": {
+            "End Step - Success": {
+                "displayName": "",
+                "type": "success"
+            },
+            "Get Identity": {
+                "actionId": "sp:get-identity",
+                "attributes": {
+                    "id.$": "$.trigger.attributes.manager"
+                },
+                "displayName": "",
+                "nextStep": "Send Email",
+                "type": "action",
+                "versionNumber": 2
+            },
+            "Send Email": {
+                "actionId": "sp:send-email",
+                "attributes": {
+                    "body": "{{$.trigger.attributes.managerRef.name}}, la identidad {{$.trigger.attributes.firstName}}",
+                    "context": {},
+                    "recipientEmailList": [
+                        "rcgalvez@sia.es"
+                    ]
+                },
+                "description": null,
+                "displayName": "",
+                "nextStep": "End Step - Success",
+                "type": "action",
+                "versionNumber": 2
+            }
+        }
+    },
+    "owner": {
+        "type": "IDENTITY",
+        "name": "rcgalvez"
+    },
+    "trigger": {
+        "type": "EVENT",
+        "mode": "basic",
+        "attributes": {
+            "filter.$": "$.attributes[?(@.type == \"externo\")]",
+            "filterDefinition": {
+                "conditions": [
+                    {
+                        "operator": "==",
+                        "path": "type",
+                        "type": "string",
+                        "value": "externo"
+                    }
+                ],
+                "logic": "and",
+                "path": "attributes"
+            },
+            "id": "idn:identity-created",
+            "integrationId": null
+        }
+    },
+    "name": "Cuentas Externas Raúl",
+    "description": "",
+    "executionCount": 0,
+    "failureCount": 0,
+    "enabled": false
+}

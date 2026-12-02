@@ -1,0 +1,26 @@
+{
+    "enabled": false,
+    "technicalName": "archived",
+    "description": null,
+    "emailNotificationOption": {
+        "notifyManagers": false,
+        "notifyAllAdmins": false,
+        "notifySpecificUsers": false,
+        "emailAddressList": []
+    },
+    "accountActions": [
+        {
+            "action": "DISABLE",
+            "sourceIds": null,
+            "excludeSourceIds": null,
+            "allSources": true
+        }
+    ],
+    "accessProfileIds": [],
+    "identityState": "INACTIVE_LONG_TERM",
+    "accessActionConfiguration": {
+        "removeAllAccessEnabled": true
+    },
+    "priority": 50,
+    "name": "Archived"
+}

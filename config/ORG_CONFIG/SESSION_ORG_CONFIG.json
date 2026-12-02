@@ -1,0 +1,5 @@
+{
+    "maxSessionTime": 720,
+    "maxIdleTime": 480,
+    "rememberMe": true
+}

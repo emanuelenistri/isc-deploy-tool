@@ -1,0 +1,168 @@
+{
+    "description": "Conector de prueba para ver la configuracion",
+    "owner": {
+        "type": "IDENTITY",
+        "name": "cjoglar"
+    },
+    "cluster": {
+        "type": "CLUSTER",
+        "name": "SL-LAB-CLUSTER"
+    },
+    "accountCorrelationConfig": {
+        "type": "ACCOUNT_CORRELATION_CONFIG",
+        "name": "37b4745853d44c499c64dd97362d5b8a Account Correlation Config"
+    },
+    "accountCorrelationRule": null,
+    "managerCorrelationMapping": null,
+    "managerCorrelationRule": null,
+    "beforeProvisioningRule": null,
+    "schemas": [
+        {
+            "configuration": {},
+            "type": "CONNECTOR_SCHEMA",
+            "name": "account"
+        },
+        {
+            "configuration": {},
+            "type": "CONNECTOR_SCHEMA",
+            "name": "group"
+        },
+        {
+            "configuration": {},
+            "type": "CONNECTOR_SCHEMA",
+            "name": "role"
+        },
+        {
+            "configuration": {},
+            "type": "CONNECTOR_SCHEMA",
+            "name": "servicePlan"
+        },
+        {
+            "configuration": {},
+            "type": "CONNECTOR_SCHEMA",
+            "name": "azureRoleAssignment"
+        },
+        {
+            "configuration": {},
+            "type": "CONNECTOR_SCHEMA",
+            "name": "managementGroup"
+        },
+        {
+            "configuration": {},
+            "type": "CONNECTOR_SCHEMA",
+            "name": "subscription"
+        },
+        {
+            "configuration": {},
+            "type": "CONNECTOR_SCHEMA",
+            "name": "resourceGroup"
+        },
+        {
+            "configuration": {},
+            "type": "CONNECTOR_SCHEMA",
+            "name": "applicationRole"
+        },
+        {
+            "configuration": {},
+            "type": "CONNECTOR_SCHEMA",
+            "name": "channel"
+        },
+        {
+            "configuration": {},
+            "type": "CONNECTOR_SCHEMA",
+            "name": "azureEligibleRole"
+        },
+        {
+            "configuration": {},
+            "type": "CONNECTOR_SCHEMA",
+            "name": "azureActiveRole"
+        },
+        {
+            "configuration": {},
+            "type": "CONNECTOR_SCHEMA",
+            "name": "azureADActiveRole"
+        },
+        {
+            "configuration": {},
+            "type": "CONNECTOR_SCHEMA",
+            "name": "azureADEligibleRole"
+        },
+        {
+            "configuration": {},
+            "type": "CONNECTOR_SCHEMA",
+            "name": "azureADEligibleGroup"
+        },
+        {
+            "configuration": {},
+            "type": "CONNECTOR_SCHEMA",
+            "name": "azureADActiveGroup"
+        },
+        {
+            "configuration": {},
+            "type": "CONNECTOR_SCHEMA",
+            "name": "accessPackage"
+        },
+        {
+            "configuration": {},
+            "type": "CONNECTOR_SCHEMA",
+            "name": "adminConsentedPermission"
+        },
+        {
+            "configuration": {},
+            "type": "CONNECTOR_SCHEMA",
+            "name": "administrativeUnit"
+        }
+    ],
+    "passwordPolicies": null,
+    "features": [
+        "AUTHENTICATE",
+        "SEARCH"
+    ],
+    "type": "Azure Active Directory",
+    "connector": "azure-active-directory-angularsc",
+    "connectorClass": "sailpoint.connector.AzureADConnector",
+    "connectorAttributes": {
+        "healthCheckTimeout": 30,
+        "supportsDeltaAgg": "true",
+        "enableTeamsGovernance": "false",
+        "deltaAggregationEnabled": "false",
+        "enableAzureManagement": "false",
+        "pageSize": "500",
+        "enableAccessPackageManagement": "false",
+        "maxRetryCount": "5",
+        "connectionType": "direct",
+        "exoAuthenticationType": "CERTIFICATE_BASED_AUTHENTICATION",
+        "spnAccountFilter": "servicePrincipalType eq 'Application'",
+        "numPartitionThreads": "2",
+        "useTLSForIQService": "false",
+        "partitionAggregationEnabled": "false",
+        "manageExchangeOnline": "false",
+        "aggregateHiddenAccessPackages": "false",
+        "aggregateAllGroups": "false",
+        "manageO365Groups": "false",
+        "skipMailEnabledGroup": "false",
+        "deleteThresholdPercentage": 10,
+        "formPath": null,
+        "fetchB2CMemberships": "false",
+        "templateApplication": "Azure Active Directory",
+        "useMSGraphAPI": true,
+        "CloudResourceManagement": "false",
+        "encrypted": "clientSecret,IQServicePassword,clientCertificate,privateKeyPassword,private_key,refresh_token,exchangeUserPassword",
+        "isB2CTenant": "false",
+        "cloudDisplayName": "Test Entra ID",
+        "connectorName": "Azure Active Directory",
+        "grantType": "CLIENT_CREDENTIALS",
+        "beforeProvisioningRule": null
+    },
+    "deleteThreshold": 10,
+    "authoritative": false,
+    "connectorId": "azure-active-directory-angularsc",
+    "connectorName": "Azure Active Directory",
+    "connectionType": "direct",
+    "connectorImplementationId": "azure-active-directory-angularsc",
+    "managementWorkgroup": null,
+    "credentialProviderEnabled": false,
+    "category": null,
+    "meta": null,
+    "name": "Test Entra ID"
+}

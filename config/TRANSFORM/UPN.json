@@ -1,0 +1,37 @@
+{
+    "name": "UPN",
+    "type": "concat",
+    "attributes": {
+        "values": [
+            {
+                "type": "firstValid",
+                "attributes": {
+                    "values": [
+                        {
+                            "type": "accountAttribute",
+                            "attributes": {
+                                "sourceName": "BCC-Source-Internal",
+                                "attributeName": "name"
+                            }
+                        },
+                        {
+                            "type": "accountAttribute",
+                            "attributes": {
+                                "sourceName": "BCC-Source-External",
+                                "attributeName": "name"
+                            }
+                        }
+                    ]
+                }
+            },
+            " ",
+            {
+                "attributes": {
+                    "id": "emailDomain"
+                },
+                "type": "reference"
+            }
+        ]
+    },
+    "internal": false
+}

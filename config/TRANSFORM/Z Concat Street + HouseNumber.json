@@ -1,0 +1,21 @@
+{
+    "name": "Z Concat Street + HouseNumber",
+    "type": "concat",
+    "attributes": {
+        "values": [
+            {
+                "attributes": {
+                    "name": "street"
+                },
+                "type": "identityAttribute"
+            },
+            {
+                "attributes": {
+                    "name": "houseNumber"
+                },
+                "type": "identityAttribute"
+            }
+        ]
+    },
+    "internal": false
+}

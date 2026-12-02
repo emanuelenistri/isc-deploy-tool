@@ -1,0 +1,14 @@
+{
+    "name": "Z Multi",
+    "type": "concat",
+    "attributes": {
+        "values": [
+            "Valor1",
+            " ",
+            "Valor2",
+            " ",
+            "Valor3"
+        ]
+    },
+    "internal": false
+}

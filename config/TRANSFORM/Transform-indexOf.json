@@ -1,0 +1,29 @@
+{
+    "name": "Transform-indexOf",
+    "type": "indexOf",
+    "attributes": {
+        "input": {
+            "type": "substring",
+            "attributes": {
+                "begin": 0,
+                "end": 4,
+                "input": {
+                    "type": "firstValid",
+                    "attributes": {
+                        "ignoreErrors": true,
+                        "values": [
+                            {
+                                "type": "accountAttribute",
+                                "attributes": {
+                                    "sourceName": "BCC-IdentityProfile-External",
+                                    "attributeName": "email"
+                                }
+                            }
+                        ]
+                    }
+                }
+            }
+        }
+    },
+    "internal": false
+}

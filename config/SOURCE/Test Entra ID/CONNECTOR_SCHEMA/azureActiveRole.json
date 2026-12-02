@@ -1,0 +1,67 @@
+{
+    "nativeObjectType": "azureActiveRole",
+    "identityAttribute": "id",
+    "displayAttribute": "displayName",
+    "hierarchyAttribute": null,
+    "includePermissions": false,
+    "features": [],
+    "configuration": {},
+    "attributes": [
+        {
+            "name": "displayName",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": "Active Role Display Name",
+            "isMulti": false,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+        },
+        {
+            "name": "id",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": "Azure Active Role ID",
+            "isMulti": false,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+        },
+        {
+            "name": "isBuiltIn",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": "Indicates whether role is custom or built-in",
+            "isMulti": false,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+        },
+        {
+            "name": "roleName",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": "Name of the role",
+            "isMulti": false,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+        },
+        {
+            "name": "scope",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": "Scope at which role can be assigned",
+            "isMulti": false,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+        }
+    ],
+    "name": "azureActiveRole"
+}

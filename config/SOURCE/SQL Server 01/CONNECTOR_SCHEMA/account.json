@@ -1,0 +1,169 @@
+{
+    "nativeObjectType": "account",
+    "identityAttribute": "native_identity",
+    "displayAttribute": "native_identity",
+    "hierarchyAttribute": null,
+    "includePermissions": false,
+    "features": [],
+    "configuration": {},
+    "attributes": [
+        {
+            "name": "native_identity",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": "Native identity represented by default as loginName",
+            "isMulti": false,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+        },
+        {
+            "name": "server_login",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": "Server login associated to account",
+            "isMulti": false,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+        },
+        {
+            "name": "name",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": "Account name",
+            "isMulti": false,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+        },
+        {
+            "name": "principal_id",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": "ID of database principal",
+            "isMulti": false,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+        },
+        {
+            "name": "type",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": "Type of the login",
+            "isMulti": false,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+        },
+        {
+            "name": "type_desc",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": "Description type of the login",
+            "isMulti": false,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+        },
+        {
+            "name": "create_date",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": "Creation date of the login",
+            "isMulti": false,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+        },
+        {
+            "name": "modify_date",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": "Last modification date of the login",
+            "isMulti": false,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+        },
+        {
+            "name": "owning_principal_id",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": "ID of the principal that owns this database principal",
+            "isMulti": false,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+        },
+        {
+            "name": "sid",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": "SID of the login",
+            "isMulti": false,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+        },
+        {
+            "name": "is_fixed_role",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": "If  the value is 1, then this row represents an entry for one of the fixed database roles",
+            "isMulti": false,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+        },
+        {
+            "name": "server_name",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": "Server name",
+            "isMulti": false,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+        },
+        {
+            "name": "DBUser",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": "Database users which are associated to the login",
+            "isMulti": true,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+        },
+        {
+            "name": "roles",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": {
+                "type": "CONNECTOR_SCHEMA",
+                "name": "group"
+            },
+            "description": "Server and database roles assigned to the login and its mapped database users",
+            "isMulti": true,
+            "isEntitlement": true,
+            "isGroup": true,
+            "isManaged": false
+        }
+    ],
+    "name": "account"
+}

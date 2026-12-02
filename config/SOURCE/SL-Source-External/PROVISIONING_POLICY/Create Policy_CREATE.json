@@ -1,0 +1,72 @@
+{
+    "subtypeId": null,
+    "name": "Create Policy",
+    "description": "Create Policy",
+    "usageType": "CREATE",
+    "fields": [
+        {
+            "name": "id",
+            "transform": null,
+            "attributes": {},
+            "isRequired": false,
+            "type": null,
+            "isMultiValued": false
+        },
+        {
+            "name": "name",
+            "transform": null,
+            "attributes": {},
+            "isRequired": false,
+            "type": null,
+            "isMultiValued": false
+        },
+        {
+            "name": "givenName",
+            "transform": null,
+            "attributes": {},
+            "isRequired": false,
+            "type": null,
+            "isMultiValued": false
+        },
+        {
+            "name": "familyName",
+            "transform": null,
+            "attributes": {},
+            "isRequired": false,
+            "type": null,
+            "isMultiValued": false
+        },
+        {
+            "name": "e-mail",
+            "transform": null,
+            "attributes": {},
+            "isRequired": false,
+            "type": null,
+            "isMultiValued": false
+        },
+        {
+            "name": "location",
+            "transform": null,
+            "attributes": {},
+            "isRequired": false,
+            "type": null,
+            "isMultiValued": false
+        },
+        {
+            "name": "manager",
+            "transform": null,
+            "attributes": {},
+            "isRequired": false,
+            "type": null,
+            "isMultiValued": false
+        },
+        {
+            "name": "groups",
+            "transform": null,
+            "attributes": {},
+            "isRequired": false,
+            "type": null,
+            "isMultiValued": false
+        }
+    ]
+}

@@ -1,0 +1,183 @@
+{
+    "nativeObjectType": "Group",
+    "identityAttribute": "distinguishedName",
+    "displayAttribute": "sAMAccountName",
+    "hierarchyAttribute": "memberOf",
+    "includePermissions": false,
+    "features": [
+        "PROVISIONING",
+        "NO_PERMISSIONS_PROVISIONING",
+        "GROUPS_HAVE_MEMBERS"
+    ],
+    "configuration": {
+        "groupMemberAttribute": "member"
+    },
+    "attributes": [
+        {
+            "name": "cn",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": "common name(s) for which the entity is known by",
+            "isMulti": false,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+        },
+        {
+            "name": "distinguishedName",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": "distinguished name for which the entity is known by",
+            "isMulti": false,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+        },
+        {
+            "name": "o",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": "organization this object belongs to",
+            "isMulti": false,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+        },
+        {
+            "name": "ou",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": "organizational unit this object belongs to",
+            "isMulti": true,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+        },
+        {
+            "name": "owner",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": "owner (of the object)",
+            "isMulti": false,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+        },
+        {
+            "name": "description",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": "descriptive information",
+            "isMulti": false,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+        },
+        {
+            "name": "memberOf",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": "Group Membership",
+            "isMulti": true,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+        },
+        {
+            "name": "objectSid",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": "Windows Security Identifier",
+            "isMulti": false,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+        },
+        {
+            "name": "objectguid",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": "Object globally unique identifier ",
+            "isMulti": false,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+        },
+        {
+            "name": "mailNickname",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": "Exchange Distribution Group Name",
+            "isMulti": false,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+        },
+        {
+            "name": "GroupType",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": "Group Type",
+            "isMulti": false,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+        },
+        {
+            "name": "GroupScope",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": "Group Scope",
+            "isMulti": false,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+        },
+        {
+            "name": "sAMAccountName",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": "sAMAccountName",
+            "isMulti": false,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+        },
+        {
+            "name": "msDS-PrincipalName",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": "Name of the entity in the format \"NetBIOS domain name\\sAMAccountName\"",
+            "isMulti": false,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+        },
+        {
+            "name": "NetBIOSName",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": "Domain NetBIOS Name of the group",
+            "isMulti": false,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+        }
+    ],
+    "name": "group"
+}

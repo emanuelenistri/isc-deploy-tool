@@ -1,0 +1,56 @@
+{
+    "nativeObjectType": "group",
+    "identityAttribute": "ID",
+    "displayAttribute": "Display Name",
+    "hierarchyAttribute": null,
+    "includePermissions": false,
+    "features": [],
+    "configuration": {},
+    "attributes": [
+        {
+            "name": "ID",
+            "nativeName": "id",
+            "type": "STRING",
+            "schema": null,
+            "description": "A unique identifier for the group",
+            "isMulti": false,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+        },
+        {
+            "name": "Display Name",
+            "nativeName": "displayName",
+            "type": "STRING",
+            "schema": null,
+            "description": "The group's display name",
+            "isMulti": false,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+        },
+        {
+            "name": "Description",
+            "nativeName": "description",
+            "type": "STRING",
+            "schema": null,
+            "description": "The group's description",
+            "isMulti": false,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+        },
+        {
+            "name": "Members",
+            "nativeName": "members.value",
+            "type": "STRING",
+            "schema": null,
+            "description": "The members of the group",
+            "isMulti": true,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+        }
+    ],
+    "name": "group"
+}

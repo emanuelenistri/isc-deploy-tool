@@ -1,0 +1,30 @@
+{
+    "description": "This rule does that",
+    "type": "BuildMap",
+    "signature": {
+        "input": [
+            {
+                "name": "firstName",
+                "description": "the first name of the identity",
+                "type": "String"
+            },
+            {
+                "name": "firstName",
+                "description": "the first name of the identity",
+                "type": "String"
+            }
+        ],
+        "output": {
+            "name": "firstName",
+            "description": "the first name of the identity",
+            "type": "String"
+        }
+    },
+    "sourceCode": {
+        "version": "1.0"
+    },
+    "attributes": {
+        "sourceVersion": "1.0"
+    },
+    "name": "WebServiceBeforeOperationRule"
+}

@@ -1,0 +1,19 @@
+{
+    "enabled": true,
+    "technicalName": "suspendido",
+    "description": null,
+    "emailNotificationOption": {
+        "notifyManagers": false,
+        "notifyAllAdmins": false,
+        "notifySpecificUsers": false,
+        "emailAddressList": []
+    },
+    "accountActions": [],
+    "accessProfileIds": [],
+    "identityState": "INACTIVE_SHORT_TERM",
+    "accessActionConfiguration": {
+        "removeAllAccessEnabled": false
+    },
+    "priority": null,
+    "name": "Suspendido"
+}

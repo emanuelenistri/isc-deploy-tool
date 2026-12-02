@@ -1,0 +1,175 @@
+{
+    "name": "Test Formulario Modificación 2",
+    "description": "Formulario que modifica usuarios",
+    "owner": {
+        "type": "IDENTITY",
+        "name": "rcgalvez"
+    },
+    "formInput": [
+        {
+            "id": "nombre",
+            "type": "STRING",
+            "label": "nombre",
+            "description": ""
+        },
+        {
+            "id": "apellido",
+            "type": "STRING",
+            "label": "apellido",
+            "description": ""
+        },
+        {
+            "id": "correo",
+            "type": "STRING",
+            "label": "correo",
+            "description": ""
+        },
+        {
+            "id": "nif",
+            "type": "STRING",
+            "label": "NIF",
+            "description": ""
+        }
+    ],
+    "formElements": [
+        {
+            "id": "893812496807",
+            "elementType": "SECTION",
+            "config": {
+                "alignment": "LEFT",
+                "description": "",
+                "formElements": [
+                    {
+                        "config": {
+                            "default": "",
+                            "description": "",
+                            "helpText": "",
+                            "label": "Nombre",
+                            "placeholder": "",
+                            "required": false
+                        },
+                        "elementType": "TEXT",
+                        "id": "1183726340066",
+                        "key": "nombre",
+                        "validations": []
+                    },
+                    {
+                        "config": {
+                            "default": "",
+                            "description": "",
+                            "helpText": "",
+                            "label": "Apellido",
+                            "placeholder": "",
+                            "required": false
+                        },
+                        "elementType": "TEXT",
+                        "id": "1714607939596",
+                        "key": "apellido",
+                        "validations": []
+                    },
+                    {
+                        "config": {
+                            "default": "",
+                            "description": "",
+                            "helpText": "",
+                            "label": "Correos",
+                            "placeholder": "",
+                            "required": false
+                        },
+                        "elementType": "EMAIL",
+                        "id": "445778702769",
+                        "key": "correo",
+                        "validations": [
+                            {
+                                "validationType": "EMAIL"
+                            }
+                        ]
+                    },
+                    {
+                        "config": {
+                            "default": "",
+                            "description": "",
+                            "helpText": "",
+                            "label": "NIF",
+                            "placeholder": "",
+                            "required": false
+                        },
+                        "elementType": "TEXT",
+                        "id": "327714524956",
+                        "key": "nif",
+                        "validations": []
+                    }
+                ],
+                "label": "Datos del usuario",
+                "labelStyle": "h2",
+                "showLabel": true
+            },
+            "validations": []
+        }
+    ],
+    "formConditions": [
+        {
+            "ruleOperator": "AND",
+            "rules": [
+                {
+                    "sourceType": "INPUT",
+                    "source": "nombre",
+                    "operator": "NOT_EM",
+                    "valueType": "STRING",
+                    "value": ""
+                }
+            ],
+            "effects": [
+                {
+                    "config": {
+                        "defaultValueLabel": "nombre",
+                        "element": "1183726340066"
+                    },
+                    "effectType": "SET_DEFAULT_VALUE"
+                }
+            ]
+        },
+        {
+            "ruleOperator": "AND",
+            "rules": [
+                {
+                    "sourceType": "INPUT",
+                    "source": "apellido",
+                    "operator": "NOT_EM",
+                    "valueType": "STRING",
+                    "value": ""
+                }
+            ],
+            "effects": [
+                {
+                    "config": {
+                        "defaultValueLabel": "apellido",
+                        "element": "1714607939596"
+                    },
+                    "effectType": "SET_DEFAULT_VALUE"
+                }
+            ]
+        },
+        {
+            "ruleOperator": "AND",
+            "rules": [
+                {
+                    "sourceType": "ELEMENT",
+                    "source": "correo",
+                    "operator": "NOT_EM",
+                    "valueType": "STRING",
+                    "value": ""
+                }
+            ],
+            "effects": [
+                {
+                    "config": {
+                        "defaultValueLabel": "correo",
+                        "element": "1714607939596"
+                    },
+                    "effectType": "SET_DEFAULT_VALUE"
+                }
+            ]
+        }
+    ]
+}

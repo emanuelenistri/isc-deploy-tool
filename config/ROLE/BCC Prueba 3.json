@@ -1,0 +1,97 @@
+{
+    "name": "BCC Prueba 3",
+    "description": "Prueba 2 Patch",
+    "owner": {
+        "type": "IDENTITY",
+        "name": "lmmartinez"
+    },
+    "entitlements": [
+        {
+            "sourceName": "Active Directory LAB SIA",
+            "name": "CompCommittee",
+            "value": "CN=CompCommittee,OU=Groups,OU=Demo,DC=seri,DC=sailpointdemo,DC=com",
+            "attribute": "memberOf"
+        },
+        {
+            "sourceName": "SAP LAB",
+            "name": "SAP_BC_LVC_ALL",
+            "value": "SAP_BC_LVC_ALL",
+            "attribute": "Roles"
+        }
+    ],
+    "accessProfiles": [],
+    "membership": {
+        "type": "STANDARD",
+        "criteria": {
+            "operation": "OR",
+            "key": null,
+            "values": null,
+            "stringValue": "",
+            "children": [
+                {
+                    "operation": "AND",
+                    "key": null,
+                    "values": null,
+                    "stringValue": "",
+                    "children": [
+                        {
+                            "operation": "EQUALS",
+                            "key": {
+                                "type": "IDENTITY",
+                                "property": "attribute.cloudLifecycleState",
+                                "sourceId": ""
+                            },
+                            "values": null,
+                            "stringValue": "preactivo",
+                            "children": []
+                        },
+                        {
+                            "operation": "EQUALS",
+                            "key": {
+                                "type": "IDENTITY",
+                                "property": "attribute.cloudLifecycleState",
+                                "sourceId": ""
+                            },
+                            "values": null,
+                            "stringValue": "activo",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        "identities": null
+    },
+    "legacyMembershipInfo": null,
+    "enabled": false,
+    "requestable": false,
+    "accessRequestConfig": {
+        "commentsRequired": false,
+        "denialCommentsRequired": false,
+        "approvalSchemes": [
+            {
+                "approverType": "OWNER",
+                "approverId": null
+            },
+            {
+                "approverType": "MANAGER",
+                "approverId": null
+            }
+        ],
+        "reauthorizationRequired": false,
+        "requireEndDate": false,
+        "maxPermittedAccessDuration": null,
+        "formDefinitionId": null
+    },
+    "revocationRequestConfig": {
+        "approvalSchemes": []
+    },
+    "segments": [],
+    "dimensional": false,
+    "dimensionRefs": [],
+    "accessModelMetadata": {
+        "attributes": []
+    },
+    "additionalOwners": [],
+    "privilegeLevel": null
+}

@@ -1,0 +1,19 @@
+{
+    "enabled": false,
+    "technicalName": "active",
+    "description": null,
+    "emailNotificationOption": {
+        "notifyManagers": false,
+        "notifyAllAdmins": false,
+        "notifySpecificUsers": false,
+        "emailAddressList": []
+    },
+    "accountActions": [],
+    "accessProfileIds": [],
+    "identityState": null,
+    "accessActionConfiguration": {
+        "removeAllAccessEnabled": false
+    },
+    "priority": null,
+    "name": "Active"
+}

@@ -1,0 +1,124 @@
+{
+    "version": 1,
+    "self": {
+        "type": "IDENTITY_PROFILE",
+        "name": "IdentityNow Admins"
+    },
+    "object": {
+        "description": "*** NO TOCAR ***",
+        "owner": {
+            "type": "IDENTITY",
+            "name": "slpt.support"
+        },
+        "priority": 10,
+        "authoritativeSource": {
+            "type": "SOURCE",
+            "name": "IdentityNow Admins"
+        },
+        "identityAttributeConfig": {
+            "enabled": true,
+            "attributeTransforms": [
+                {
+                    "identityAttributeName": "uid",
+                    "transformDefinition": {
+                        "type": "accountAttribute",
+                        "attributes": {
+                            "sourceName": "IdentityNow Admins",
+                            "attributeName": "name"
+                        }
+                    }
+                },
+                {
+                    "identityAttributeName": "email",
+                    "transformDefinition": {
+                        "type": "accountAttribute",
+                        "attributes": {
+                            "sourceName": "IdentityNow Admins",
+                            "attributeName": "e-mail"
+                        }
+                    }
+                },
+                {
+                    "identityAttributeName": "lastname",
+                    "transformDefinition": {
+                        "type": "accountAttribute",
+                        "attributes": {
+                            "sourceName": "IdentityNow Admins",
+                            "attributeName": "familyName"
+                        }
+                    }
+                },
+                {
+                    "identityAttributeName": "firstname",
+                    "transformDefinition": {
+                        "type": "accountAttribute",
+                        "attributes": {
+                            "sourceName": "IdentityNow Admins",
+                            "attributeName": "givenName"
+                        }
+                    }
+                },
+                {
+                    "identityAttributeName": "personalEmail",
+                    "transformDefinition": {
+                        "type": "accountAttribute",
+                        "attributes": {
+                            "sourceName": "IdentityNow Admins",
+                            "attributeName": "e-mail"
+                        }
+                    }
+                },
+                {
+                    "identityAttributeName": "phone",
+                    "transformDefinition": {
+                        "type": "reference",
+                        "attributes": {
+                            "id": "E.164 Phone Format",
+                            "input": {
+                                "type": "accountAttribute",
+                                "attributes": {
+                                    "sourceName": "IdentityNow Admins",
+                                    "attributeName": "phone"
+                                }
+                            }
+                        }
+                    }
+                },
+                {
+                    "identityAttributeName": "displayName",
+                    "transformDefinition": {
+                        "type": "reference",
+                        "attributes": {
+                            "id": "SL-Transform-displayName",
+                            "input": {
+                                "type": "accountAttribute",
+                                "attributes": {
+                                    "sourceName": "IdentityNow Admins",
+                                    "attributeName": "name"
+                                }
+                            }
+                        }
+                    }
+                },
+                {
+                    "identityAttributeName": "workPhone",
+                    "transformDefinition": {
+                        "type": "reference",
+                        "attributes": {
+                            "id": "E.164 Phone Format",
+                            "input": {
+                                "type": "accountAttribute",
+                                "attributes": {
+                                    "sourceName": "IdentityNow Admins",
+                                    "attributeName": "phone"
+                                }
+                            }
+                        }
+                    }
+                }
+            ]
+        },
+        "hasTimeBasedAttr": false,
+        "name": "IdentityNow Admins"
+    }
+}

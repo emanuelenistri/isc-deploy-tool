@@ -1,0 +1,349 @@
+{
+    "name": "Z CloudLifecycle-External",
+    "type": "static",
+    "attributes": {
+        "requiresPeriodicRefresh": "true",
+        "absentismo": {
+            "type": "firstValid",
+            "attributes": {
+                "ignoreErrors": "true",
+                "values": [
+                    {
+                        "attributes": {
+                            "sourceName": "Pruebas-Ext",
+                            "attributeName": "absenteeism"
+                        },
+                        "type": "accountAttribute"
+                    },
+                    "null"
+                ]
+            }
+        },
+        "startDateAfterNow": {
+            "type": "dateCompare",
+            "attributes": {
+                "firstDate": {
+                    "type": "firstValid",
+                    "attributes": {
+                        "values": [
+                            {
+                                "type": "dateFormat",
+                                "attributes": {
+                                    "input": {
+                                        "type": "accountAttribute",
+                                        "attributes": {
+                                            "sourceName": "Pruebas-Ext",
+                                            "attributeName": "startDate"
+                                        }
+                                    },
+                                    "inputFormat": "dd/MM/yyyy",
+                                    "outputFormat": "ISO8601"
+                                }
+                            },
+                            ""
+                        ]
+                    }
+                },
+                "secondDate": {
+                    "attributes": {
+                        "expression": "now",
+                        "roundUp": true
+                    },
+                    "type": "dateMath"
+                },
+                "operator": "gt",
+                "positiveCondition": "true",
+                "negativeCondition": "false"
+            }
+        },
+        "endDateBeforeNow": {
+            "type": "dateCompare",
+            "attributes": {
+                "firstDate": {
+                    "type": "firstValid",
+                    "attributes": {
+                        "values": [
+                            {
+                                "attributes": {
+                                    "input": {
+                                        "attributes": {
+                                            "values": [
+                                                {
+                                                    "attributes": {
+                                                        "sourceName": "Pruebas-Ext",
+                                                        "attributeName": "endDate"
+                                                    },
+                                                    "type": "accountAttribute"
+                                                },
+                                                "31/12/9999"
+                                            ]
+                                        },
+                                        "type": "firstValid"
+                                    },
+                                    "inputFormat": "dd/MM/yyyy",
+                                    "outputFormat": "ISO8601"
+                                },
+                                "type": "dateFormat"
+                            }
+                        ]
+                    }
+                },
+                "secondDate": {
+                    "attributes": {
+                        "expression": "now",
+                        "roundUp": true
+                    },
+                    "type": "dateMath"
+                },
+                "operator": "lt",
+                "positiveCondition": "true",
+                "negativeCondition": "false"
+            }
+        },
+        "cuarentenaMayor30dias": {
+            "type": "dateCompare",
+            "attributes": {
+                "firstDate": {
+                    "type": "firstValid",
+                    "attributes": {
+                        "values": [
+                            {
+                                "type": "dateMath",
+                                "attributes": {
+                                    "expression": "+30d",
+                                    "roundUp": true,
+                                    "input": {
+                                        "attributes": {
+                                            "input": {
+                                                "attributes": {
+                                                    "values": [
+                                                        {
+                                                            "attributes": {
+                                                                "sourceName": "Pruebas-Ext",
+                                                                "attributeName": "endDate"
+                                                            },
+                                                            "type": "accountAttribute"
+                                                        },
+                                                        "31/12/9999"
+                                                    ]
+                                                },
+                                                "type": "firstValid"
+                                            },
+                                            "inputFormat": "dd/MM/yyyy",
+                                            "outputFormat": "ISO8601"
+                                        },
+                                        "type": "dateFormat"
+                                    }
+                                }
+                            }
+                        ]
+                    }
+                },
+                "secondDate": {
+                    "attributes": {
+                        "expression": "now",
+                        "roundUp": true
+                    },
+                    "type": "dateMath"
+                },
+                "operator": "lte",
+                "positiveCondition": "true",
+                "negativeCondition": "false"
+            }
+        },
+        "flagWhiteList": {
+            "type": "firstValid",
+            "attributes": {
+                "values": [
+                    {
+                        "type": "accountAttribute",
+                        "attributes": {
+                            "sourceName": "Pruebas-Ext",
+                            "attributeName": "flagWhiteList"
+                        }
+                    },
+                    "false"
+                ]
+            }
+        },
+        "lastLogonTimestampMayor45Dias": {
+            "type": "dateCompare",
+            "attributes": {
+                "firstDate": {
+                    "type": "firstValid",
+                    "attributes": {
+                        "values": [
+                            {
+                                "type": "dateMath",
+                                "attributes": {
+                                    "expression": "+45d",
+                                    "roundUp": true,
+                                    "input": {
+                                        "attributes": {
+                                            "input": {
+                                                "attributes": {
+                                                    "values": [
+                                                        {
+                                                            "type": "accountAttribute",
+                                                            "attributes": {
+                                                                "sourceName": "ZTabla - JDBC",
+                                                                "attributeName": "lastLogonTimestamp"
+                                                            }
+                                                        },
+                                                        {
+                                                            "attributes": {
+                                                                "input": {
+                                                                    "type": "firstValid",
+                                                                    "attributes": {
+                                                                        "values": [
+                                                                            {
+                                                                                "type": "accountAttribute",
+                                                                                "attributes": {
+                                                                                    "sourceName": "Pruebas-Ext",
+                                                                                    "attributeName": "startDate"
+                                                                                }
+                                                                            },
+                                                                            "133170048000000000"
+                                                                        ]
+                                                                    }
+                                                                },
+                                                                "inputFormat": "dd/MM/yyyy",
+                                                                "outputFormat": "EPOCH_TIME_WIN32"
+                                                            },
+                                                            "type": "dateFormat"
+                                                        },
+                                                        "133170048000000000"
+                                                    ]
+                                                },
+                                                "type": "firstValid"
+                                            },
+                                            "inputFormat": "EPOCH_TIME_WIN32",
+                                            "outputFormat": "ISO8601"
+                                        },
+                                        "type": "dateFormat"
+                                    }
+                                }
+                            },
+                            ""
+                        ]
+                    }
+                },
+                "secondDate": {
+                    "attributes": {
+                        "expression": "now",
+                        "roundUp": true
+                    },
+                    "type": "dateMath"
+                },
+                "operator": "lt",
+                "positiveCondition": "true",
+                "negativeCondition": "false"
+            }
+        },
+        "lastLogonTimestampMayor75dias": {
+            "type": "dateCompare",
+            "attributes": {
+                "firstDate": {
+                    "type": "firstValid",
+                    "attributes": {
+                        "values": [
+                            {
+                                "type": "dateMath",
+                                "attributes": {
+                                    "expression": "+75d",
+                                    "roundUp": true,
+                                    "input": {
+                                        "attributes": {
+                                            "input": {
+                                                "attributes": {
+                                                    "values": [
+                                                        {
+                                                            "type": "accountAttribute",
+                                                            "attributes": {
+                                                                "sourceName": "ZTabla - JDBC",
+                                                                "attributeName": "lastLogonTimestamp"
+                                                            }
+                                                        },
+                                                        {
+                                                            "attributes": {
+                                                                "input": {
+                                                                    "type": "firstValid",
+                                                                    "attributes": {
+                                                                        "values": [
+                                                                            {
+                                                                                "type": "accountAttribute",
+                                                                                "attributes": {
+                                                                                    "sourceName": "Pruebas-Ext",
+                                                                                    "attributeName": "startDate"
+                                                                                }
+                                                                            },
+                                                                            "133170048000000000"
+                                                                        ]
+                                                                    }
+                                                                },
+                                                                "inputFormat": "dd/MM/yyyy",
+                                                                "outputFormat": "EPOCH_TIME_WIN32"
+                                                            },
+                                                            "type": "dateFormat"
+                                                        },
+                                                        "133170048000000000"
+                                                    ]
+                                                },
+                                                "type": "firstValid"
+                                            },
+                                            "inputFormat": "EPOCH_TIME_WIN32",
+                                            "outputFormat": "ISO8601"
+                                        },
+                                        "type": "dateFormat"
+                                    }
+                                }
+                            },
+                            ""
+                        ]
+                    }
+                },
+                "secondDate": {
+                    "attributes": {
+                        "expression": "now",
+                        "roundUp": true
+                    },
+                    "type": "dateMath"
+                },
+                "operator": "lt",
+                "positiveCondition": "true",
+                "negativeCondition": "false"
+            }
+        },
+        "endDate": {
+            "type": "firstValid",
+            "attributes": {
+                "values": [
+                    {
+                        "attributes": {
+                            "input": {
+                                "attributes": {
+                                    "sourceName": "Pruebas-Ext",
+                                    "attributeName": "endDate"
+                                },
+                                "type": "accountAttribute"
+                            },
+                            "inputFormat": "dd/MM/yyyy",
+                            "outputFortmat": "ISO8601"
+                        },
+                        "type": "dateFormat"
+                    },
+                    "null"
+                ]
+            }
+        },
+        "test": {
+            "attributes": {
+                "sourceName": "Pruebas-Ext",
+                "attributeName": "absenteeism"
+            },
+            "type": "accountAttribute"
+        },
+        "value": "#if($startDateAfterNow == 'true' && ($endDateBeforeNow == 'false' || $endDate == \"null\"))preactivo#elseif($flagWhiteList == \"S\")activo#elseif($absentismo == \"X\")suspendido#elseif($cuarentenaMayor30dias == 'true' || $lastLogonTimestampMayor75dias == 'true')baja#elseif($endDateBeforeNow == 'true' || $lastLogonTimestampMayor45Dias == 'true')suspendido#elseif($endDateBeforeNow == 'false' || $endDate == \"null\")activo#{else}vacío#end"
+    },
+    "internal": false
+}

@@ -1,0 +1,16 @@
+{
+    "name": "Transform-dateFormat",
+    "type": "dateFormat",
+    "attributes": {
+        "input": {
+            "type": "dateMath",
+            "attributes": {
+                "expression": "now",
+                "roundUp": false
+            }
+        },
+        "inputFormat": "ISO8601",
+        "outputFormat": "ISO8601"
+    },
+    "internal": false
+}

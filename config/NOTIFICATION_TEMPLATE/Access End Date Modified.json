@@ -1,0 +1,16 @@
+{
+    "subject": "Access End Date Modified",
+    "name": "Access End Date Modified",
+    "key": "certification_end_date_modified_notification",
+    "from": "$__global.emailFromAddress",
+    "locale": "en",
+    "header": null,
+    "footer": null,
+    "body": "<p>Dear $__recipient.name,<br /><br /></p>\n<p>Your access to the '$accessItemName' $accessItemType is now scheduled to expire on $scheduledSunsetDate.</p>\n<p>If you still need access to '$accessItemName' after this date, you will need to request it again to extend the duration of the access.</p>\n<p>Please contact the $__global.productName administrator if you have any questions.</p>\n<p> </p>\n<p><br />Thanks,<br />The $__global.productName Team</p>",
+    "description": "Sent to a user when their access expiration date has changed.",
+    "replyTo": "$__global.emailFromAddress",
+    "slackTemplate": null,
+    "teamsTemplate": null,
+    "medium": "EMAIL",
+    "inboxTemplate": null
+}

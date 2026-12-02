@@ -1,0 +1,23 @@
+{
+    "name": "Z Prueba 3",
+    "type": "static",
+    "attributes": {
+        "numeroEmpleado": {
+            "type": "firstValid",
+            "attributes": {
+                "values": [
+                    {
+                        "type": "accountAttribute",
+                        "attributes": {
+                            "sourceName": "BCC-Source-External",
+                            "attributeName": "employeeNumber"
+                        }
+                    },
+                    "nulo"
+                ]
+            }
+        },
+        "value": "#set($index = $numeroEmpleado.length() - 1) $numeroEmpleado.substring($index)"
+    },
+    "internal": false
+}

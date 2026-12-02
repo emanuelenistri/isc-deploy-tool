@@ -1,0 +1,25 @@
+{
+    "attributeAssignments": [
+        {
+            "complex": false,
+            "property": "email",
+            "operation": "EQ",
+            "value": "login",
+            "ignoreCase": true,
+            "matchMode": null,
+            "filterString": null,
+            "sequence": 1
+        },
+        {
+            "complex": false,
+            "property": "email",
+            "operation": "EQ",
+            "value": "email",
+            "ignoreCase": true,
+            "matchMode": null,
+            "filterString": null,
+            "sequence": 2
+        }
+    ],
+    "name": "Okta Account Correlation Config"
+}

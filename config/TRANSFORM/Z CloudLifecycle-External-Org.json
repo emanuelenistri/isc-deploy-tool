@@ -1,0 +1,358 @@
+{
+    "name": "Z CloudLifecycle-External-Org",
+    "type": "static",
+    "attributes": {
+        "requiresPeriodicRefresh": "true",
+        "absentismo": {
+            "type": "firstValid",
+            "attributes": {
+                "ignoreErrors": "true",
+                "values": [
+                    {
+                        "type": "accountAttribute",
+                        "attributes": {
+                            "sourceName": "BCC-Source-External",
+                            "attributeName": "absenteeism"
+                        }
+                    },
+                    "null"
+                ]
+            }
+        },
+        "startDateAfterNow": {
+            "type": "dateCompare",
+            "attributes": {
+                "firstDate": {
+                    "type": "firstValid",
+                    "attributes": {
+                        "ignoreErrors": "true",
+                        "values": [
+                            {
+                                "type": "dateFormat",
+                                "attributes": {
+                                    "input": {
+                                        "type": "firstValid",
+                                        "attributes": {
+                                            "ignoreErrors": "true",
+                                            "values": [
+                                                {
+                                                    "type": "accountAttribute",
+                                                    "attributes": {
+                                                        "sourceName": "BCC-Source-External",
+                                                        "attributeName": "startDate"
+                                                    }
+                                                },
+                                                ""
+                                            ]
+                                        }
+                                    },
+                                    "inputFormat": "dd/MM/yyyy",
+                                    "outputFormat": "ISO8601"
+                                }
+                            },
+                            ""
+                        ]
+                    }
+                },
+                "secondDate": {
+                    "type": "dateMath",
+                    "attributes": {
+                        "expression": "now",
+                        "roundUp": true
+                    }
+                },
+                "operator": "gt",
+                "positiveCondition": "true",
+                "negativeCondition": "false"
+            }
+        },
+        "endDateBeforeNow": {
+            "type": "dateCompare",
+            "attributes": {
+                "firstDate": {
+                    "type": "firstValid",
+                    "attributes": {
+                        "values": [
+                            {
+                                "type": "dateFormat",
+                                "attributes": {
+                                    "input": {
+                                        "type": "firstValid",
+                                        "attributes": {
+                                            "values": [
+                                                {
+                                                    "type": "accountAttribute",
+                                                    "attributes": {
+                                                        "sourceName": "BCC-Source-External",
+                                                        "attributeName": "endDate"
+                                                    }
+                                                },
+                                                "31/12/9999"
+                                            ]
+                                        }
+                                    },
+                                    "inputFormat": "dd/MM/yyyy",
+                                    "outputFormat": "ISO8601"
+                                }
+                            }
+                        ]
+                    }
+                },
+                "secondDate": {
+                    "type": "dateMath",
+                    "attributes": {
+                        "expression": "now",
+                        "roundUp": true
+                    }
+                },
+                "operator": "lt",
+                "positiveCondition": "true",
+                "negativeCondition": "false"
+            }
+        },
+        "cuarentenaMayor30dias": {
+            "type": "dateCompare",
+            "attributes": {
+                "firstDate": {
+                    "type": "firstValid",
+                    "attributes": {
+                        "values": [
+                            {
+                                "type": "dateMath",
+                                "attributes": {
+                                    "expression": "+30d",
+                                    "roundUp": true,
+                                    "input": {
+                                        "type": "dateFormat",
+                                        "attributes": {
+                                            "input": {
+                                                "type": "firstValid",
+                                                "attributes": {
+                                                    "values": [
+                                                        {
+                                                            "type": "accountAttribute",
+                                                            "attributes": {
+                                                                "sourceName": "BCC-Source-External",
+                                                                "attributeName": "endDate"
+                                                            }
+                                                        },
+                                                        "31/12/9999"
+                                                    ]
+                                                }
+                                            },
+                                            "inputFormat": "dd/MM/yyyy",
+                                            "outputFormat": "ISO8601"
+                                        }
+                                    }
+                                }
+                            }
+                        ]
+                    }
+                },
+                "secondDate": {
+                    "type": "dateMath",
+                    "attributes": {
+                        "expression": "now",
+                        "roundUp": true
+                    }
+                },
+                "operator": "lte",
+                "positiveCondition": "true",
+                "negativeCondition": "false"
+            }
+        },
+        "flagWhiteList": {
+            "type": "firstValid",
+            "attributes": {
+                "values": [
+                    {
+                        "type": "accountAttribute",
+                        "attributes": {
+                            "sourceName": "BCC-Source-External",
+                            "attributeName": "flagWhiteList"
+                        }
+                    },
+                    "false"
+                ]
+            }
+        },
+        "lastLogonTimestampMayor45Dias": {
+            "type": "dateCompare",
+            "attributes": {
+                "firstDate": {
+                    "type": "firstValid",
+                    "attributes": {
+                        "values": [
+                            {
+                                "type": "dateMath",
+                                "attributes": {
+                                    "expression": "+45d",
+                                    "roundUp": true,
+                                    "input": {
+                                        "attributes": {
+                                            "input": {
+                                                "attributes": {
+                                                    "values": [
+                                                        {
+                                                            "type": "accountAttribute",
+                                                            "attributes": {
+                                                                "sourceName": "Active Directory LAB SIA",
+                                                                "attributeName": "lastLogonTimestamp"
+                                                            }
+                                                        },
+                                                        {
+                                                            "attributes": {
+                                                                "input": {
+                                                                    "type": "firstValid",
+                                                                    "attributes": {
+                                                                        "values": [
+                                                                            {
+                                                                                "type": "accountAttribute",
+                                                                                "attributes": {
+                                                                                    "sourceName": "BCC-Source-External",
+                                                                                    "attributeName": "startDate"
+                                                                                }
+                                                                            },
+                                                                            "133170048000000000"
+                                                                        ]
+                                                                    }
+                                                                },
+                                                                "inputFormat": "dd/MM/yyyy",
+                                                                "outputFormat": "EPOCH_TIME_WIN32"
+                                                            },
+                                                            "type": "dateFormat"
+                                                        },
+                                                        "133170048000000000"
+                                                    ]
+                                                },
+                                                "type": "firstValid"
+                                            },
+                                            "inputFormat": "EPOCH_TIME_WIN32",
+                                            "outputFormat": "ISO8601"
+                                        },
+                                        "type": "dateFormat"
+                                    }
+                                }
+                            },
+                            ""
+                        ]
+                    }
+                },
+                "secondDate": {
+                    "type": "dateMath",
+                    "attributes": {
+                        "expression": "now",
+                        "roundUp": true
+                    }
+                },
+                "operator": "lt",
+                "positiveCondition": "true",
+                "negativeCondition": "false"
+            }
+        },
+        "lastLogonTimestampMayor75dias": {
+            "type": "dateCompare",
+            "attributes": {
+                "firstDate": {
+                    "type": "firstValid",
+                    "attributes": {
+                        "values": [
+                            {
+                                "type": "dateMath",
+                                "attributes": {
+                                    "expression": "+75d",
+                                    "roundUp": true,
+                                    "input": {
+                                        "attributes": {
+                                            "input": {
+                                                "values": [
+                                                    {
+                                                        "type": "accountAttribute",
+                                                        "attributes": {
+                                                            "sourceName": "Active Directory LAB SIA",
+                                                            "attributeName": "lastLogonTimestamp"
+                                                        }
+                                                    },
+                                                    {
+                                                        "attributes": {
+                                                            "input": {
+                                                                "type": "firstValid",
+                                                                "attributes": {
+                                                                    "values": [
+                                                                        {
+                                                                            "type": "accountAttribute",
+                                                                            "attributes": {
+                                                                                "sourceName": "BCC-Source-External",
+                                                                                "attributeName": "startDate"
+                                                                            }
+                                                                        },
+                                                                        "133170048000000000"
+                                                                    ]
+                                                                }
+                                                            },
+                                                            "inputFormat": "dd/MM/yyyy",
+                                                            "outputFormat": "EPOCH_TIME_WIN32"
+                                                        },
+                                                        "type": "dateFormat"
+                                                    },
+                                                    "133170048000000000"
+                                                ]
+                                            }
+                                        },
+                                        "inputFormat": "EPOCH_TIME_WIN32",
+                                        "outputFormat": "ISO8601"
+                                    },
+                                    "type": "dateFormat"
+                                }
+                            },
+                            ""
+                        ]
+                    }
+                },
+                "secondDate": {
+                    "type": "dateMath",
+                    "attributes": {
+                        "expression": "now",
+                        "roundUp": true
+                    }
+                },
+                "operator": "lt",
+                "positiveCondition": "true",
+                "negativeCondition": "false"
+            }
+        },
+        "endDate": {
+            "type": "firstValid",
+            "attributes": {
+                "values": [
+                    {
+                        "attributes": {
+                            "input": {
+                                "type": "firstValid",
+                                "attributes": {
+                                    "ignoreErrors": "true",
+                                    "values": [
+                                        {
+                                            "attributes": {
+                                                "sourceName": "BCC-Source-External",
+                                                "attributeName": "endDate"
+                                            },
+                                            "type": "accountAttribute"
+                                        },
+                                        "31/12/9999"
+                                    ]
+                                }
+                            },
+                            "inputFormat": "dd/MM/yyyy",
+                            "outputFormat": "ISO8601"
+                        },
+                        "type": "dateFormat"
+                    },
+                    "null"
+                ]
+            }
+        },
+        "value": "#if($startDateAfterNow == 'true' && ($endDateBeforeNow == 'false' || $endDate == ('null')) )preactivo#elseif($flagWhiteList == 'X')activo#elseif($absentismo == 'X')suspendido#elseif($cuarentenaMayor30dias == 'true' || $lastLogonTimestampMayor75dias == 'true')baja#elseif($sendDateBeforeNow == 'true' || $lastLogonTimestampMayor45dias == 'true')suspendido#elseif($endDateBeforeNow == 'false' || $endDate == \"null\")activo#{else}vacio#end"
+    },
+    "internal": false
+}

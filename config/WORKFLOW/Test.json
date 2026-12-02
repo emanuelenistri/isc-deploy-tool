@@ -1,0 +1,76 @@
+{
+    "definition": {
+        "start": "Send Email",
+        "steps": {
+            "End Step - Success": {
+                "displayName": "",
+                "type": "success"
+            },
+            "HTTP Request": {
+                "actionId": "sp:http",
+                "attributes": {
+                    "authenticationType": "OAuth",
+                    "jsonPatchRequestBody": null,
+                    "jsonRequestBody": {
+                        "output": {
+                            "id": "826cf702-2147-47aa-845c-4eaaa9df3f2f",
+                            "name": "Test CJP",
+                            "type": "GOVERNANCE_GROUP"
+                        },
+                        "secret": "{{$.trigger._metadata.secret}}"
+                    },
+                    "method": "post",
+                    "oAuthClientId": "4a77451d69124e3989089db870eb1387",
+                    "oAuthClientSecret": "$.secrets.311cf538-51e9-45a5-b257-eaff7c87cf02",
+                    "oAuthCredentialLocation": "oAuthInHeader",
+                    "oAuthTokenUrl": "https://partner8943.identitynow-demo.com/oauth/token",
+                    "requestContentType": "json",
+                    "requestHeaders": {
+                        "content-type": "application/json"
+                    },
+                    "url.$": "$.trigger._metadata.callbackURL"
+                },
+                "displayName": "",
+                "nextStep": "End Step - Success",
+                "type": "action",
+                "versionNumber": 2
+            },
+            "Send Email": {
+                "actionId": "sp:send-email",
+                "attributes": {
+                    "body": "<p>${body}</p>",
+                    "context": {
+                        "body.$": "$"
+                    },
+                    "from": null,
+                    "recipientEmailList": [
+                        "cjoglar@sia.es"
+                    ],
+                    "subject": "Test"
+                },
+                "displayName": "",
+                "nextStep": "HTTP Request",
+                "type": "action",
+                "versionNumber": 2
+            }
+        }
+    },
+    "owner": {
+        "type": "IDENTITY",
+        "name": "cjoglar"
+    },
+    "trigger": {
+        "type": "EXTERNAL",
+        "attributes": {
+            "clientId": "dbcc85e3-f4b1-4999-b7f7-7fdb142ce033",
+            "id": "idn:external-http",
+            "integrationId": null,
+            "url": "/beta/workflows/execute/external/Test"
+        }
+    },
+    "name": "Test",
+    "description": "",
+    "executionCount": 0,
+    "failureCount": 0,
+    "enabled": false
+}

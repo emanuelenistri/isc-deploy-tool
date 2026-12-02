@@ -1,0 +1,14 @@
+{
+    "attributes": [
+        {
+            "displayName": "att_last_name",
+            "name": "lastname",
+            "target": "Last name",
+            "enabled": false
+        }
+    ],
+    "source": {
+        "name": null,
+        "type": "SOURCE"
+    }
+}

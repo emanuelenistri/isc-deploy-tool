@@ -1,0 +1,32 @@
+{
+    "attributes": [
+        {
+            "displayName": "att_email",
+            "name": "email",
+            "target": "login",
+            "enabled": false
+        },
+        {
+            "displayName": "att_email",
+            "name": "email",
+            "target": "email",
+            "enabled": false
+        },
+        {
+            "displayName": "att_first_name",
+            "name": "firstname",
+            "target": "firstName",
+            "enabled": false
+        },
+        {
+            "displayName": "att_last_name",
+            "name": "lastname",
+            "target": "lastName",
+            "enabled": false
+        }
+    ],
+    "source": {
+        "name": null,
+        "type": "SOURCE"
+    }
+}

@@ -1,0 +1,15 @@
+{
+    "attributeAssignments": [
+        {
+            "complex": false,
+            "property": "name",
+            "operation": "EQ",
+            "value": "sAMAccountName",
+            "ignoreCase": false,
+            "matchMode": null,
+            "filterString": null,
+            "sequence": 1
+        }
+    ],
+    "name": "Active Directory LAB SIA Account Correlation Config"
+}

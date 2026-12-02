@@ -1,0 +1,100 @@
+{
+    "nativeObjectType": "User",
+    "identityAttribute": "id",
+    "displayAttribute": "id",
+    "hierarchyAttribute": null,
+    "includePermissions": false,
+    "features": [],
+    "configuration": {},
+    "attributes": [
+        {
+            "name": "id",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": "The unique ID for the account",
+            "isMulti": false,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+        },
+        {
+            "name": "nombre",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": "Nombre del usuario",
+            "isMulti": false,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+        },
+        {
+            "name": "apellido",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": "Primer apellido del usuario",
+            "isMulti": false,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+        },
+        {
+            "name": "correo",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": "correo",
+            "isMulti": false,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+        },
+        {
+            "name": "NIF",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": "NIF",
+            "isMulti": false,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+        },
+        {
+            "name": "manager",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": "Identificador del manager",
+            "isMulti": false,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+        },
+        {
+            "name": "fechaDeInicio",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": "Fecha de incorporacion",
+            "isMulti": false,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+        },
+        {
+            "name": "fechaDeBaja",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": "fecha del finalización",
+            "isMulti": false,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+        }
+    ],
+    "name": "account"
+}

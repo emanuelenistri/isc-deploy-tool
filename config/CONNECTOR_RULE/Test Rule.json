@@ -1,0 +1,40 @@
+{
+    "description": "This rule is used by the  Web Services connector before performing any operation like testconnection, aggregation, etc.",
+    "type": "WebServiceBeforeOperationRule",
+    "signature": {
+        "input": [
+            {
+                "name": "application",
+                "description": "The application whose data file is being processed.",
+                "type": null
+            },
+            {
+                "name": "requestEndPoint",
+                "description": "The current request information contain header, body, context url, method type, response attribute map,\n          successful response code\n        ",
+                "type": null
+            },
+            {
+                "name": "oldResponseMap",
+                "description": "earlier response object ",
+                "type": null
+            },
+            {
+                "name": "restClient",
+                "description": "REST Client Object",
+                "type": null
+            }
+        ],
+        "output": {
+            "name": "EndPoint",
+            "description": "Updated EndPoint Object",
+            "type": null
+        }
+    },
+    "sourceCode": {
+        "version": "1.0"
+    },
+    "attributes": {
+        "sourceVersion": "1.0"
+    },
+    "name": "Test Rule"
+}

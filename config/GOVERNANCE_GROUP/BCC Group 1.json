@@ -1,0 +1,12 @@
+{
+    "description": "BCC Group 1 CSV mod",
+    "owner": {
+        "displayName": "vmayo vmayo",
+        "emailAddress": "vmayo@sia.es",
+        "type": "IDENTITY",
+        "name": "vmayo"
+    },
+    "memberCount": 2,
+    "connectionCount": 2,
+    "name": "BCC Group 1"
+}

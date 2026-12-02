@@ -1,0 +1,34 @@
+{
+    "name": "LowerConcat tres valores de Identidad",
+    "type": "lower",
+    "attributes": {
+        "input": {
+            "type": "concat",
+            "attributes": {
+                "values": [
+                    {
+                        "type": "identityAttribute",
+                        "attributes": {
+                            "name": "firstname"
+                        }
+                    },
+                    ".",
+                    {
+                        "type": "identityAttribute",
+                        "attributes": {
+                            "name": "lastname"
+                        }
+                    },
+                    ".",
+                    {
+                        "type": "identityAttribute",
+                        "attributes": {
+                            "name": "secondlastname"
+                        }
+                    }
+                ]
+            }
+        }
+    },
+    "internal": false
+}

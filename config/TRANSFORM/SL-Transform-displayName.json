@@ -1,0 +1,24 @@
+{
+    "name": "SL-Transform-displayName",
+    "type": "concat",
+    "attributes": {
+        "values": [
+            {
+                "type": "accountAttribute",
+                "attributes": {
+                    "sourceName": "IdentityNow Admins",
+                    "attributeName": "givenName"
+                }
+            },
+            " ",
+            {
+                "type": "accountAttribute",
+                "attributes": {
+                    "sourceName": "IdentityNow Admins",
+                    "attributeName": "familyName"
+                }
+            }
+        ]
+    },
+    "internal": false
+}

@@ -1,0 +1,86 @@
+{
+    "name": "Sergio_encryptedEmployeeNumber",
+    "type": "static",
+    "attributes": {
+        "digito_6": {
+            "type": "substring",
+            "attributes": {
+                "begin": 5,
+                "end": 6,
+                "input": {
+                    "type": "static",
+                    "attributes": {
+                        "value": "061590"
+                    }
+                }
+            }
+        },
+        "digito_5": {
+            "type": "substring",
+            "attributes": {
+                "begin": 4,
+                "end": 5,
+                "input": {
+                    "type": "static",
+                    "attributes": {
+                        "value": "061590"
+                    }
+                }
+            }
+        },
+        "digito_4": {
+            "type": "substring",
+            "attributes": {
+                "begin": 3,
+                "end": 4,
+                "input": {
+                    "type": "static",
+                    "attributes": {
+                        "value": "061590"
+                    }
+                }
+            }
+        },
+        "digito_3": {
+            "type": "substring",
+            "attributes": {
+                "begin": 2,
+                "end": 3,
+                "input": {
+                    "type": "static",
+                    "attributes": {
+                        "value": "061590"
+                    }
+                }
+            }
+        },
+        "digito_2": {
+            "type": "substring",
+            "attributes": {
+                "begin": 1,
+                "end": 2,
+                "input": {
+                    "type": "static",
+                    "attributes": {
+                        "value": "061590"
+                    }
+                }
+            }
+        },
+        "digito_1": {
+            "type": "substring",
+            "attributes": {
+                "begin": 0,
+                "end": 1,
+                "input": {
+                    "type": "static",
+                    "attributes": {
+                        "value": "061590"
+                    }
+                }
+            }
+        },
+        "value": "#set($Integer = 0) #set($result = ($Integer.parseInt($digito_1)*1) + ($Integer.parseInt($digito_2)*3) + ($Integer.parseInt($digito_3)*7) + ($Integer.parseInt($digito_4)*1) + ($Integer.parseInt($digito_5)*3) + ($Integer.parseInt($digito_6)*7)) #set($modulo = $result % 10) #set($result = 10 - $modulo) #if($result == 10)#set($result = 0) #end $result"
+    },
+    "internal": false
+}

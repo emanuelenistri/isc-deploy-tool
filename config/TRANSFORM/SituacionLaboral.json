@@ -1,0 +1,15 @@
+{
+    "name": "SituacionLaboral",
+    "type": "static",
+    "attributes": {
+        "cloudLifecycleState": {
+            "attributes": {
+                "sourceName": "BCC-Source-External",
+                "attributeName": "cloudLifecycleState"
+            },
+            "type": "accountAttribute"
+        },
+        "value": "#if($cloudLifecycleState == \"activo\")0001#elseif($cloudLifecycleState == \"baja\")0006#end"
+    },
+    "internal": false
+}

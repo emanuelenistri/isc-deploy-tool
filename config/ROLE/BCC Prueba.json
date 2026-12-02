@@ -1,0 +1,74 @@
+{
+    "name": "BCC Prueba",
+    "description": "Prueba 2 Patch",
+    "owner": {
+        "type": "IDENTITY",
+        "name": "lmmartinez"
+    },
+    "entitlements": [
+        {
+            "sourceName": "Active Directory LAB SIA",
+            "name": "CompCommittee",
+            "value": "CN=CompCommittee,OU=Groups,OU=Demo,DC=seri,DC=sailpointdemo,DC=com",
+            "attribute": "memberOf"
+        }
+    ],
+    "accessProfiles": [
+        {
+            "type": "ACCESS_PROFILE",
+            "name": "acceso_AD"
+        },
+        {
+            "type": "ACCESS_PROFILE",
+            "name": "Test AP"
+        }
+    ],
+    "membership": {
+        "type": "IDENTITY_LIST",
+        "criteria": null,
+        "identities": [
+            {
+                "type": "IDENTITY",
+                "name": "dmedinay",
+                "aliasName": "dmedinay"
+            },
+            {
+                "type": "IDENTITY",
+                "name": "smenendezp",
+                "aliasName": "smenendezp"
+            }
+        ]
+    },
+    "legacyMembershipInfo": null,
+    "enabled": true,
+    "requestable": false,
+    "accessRequestConfig": {
+        "commentsRequired": false,
+        "denialCommentsRequired": false,
+        "approvalSchemes": [
+            {
+                "approverType": "OWNER",
+                "approverId": null
+            },
+            {
+                "approverType": "MANAGER",
+                "approverId": null
+            }
+        ],
+        "reauthorizationRequired": false,
+        "requireEndDate": false,
+        "maxPermittedAccessDuration": null,
+        "formDefinitionId": null
+    },
+    "revocationRequestConfig": {
+        "approvalSchemes": []
+    },
+    "segments": [],
+    "dimensional": false,
+    "dimensionRefs": [],
+    "accessModelMetadata": {
+        "attributes": []
+    },
+    "additionalOwners": [],
+    "privilegeLevel": null
+}

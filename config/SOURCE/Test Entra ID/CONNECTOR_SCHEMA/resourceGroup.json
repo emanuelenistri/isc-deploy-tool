@@ -1,0 +1,67 @@
+{
+    "nativeObjectType": "resourceGroup",
+    "identityAttribute": "id",
+    "displayAttribute": "name",
+    "hierarchyAttribute": null,
+    "includePermissions": false,
+    "features": [],
+    "configuration": {},
+    "attributes": [
+        {
+            "name": "id",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": "ID of the resource group.",
+            "isMulti": false,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+        },
+        {
+            "name": "name",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": "Name of the resource group",
+            "isMulti": false,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+        },
+        {
+            "name": "type",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": "Type of the resource group",
+            "isMulti": false,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+        },
+        {
+            "name": "location",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": "Location of the resource group",
+            "isMulti": false,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+        },
+        {
+            "name": "provisioningState",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": "Provisioning state of the resource group",
+            "isMulti": false,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+        }
+    ],
+    "name": "resourceGroup"
+}

@@ -1,0 +1,2072 @@
+[
+    {
+        "sources": [
+            {
+                "type": "rule",
+                "properties": {
+                    "ruleType": "IdentityAttribute",
+                    "ruleName": "Cloud Promote Identity Attribute"
+                }
+            }
+        ],
+        "name": "city",
+        "displayName": "City",
+        "standard": true,
+        "type": "string",
+        "multi": false,
+        "searchable": false,
+        "system": false
+    },
+    {
+        "sources": [
+            {
+                "type": "rule",
+                "properties": {
+                    "ruleType": "IdentityAttribute",
+                    "ruleName": "Cloud Promote Identity Attribute"
+                }
+            }
+        ],
+        "name": "country",
+        "displayName": "Country",
+        "standard": true,
+        "type": "string",
+        "multi": false,
+        "searchable": false,
+        "system": false
+    },
+    {
+        "sources": [
+            {
+                "type": "rule",
+                "properties": {
+                    "ruleType": "IdentityAttribute",
+                    "ruleName": "Cloud Promote Identity Attribute"
+                }
+            }
+        ],
+        "name": "department",
+        "displayName": "department",
+        "standard": true,
+        "type": "string",
+        "multi": false,
+        "searchable": false,
+        "system": false
+    },
+    {
+        "sources": [
+            {
+                "type": "rule",
+                "properties": {
+                    "ruleType": "IdentityAttribute",
+                    "ruleName": "Cloud Promote Identity Attribute"
+                }
+            }
+        ],
+        "name": "displayName",
+        "displayName": "att_display_name",
+        "standard": true,
+        "type": "string",
+        "multi": false,
+        "searchable": true,
+        "system": false
+    },
+    {
+        "sources": [
+            {
+                "type": "rule",
+                "properties": {
+                    "ruleType": "IdentityAttribute",
+                    "ruleName": "Cloud Promote Identity Attribute"
+                }
+            }
+        ],
+        "name": "email",
+        "displayName": "att_email",
+        "standard": true,
+        "type": "string",
+        "multi": false,
+        "searchable": true,
+        "system": false
+    },
+    {
+        "sources": [
+            {
+                "type": "rule",
+                "properties": {
+                    "ruleType": "IdentityAttribute",
+                    "ruleName": "Cloud Promote Identity Attribute"
+                }
+            }
+        ],
+        "name": "endDate",
+        "displayName": "End Date",
+        "standard": true,
+        "type": "string",
+        "multi": false,
+        "searchable": false,
+        "system": false
+    },
+    {
+        "sources": [
+            {
+                "type": "rule",
+                "properties": {
+                    "ruleType": "IdentityAttribute",
+                    "ruleName": "Cloud Promote Identity Attribute"
+                }
+            }
+        ],
+        "name": "firstname",
+        "displayName": "att_first_name",
+        "standard": true,
+        "type": "string",
+        "multi": false,
+        "searchable": true,
+        "system": false
+    },
+    {
+        "sources": [
+            {
+                "type": "rule",
+                "properties": {
+                    "ruleType": "IdentityAttribute",
+                    "ruleName": "Cloud Promote Identity Attribute"
+                }
+            }
+        ],
+        "name": "ibmiusername",
+        "displayName": "ibmiusername",
+        "standard": true,
+        "type": "string",
+        "multi": false,
+        "searchable": false,
+        "system": false
+    },
+    {
+        "sources": [
+            {
+                "type": "rule",
+                "properties": {
+                    "ruleType": "IdentityAttribute",
+                    "ruleName": "Cloud Promote Identity Attribute"
+                }
+            }
+        ],
+        "name": "identificationNumber",
+        "displayName": "Employee Number",
+        "standard": true,
+        "type": "string",
+        "multi": false,
+        "searchable": true,
+        "system": false
+    },
+    {
+        "sources": [
+            {
+                "type": "rule",
+                "properties": {
+                    "ruleType": "IdentityAttribute",
+                    "ruleName": "Cloud Promote Identity Attribute"
+                }
+            }
+        ],
+        "name": "jobTitle",
+        "displayName": "Job Title",
+        "standard": true,
+        "type": "string",
+        "multi": false,
+        "searchable": false,
+        "system": false
+    },
+    {
+        "sources": [
+            {
+                "type": "rule",
+                "properties": {
+                    "ruleType": "IdentityAttribute",
+                    "ruleName": "Cloud Promote Identity Attribute"
+                }
+            }
+        ],
+        "name": "lastname",
+        "displayName": "att_last_name",
+        "standard": true,
+        "type": "string",
+        "multi": false,
+        "searchable": true,
+        "system": false
+    },
+    {
+        "sources": [
+            {
+                "type": "rule",
+                "properties": {
+                    "ruleType": "IdentityAttribute",
+                    "ruleName": "Cloud Promote Identity Attribute"
+                }
+            }
+        ],
+        "name": "licenseStatus",
+        "displayName": "License Status",
+        "standard": true,
+        "type": "string",
+        "multi": false,
+        "searchable": false,
+        "system": false
+    },
+    {
+        "sources": [
+            {
+                "type": "rule",
+                "properties": {
+                    "ruleType": "IdentityAttribute",
+                    "ruleName": "Cloud Promote Identity Attribute"
+                }
+            }
+        ],
+        "name": "nextProcessing",
+        "displayName": "Next Processing Date",
+        "standard": true,
+        "type": "String",
+        "multi": false,
+        "searchable": false,
+        "system": false
+    },
+    {
+        "sources": [
+            {
+                "type": "rule",
+                "properties": {
+                    "ruleType": "IdentityAttribute",
+                    "ruleName": "Cloud Promote Identity Attribute"
+                }
+            }
+        ],
+        "name": "personalEmail",
+        "displayName": "Personal Email",
+        "standard": true,
+        "type": "string",
+        "multi": false,
+        "searchable": true,
+        "system": false
+    },
+    {
+        "sources": [
+            {
+                "type": "rule",
+                "properties": {
+                    "ruleType": "IdentityAttribute",
+                    "ruleName": "Cloud Promote Identity Attribute"
+                }
+            }
+        ],
+        "name": "phone",
+        "displayName": "Personal Phone",
+        "standard": true,
+        "type": "string",
+        "multi": false,
+        "searchable": false,
+        "system": false
+    },
+    {
+        "sources": [
+            {
+                "type": "rule",
+                "properties": {
+                    "ruleType": "IdentityAttribute",
+                    "ruleName": "Cloud Promote Identity Attribute"
+                }
+            }
+        ],
+        "name": "postalCode",
+        "displayName": "Postal Code",
+        "standard": true,
+        "type": "string",
+        "multi": false,
+        "searchable": false,
+        "system": false
+    },
+    {
+        "sources": [
+            {
+                "type": "rule",
+                "properties": {
+                    "ruleType": "IdentityAttribute",
+                    "ruleName": "Cloud Promote Identity Attribute"
+                }
+            }
+        ],
+        "name": "startDate",
+        "displayName": "Start Date",
+        "standard": true,
+        "type": "string",
+        "multi": false,
+        "searchable": false,
+        "system": false
+    },
+    {
+        "sources": [
+            {
+                "type": "rule",
+                "properties": {
+                    "ruleType": "IdentityAttribute",
+                    "ruleName": "Cloud Promote Identity Attribute"
+                }
+            }
+        ],
+        "name": "state",
+        "displayName": "state",
+        "standard": true,
+        "type": "string",
+        "multi": false,
+        "searchable": false,
+        "system": false
+    },
+    {
+        "sources": [
+            {
+                "type": "rule",
+                "properties": {
+                    "ruleType": "IdentityAttribute",
+                    "ruleName": "Cloud Promote Identity Attribute"
+                }
+            }
+        ],
+        "name": "type",
+        "displayName": "Type",
+        "standard": true,
+        "type": "string",
+        "multi": false,
+        "searchable": false,
+        "system": false
+    },
+    {
+        "sources": [
+            {
+                "type": "rule",
+                "properties": {
+                    "ruleType": "IdentityAttribute",
+                    "ruleName": "Cloud Promote Identity Attribute"
+                }
+            }
+        ],
+        "name": "workPhone",
+        "displayName": "Work Phone",
+        "standard": true,
+        "type": "string",
+        "multi": false,
+        "searchable": false,
+        "system": false
+    },
+    {
+        "sources": [
+            {
+                "type": "rule",
+                "properties": {
+                    "ruleType": "IdentityAttribute",
+                    "ruleName": "Cloud Promote Identity Attribute"
+                }
+            }
+        ],
+        "name": "absentismo",
+        "displayName": " absentismo",
+        "standard": false,
+        "type": "string",
+        "multi": false,
+        "searchable": false,
+        "system": false
+    },
+    {
+        "sources": [
+            {
+                "type": "rule",
+                "properties": {
+                    "ruleType": "IdentityAttribute",
+                    "ruleName": "Cloud Promote Identity Attribute"
+                }
+            }
+        ],
+        "name": "advisorLevel",
+        "displayName": "advisor Level",
+        "standard": false,
+        "type": "string",
+        "multi": false,
+        "searchable": false,
+        "system": false
+    },
+    {
+        "sources": [
+            {
+                "type": "rule",
+                "properties": {
+                    "ruleType": "IdentityAttribute",
+                    "ruleName": "Cloud Promote Identity Attribute"
+                }
+            }
+        ],
+        "name": "advisorNeeded",
+        "displayName": "advisor Needed",
+        "standard": false,
+        "type": "string",
+        "multi": false,
+        "searchable": false,
+        "system": false
+    },
+    {
+        "sources": [
+            {
+                "type": "rule",
+                "properties": {
+                    "ruleType": "IdentityAttribute",
+                    "ruleName": "Cloud Promote Identity Attribute"
+                }
+            }
+        ],
+        "name": "advisorUser",
+        "displayName": "Advisor User",
+        "standard": false,
+        "type": "string",
+        "multi": false,
+        "searchable": false,
+        "system": false
+    },
+    {
+        "sources": [
+            {
+                "type": "rule",
+                "properties": {
+                    "ruleType": "IdentityAttribute",
+                    "ruleName": "Cloud Promote Identity Attribute"
+                }
+            }
+        ],
+        "name": "alias",
+        "displayName": "Alias",
+        "standard": false,
+        "type": "string",
+        "multi": false,
+        "searchable": false,
+        "system": false
+    },
+    {
+        "sources": [
+            {
+                "type": "rule",
+                "properties": {
+                    "ruleType": "IdentityAttribute",
+                    "ruleName": "Cloud Promote Identity Attribute"
+                }
+            }
+        ],
+        "name": "assignedOffice",
+        "displayName": "Assigned Office",
+        "standard": false,
+        "type": "string",
+        "multi": false,
+        "searchable": false,
+        "system": false
+    },
+    {
+        "sources": [
+            {
+                "type": "rule",
+                "properties": {
+                    "ruleType": "IdentityAttribute",
+                    "ruleName": "Cloud Promote Identity Attribute"
+                }
+            }
+        ],
+        "name": "assignedOfficeCenter",
+        "displayName": "Assigned Office Center",
+        "standard": false,
+        "type": "string",
+        "multi": false,
+        "searchable": false,
+        "system": false
+    },
+    {
+        "sources": [
+            {
+                "type": "rule",
+                "properties": {
+                    "ruleType": "IdentityAttribute",
+                    "ruleName": "Cloud Promote Identity Attribute"
+                }
+            }
+        ],
+        "name": "assignedOfficeCoordinator",
+        "displayName": "Assigned Office Coordinator",
+        "standard": false,
+        "type": "string",
+        "multi": false,
+        "searchable": false,
+        "system": false
+    },
+    {
+        "sources": [
+            {
+                "type": "rule",
+                "properties": {
+                    "ruleType": "IdentityAttribute",
+                    "ruleName": "Cloud Promote Identity Attribute"
+                }
+            }
+        ],
+        "name": "assignedOfficeDtName",
+        "displayName": "Assigned Office DT Name",
+        "standard": false,
+        "type": "string",
+        "multi": false,
+        "searchable": false,
+        "system": false
+    },
+    {
+        "sources": [
+            {
+                "type": "rule",
+                "properties": {
+                    "ruleType": "IdentityAttribute",
+                    "ruleName": "Cloud Promote Identity Attribute"
+                }
+            }
+        ],
+        "name": "assignedOfficeDtid",
+        "displayName": "Assigned Office DTId",
+        "standard": false,
+        "type": "string",
+        "multi": false,
+        "searchable": false,
+        "system": false
+    },
+    {
+        "sources": [
+            {
+                "type": "rule",
+                "properties": {
+                    "ruleType": "IdentityAttribute",
+                    "ruleName": "Cloud Promote Identity Attribute"
+                }
+            }
+        ],
+        "name": "assignedOfficeManager",
+        "displayName": "Assigned Office Manager",
+        "standard": false,
+        "type": "string",
+        "multi": false,
+        "searchable": false,
+        "system": false
+    },
+    {
+        "sources": [
+            {
+                "type": "rule",
+                "properties": {
+                    "ruleType": "IdentityAttribute",
+                    "ruleName": "Cloud Promote Identity Attribute"
+                }
+            }
+        ],
+        "name": "assignedOfficeProvince",
+        "displayName": "Assigned Office Province",
+        "standard": false,
+        "type": "string",
+        "multi": false,
+        "searchable": false,
+        "system": false
+    },
+    {
+        "sources": [
+            {
+                "type": "rule",
+                "properties": {
+                    "ruleType": "IdentityAttribute",
+                    "ruleName": "Cloud Promote Identity Attribute"
+                }
+            }
+        ],
+        "name": "assignedOfficeProvinceId",
+        "displayName": "Assigned Office Province Id",
+        "standard": false,
+        "type": "string",
+        "multi": false,
+        "searchable": false,
+        "system": false
+    },
+    {
+        "sources": [
+            {
+                "type": "rule",
+                "properties": {
+                    "ruleType": "IdentityAttribute",
+                    "ruleName": "Cloud Promote Identity Attribute"
+                }
+            }
+        ],
+        "name": "assignedOfficeTelephone",
+        "displayName": "Assigned Office Telephone",
+        "standard": false,
+        "type": "string",
+        "multi": false,
+        "searchable": false,
+        "system": false
+    },
+    {
+        "sources": [
+            {
+                "type": "rule",
+                "properties": {
+                    "ruleType": "IdentityAttribute",
+                    "ruleName": "Cloud Promote Identity Attribute"
+                }
+            }
+        ],
+        "name": "building",
+        "displayName": "Building",
+        "standard": false,
+        "type": "string",
+        "multi": false,
+        "searchable": false,
+        "system": false
+    },
+    {
+        "sources": [
+            {
+                "type": "rule",
+                "properties": {
+                    "ruleType": "IdentityAttribute",
+                    "ruleName": "Cloud Promote Identity Attribute"
+                }
+            }
+        ],
+        "name": "buildingDes",
+        "displayName": "Building Des",
+        "standard": false,
+        "type": "string",
+        "multi": false,
+        "searchable": false,
+        "system": false
+    },
+    {
+        "sources": [
+            {
+                "type": "rule",
+                "properties": {
+                    "ruleType": "IdentityAttribute",
+                    "ruleName": "Cloud Promote Identity Attribute"
+                }
+            }
+        ],
+        "name": "businessProfile",
+        "displayName": "Business Profile",
+        "standard": false,
+        "type": "string",
+        "multi": false,
+        "searchable": false,
+        "system": false
+    },
+    {
+        "sources": [
+            {
+                "type": "rule",
+                "properties": {
+                    "ruleType": "IdentityAttribute",
+                    "ruleName": "Cloud Promote Identity Attribute"
+                }
+            }
+        ],
+        "name": "certEndDate",
+        "displayName": "cert End Date",
+        "standard": false,
+        "type": "string",
+        "multi": false,
+        "searchable": false,
+        "system": false
+    },
+    {
+        "sources": [
+            {
+                "type": "rule",
+                "properties": {
+                    "ruleType": "IdentityAttribute",
+                    "ruleName": "Cloud Promote Identity Attribute"
+                }
+            }
+        ],
+        "name": "certSeguros",
+        "displayName": "cert Seguros",
+        "standard": false,
+        "type": "string",
+        "multi": false,
+        "searchable": false,
+        "system": false
+    },
+    {
+        "sources": [
+            {
+                "type": "rule",
+                "properties": {
+                    "ruleType": "IdentityAttribute",
+                    "ruleName": "Cloud Promote Identity Attribute"
+                }
+            }
+        ],
+        "name": "certSegurosEndDate",
+        "displayName": "Cert Seguros End Date",
+        "standard": false,
+        "type": "string",
+        "multi": false,
+        "searchable": false,
+        "system": false
+    },
+    {
+        "sources": [
+            {
+                "type": "rule",
+                "properties": {
+                    "ruleType": "IdentityAttribute",
+                    "ruleName": "Cloud Promote Identity Attribute"
+                }
+            }
+        ],
+        "name": "cloudLifecycleState",
+        "displayName": "Lifecycle State",
+        "standard": false,
+        "type": "String",
+        "multi": false,
+        "searchable": false,
+        "system": false
+    },
+    {
+        "sources": [
+            {
+                "type": "rule",
+                "properties": {
+                    "ruleType": "IdentityAttribute",
+                    "ruleName": "Cloud Promote Identity Attribute"
+                }
+            }
+        ],
+        "name": "contractNumber",
+        "displayName": "Contract Number",
+        "standard": false,
+        "type": "string",
+        "multi": false,
+        "searchable": false,
+        "system": false
+    },
+    {
+        "sources": [
+            {
+                "type": "rule",
+                "properties": {
+                    "ruleType": "IdentityAttribute",
+                    "ruleName": "Cloud Promote Identity Attribute"
+                }
+            }
+        ],
+        "name": "countryId",
+        "displayName": "Country Id",
+        "standard": false,
+        "type": "string",
+        "multi": false,
+        "searchable": false,
+        "system": false
+    },
+    {
+        "sources": [
+            {
+                "type": "rule",
+                "properties": {
+                    "ruleType": "IdentityAttribute",
+                    "ruleName": "Cloud Promote Identity Attribute"
+                }
+            }
+        ],
+        "name": "deliveryAddress",
+        "displayName": "Delivery Address",
+        "standard": false,
+        "type": "string",
+        "multi": false,
+        "searchable": false,
+        "system": false
+    },
+    {
+        "sources": [
+            {
+                "type": "rule",
+                "properties": {
+                    "ruleType": "IdentityAttribute",
+                    "ruleName": "Cloud Promote Identity Attribute"
+                }
+            }
+        ],
+        "name": "distinguishedName",
+        "displayName": "distinguished Name",
+        "standard": false,
+        "type": "string",
+        "multi": false,
+        "searchable": false,
+        "system": false
+    },
+    {
+        "sources": [
+            {
+                "type": "rule",
+                "properties": {
+                    "ruleType": "IdentityAttribute",
+                    "ruleName": "Cloud Promote Identity Attribute"
+                }
+            }
+        ],
+        "name": "dn",
+        "displayName": "DN",
+        "standard": false,
+        "type": "string",
+        "multi": false,
+        "searchable": false,
+        "system": false
+    },
+    {
+        "sources": [
+            {
+                "type": "rule",
+                "properties": {
+                    "ruleType": "IdentityAttribute",
+                    "ruleName": "Cloud Promote Identity Attribute"
+                }
+            }
+        ],
+        "name": "dni",
+        "displayName": "Dni",
+        "standard": false,
+        "type": "string",
+        "multi": false,
+        "searchable": false,
+        "system": false
+    },
+    {
+        "sources": [
+            {
+                "type": "rule",
+                "properties": {
+                    "ruleType": "IdentityAttribute",
+                    "ruleName": "Cloud Promote Identity Attribute"
+                }
+            }
+        ],
+        "name": "documentType",
+        "displayName": "Document Type",
+        "standard": false,
+        "type": "string",
+        "multi": false,
+        "searchable": false,
+        "system": false
+    },
+    {
+        "sources": [
+            {
+                "type": "rule",
+                "properties": {
+                    "ruleType": "IdentityAttribute",
+                    "ruleName": "Cloud Promote Identity Attribute"
+                }
+            }
+        ],
+        "name": "documentTypeId",
+        "displayName": "Document Type Id",
+        "standard": false,
+        "type": "string",
+        "multi": false,
+        "searchable": false,
+        "system": false
+    },
+    {
+        "sources": [
+            {
+                "type": "rule",
+                "properties": {
+                    "ruleType": "IdentityAttribute",
+                    "ruleName": "Cloud Promote Identity Attribute"
+                }
+            }
+        ],
+        "name": "emailDomain",
+        "displayName": "Email Domain",
+        "standard": false,
+        "type": "string",
+        "multi": false,
+        "searchable": false,
+        "system": false
+    },
+    {
+        "sources": [
+            {
+                "type": "rule",
+                "properties": {
+                    "ruleType": "IdentityAttribute",
+                    "ruleName": "Cloud Promote Identity Attribute"
+                }
+            }
+        ],
+        "name": "employeeNumber",
+        "displayName": "employee Number",
+        "standard": false,
+        "type": "string",
+        "multi": false,
+        "searchable": false,
+        "system": false
+    },
+    {
+        "sources": [
+            {
+                "type": "rule",
+                "properties": {
+                    "ruleType": "IdentityAttribute",
+                    "ruleName": "Cloud Promote Identity Attribute"
+                }
+            }
+        ],
+        "name": "employeeTypeId",
+        "displayName": "Employee Type Id",
+        "standard": false,
+        "type": "string",
+        "multi": false,
+        "searchable": false,
+        "system": false
+    },
+    {
+        "sources": [
+            {
+                "type": "rule",
+                "properties": {
+                    "ruleType": "IdentityAttribute",
+                    "ruleName": "Cloud Promote Identity Attribute"
+                }
+            }
+        ],
+        "name": "employeenumbercore",
+        "displayName": "employeeNumberCore",
+        "standard": false,
+        "type": "string",
+        "multi": false,
+        "searchable": false,
+        "system": false
+    },
+    {
+        "sources": [
+            {
+                "type": "rule",
+                "properties": {
+                    "ruleType": "IdentityAttribute",
+                    "ruleName": "Cloud Promote Identity Attribute"
+                }
+            }
+        ],
+        "name": "entity",
+        "displayName": "entity",
+        "standard": false,
+        "type": "string",
+        "multi": false,
+        "searchable": false,
+        "system": false
+    },
+    {
+        "sources": [
+            {
+                "type": "rule",
+                "properties": {
+                    "ruleType": "IdentityAttribute",
+                    "ruleName": "Cloud Promote Identity Attribute"
+                }
+            }
+        ],
+        "name": "externalCompany",
+        "displayName": "External Company",
+        "standard": false,
+        "type": "string",
+        "multi": false,
+        "searchable": false,
+        "system": false
+    },
+    {
+        "sources": [
+            {
+                "type": "rule",
+                "properties": {
+                    "ruleType": "IdentityAttribute",
+                    "ruleName": "Cloud Promote Identity Attribute"
+                }
+            }
+        ],
+        "name": "externalNumber",
+        "displayName": "External Number",
+        "standard": false,
+        "type": "string",
+        "multi": false,
+        "searchable": false,
+        "system": false
+    },
+    {
+        "sources": [
+            {
+                "type": "rule",
+                "properties": {
+                    "ruleType": "IdentityAttribute",
+                    "ruleName": "Cloud Promote Identity Attribute"
+                }
+            }
+        ],
+        "name": "fechaDeBaja",
+        "displayName": "Fecha de baja",
+        "standard": false,
+        "type": "string",
+        "multi": false,
+        "searchable": false,
+        "system": false
+    },
+    {
+        "sources": [
+            {
+                "type": "rule",
+                "properties": {
+                    "ruleType": "IdentityAttribute",
+                    "ruleName": "Cloud Promote Identity Attribute"
+                }
+            }
+        ],
+        "name": "fechaDeInicio",
+        "displayName": "Fecha de inicio",
+        "standard": false,
+        "type": "string",
+        "multi": false,
+        "searchable": false,
+        "system": false
+    },
+    {
+        "sources": [
+            {
+                "type": "rule",
+                "properties": {
+                    "ruleType": "IdentityAttribute",
+                    "ruleName": "Cloud Promote Identity Attribute"
+                }
+            }
+        ],
+        "name": "financActivo",
+        "displayName": "Financ Activo",
+        "standard": false,
+        "type": "string",
+        "multi": false,
+        "searchable": false,
+        "system": false
+    },
+    {
+        "sources": [
+            {
+                "type": "rule",
+                "properties": {
+                    "ruleType": "IdentityAttribute",
+                    "ruleName": "Cloud Promote Identity Attribute"
+                }
+            }
+        ],
+        "name": "financPasivo",
+        "displayName": "Financ Pasivo",
+        "standard": false,
+        "type": "string",
+        "multi": false,
+        "searchable": false,
+        "system": false
+    },
+    {
+        "sources": [
+            {
+                "type": "rule",
+                "properties": {
+                    "ruleType": "IdentityAttribute",
+                    "ruleName": "Cloud Promote Identity Attribute"
+                }
+            }
+        ],
+        "name": "financialCert",
+        "displayName": "Financial Cert",
+        "standard": false,
+        "type": "string",
+        "multi": false,
+        "searchable": false,
+        "system": false
+    },
+    {
+        "sources": [
+            {
+                "type": "rule",
+                "properties": {
+                    "ruleType": "IdentityAttribute",
+                    "ruleName": "Cloud Promote Identity Attribute"
+                }
+            }
+        ],
+        "name": "flagBip",
+        "displayName": "flag BIP",
+        "standard": false,
+        "type": "string",
+        "multi": false,
+        "searchable": false,
+        "system": false
+    },
+    {
+        "sources": [
+            {
+                "type": "rule",
+                "properties": {
+                    "ruleType": "IdentityAttribute",
+                    "ruleName": "Cloud Promote Identity Attribute"
+                }
+            }
+        ],
+        "name": "flagWhiteList",
+        "displayName": "Flag White List",
+        "standard": false,
+        "type": "string",
+        "multi": false,
+        "searchable": false,
+        "system": false
+    },
+    {
+        "sources": [
+            {
+                "type": "rule",
+                "properties": {
+                    "ruleType": "IdentityAttribute",
+                    "ruleName": "Cloud Promote Identity Attribute"
+                }
+            }
+        ],
+        "name": "gender",
+        "displayName": "Gender",
+        "standard": false,
+        "type": "string",
+        "multi": false,
+        "searchable": false,
+        "system": false
+    },
+    {
+        "sources": [
+            {
+                "type": "rule",
+                "properties": {
+                    "ruleType": "IdentityAttribute",
+                    "ruleName": "Cloud Promote Identity Attribute"
+                }
+            }
+        ],
+        "name": "genderId",
+        "displayName": "Gender Id",
+        "standard": false,
+        "type": "string",
+        "multi": false,
+        "searchable": false,
+        "system": false
+    },
+    {
+        "sources": [
+            {
+                "type": "rule",
+                "properties": {
+                    "ruleType": "IdentityAttribute",
+                    "ruleName": "Cloud Promote Identity Attribute"
+                }
+            }
+        ],
+        "name": "gestor",
+        "displayName": "Gestor",
+        "standard": false,
+        "type": "string",
+        "multi": false,
+        "searchable": false,
+        "system": false
+    },
+    {
+        "sources": [
+            {
+                "type": "rule",
+                "properties": {
+                    "ruleType": "IdentityAttribute",
+                    "ruleName": "Cloud Promote Identity Attribute"
+                }
+            }
+        ],
+        "name": "houseNumber",
+        "displayName": "House Number",
+        "standard": false,
+        "type": "string",
+        "multi": false,
+        "searchable": false,
+        "system": false
+    },
+    {
+        "sources": [
+            {
+                "type": "rule",
+                "properties": {
+                    "ruleType": "IdentityAttribute",
+                    "ruleName": "Cloud Promote Identity Attribute"
+                }
+            }
+        ],
+        "name": "infoNeeded",
+        "displayName": "info Needed",
+        "standard": false,
+        "type": "string",
+        "multi": false,
+        "searchable": false,
+        "system": false
+    },
+    {
+        "sources": [
+            {
+                "type": "rule",
+                "properties": {
+                    "ruleType": "IdentityAttribute",
+                    "ruleName": "Cloud Promote Identity Attribute"
+                }
+            }
+        ],
+        "name": "infoTutor",
+        "displayName": "info Tutor",
+        "standard": false,
+        "type": "string",
+        "multi": false,
+        "searchable": false,
+        "system": false
+    },
+    {
+        "sources": [
+            {
+                "type": "rule",
+                "properties": {
+                    "ruleType": "IdentityAttribute",
+                    "ruleName": "Cloud Promote Identity Attribute"
+                }
+            }
+        ],
+        "name": "job",
+        "displayName": "job",
+        "standard": false,
+        "type": "string",
+        "multi": false,
+        "searchable": false,
+        "system": false
+    },
+    {
+        "sources": [
+            {
+                "type": "rule",
+                "properties": {
+                    "ruleType": "IdentityAttribute",
+                    "ruleName": "Cloud Promote Identity Attribute"
+                }
+            }
+        ],
+        "name": "jobDate",
+        "displayName": "Job Date",
+        "standard": false,
+        "type": "string",
+        "multi": false,
+        "searchable": false,
+        "system": false
+    },
+    {
+        "sources": [
+            {
+                "type": "rule",
+                "properties": {
+                    "ruleType": "IdentityAttribute",
+                    "ruleName": "Cloud Promote Identity Attribute"
+                }
+            }
+        ],
+        "name": "jobId",
+        "displayName": "Job Id",
+        "standard": false,
+        "type": "string",
+        "multi": false,
+        "searchable": false,
+        "system": false
+    },
+    {
+        "sources": [
+            {
+                "type": "rule",
+                "properties": {
+                    "ruleType": "IdentityAttribute",
+                    "ruleName": "Cloud Promote Identity Attribute"
+                }
+            }
+        ],
+        "name": "lastLogonTimestamp",
+        "displayName": "Last Logon Timestamp",
+        "standard": false,
+        "type": "string",
+        "multi": false,
+        "searchable": false,
+        "system": false
+    },
+    {
+        "sources": [
+            {
+                "type": "rule",
+                "properties": {
+                    "ruleType": "IdentityAttribute",
+                    "ruleName": "Cloud Promote Identity Attribute"
+                }
+            }
+        ],
+        "name": "lciCert",
+        "displayName": "Lci Cert",
+        "standard": false,
+        "type": "string",
+        "multi": false,
+        "searchable": false,
+        "system": false
+    },
+    {
+        "sources": [
+            {
+                "type": "rule",
+                "properties": {
+                    "ruleType": "IdentityAttribute",
+                    "ruleName": "Cloud Promote Identity Attribute"
+                }
+            }
+        ],
+        "name": "lciCertEndDate",
+        "displayName": "Lci Cert End Date",
+        "standard": false,
+        "type": "string",
+        "multi": false,
+        "searchable": false,
+        "system": false
+    },
+    {
+        "sources": [
+            {
+                "type": "rule",
+                "properties": {
+                    "ruleType": "IdentityAttribute",
+                    "ruleName": "Cloud Promote Identity Attribute"
+                }
+            }
+        ],
+        "name": "managerUID",
+        "displayName": "manager U I D",
+        "standard": false,
+        "type": "string",
+        "multi": false,
+        "searchable": false,
+        "system": false
+    },
+    {
+        "sources": [
+            {
+                "type": "rule",
+                "properties": {
+                    "ruleType": "IdentityAttribute",
+                    "ruleName": "Cloud Promote Identity Attribute"
+                }
+            }
+        ],
+        "name": "mobile",
+        "displayName": "Mobile",
+        "standard": false,
+        "type": "string",
+        "multi": false,
+        "searchable": false,
+        "system": false
+    },
+    {
+        "sources": [
+            {
+                "type": "rule",
+                "properties": {
+                    "ruleType": "IdentityAttribute",
+                    "ruleName": "Cloud Promote Identity Attribute"
+                }
+            }
+        ],
+        "name": "modify",
+        "displayName": "Modify",
+        "standard": false,
+        "type": "string",
+        "multi": false,
+        "searchable": false,
+        "system": false
+    },
+    {
+        "sources": [
+            {
+                "type": "rule",
+                "properties": {
+                    "ruleType": "IdentityAttribute",
+                    "ruleName": "Cloud Promote Identity Attribute"
+                }
+            }
+        ],
+        "name": "modifydate",
+        "displayName": "modifyDate",
+        "standard": false,
+        "type": "string",
+        "multi": false,
+        "searchable": false,
+        "system": false
+    },
+    {
+        "sources": [
+            {
+                "type": "rule",
+                "properties": {
+                    "ruleType": "IdentityAttribute",
+                    "ruleName": "Cloud Promote Identity Attribute"
+                }
+            }
+        ],
+        "name": "motivoStategid",
+        "displayName": "Motivo stateGID",
+        "standard": false,
+        "type": "string",
+        "multi": false,
+        "searchable": false,
+        "system": false
+    },
+    {
+        "sources": [
+            {
+                "type": "rule",
+                "properties": {
+                    "ruleType": "IdentityAttribute",
+                    "ruleName": "Cloud Promote Identity Attribute"
+                }
+            }
+        ],
+        "name": "nif",
+        "displayName": "NIF",
+        "standard": false,
+        "type": "string",
+        "multi": false,
+        "searchable": false,
+        "system": false
+    },
+    {
+        "sources": [
+            {
+                "type": "rule",
+                "properties": {
+                    "ruleType": "IdentityAttribute",
+                    "ruleName": "Cloud Promote Identity Attribute"
+                }
+            }
+        ],
+        "name": "occupancyDegree",
+        "displayName": "occupancy Degree",
+        "standard": false,
+        "type": "string",
+        "multi": false,
+        "searchable": false,
+        "system": false
+    },
+    {
+        "sources": [
+            {
+                "type": "rule",
+                "properties": {
+                    "ruleType": "IdentityAttribute",
+                    "ruleName": "Cloud Promote Identity Attribute"
+                }
+            }
+        ],
+        "name": "officeType",
+        "displayName": "office Type",
+        "standard": false,
+        "type": "string",
+        "multi": false,
+        "searchable": false,
+        "system": false
+    },
+    {
+        "sources": [
+            {
+                "type": "rule",
+                "properties": {
+                    "ruleType": "IdentityAttribute",
+                    "ruleName": "Cloud Promote Identity Attribute"
+                }
+            }
+        ],
+        "name": "officialIdentityType",
+        "displayName": "Official Identity Type",
+        "standard": false,
+        "type": "string",
+        "multi": false,
+        "searchable": false,
+        "system": false
+    },
+    {
+        "sources": [
+            {
+                "type": "rule",
+                "properties": {
+                    "ruleType": "IdentityAttribute",
+                    "ruleName": "Cloud Promote Identity Attribute"
+                }
+            }
+        ],
+        "name": "organizationalEntity",
+        "displayName": "Organizational Entity",
+        "standard": false,
+        "type": "string",
+        "multi": false,
+        "searchable": false,
+        "system": false
+    },
+    {
+        "sources": [
+            {
+                "type": "rule",
+                "properties": {
+                    "ruleType": "IdentityAttribute",
+                    "ruleName": "Cloud Promote Identity Attribute"
+                }
+            }
+        ],
+        "name": "perfilTf",
+        "displayName": "Perfil TF",
+        "standard": false,
+        "type": "string",
+        "multi": false,
+        "searchable": false,
+        "system": false
+    },
+    {
+        "sources": [
+            {
+                "type": "rule",
+                "properties": {
+                    "ruleType": "IdentityAttribute",
+                    "ruleName": "Cloud Promote Identity Attribute"
+                }
+            }
+        ],
+        "name": "physicalOffice",
+        "displayName": "Physical Office",
+        "standard": false,
+        "type": "string",
+        "multi": false,
+        "searchable": false,
+        "system": false
+    },
+    {
+        "sources": [
+            {
+                "type": "rule",
+                "properties": {
+                    "ruleType": "IdentityAttribute",
+                    "ruleName": "Cloud Promote Identity Attribute"
+                }
+            }
+        ],
+        "name": "profile",
+        "displayName": "Profile",
+        "standard": false,
+        "type": "string",
+        "multi": false,
+        "searchable": false,
+        "system": false
+    },
+    {
+        "sources": [
+            {
+                "type": "rule",
+                "properties": {
+                    "ruleType": "IdentityAttribute",
+                    "ruleName": "Cloud Promote Identity Attribute"
+                }
+            }
+        ],
+        "name": "proposedJob",
+        "displayName": "Proposed Job",
+        "standard": false,
+        "type": "string",
+        "multi": false,
+        "searchable": false,
+        "system": false
+    },
+    {
+        "sources": [
+            {
+                "type": "rule",
+                "properties": {
+                    "ruleType": "IdentityAttribute",
+                    "ruleName": "Cloud Promote Identity Attribute"
+                }
+            }
+        ],
+        "name": "proposedJobId",
+        "displayName": "Proposed Job Id",
+        "standard": false,
+        "type": "string",
+        "multi": false,
+        "searchable": false,
+        "system": false
+    },
+    {
+        "sources": [
+            {
+                "type": "rule",
+                "properties": {
+                    "ruleType": "IdentityAttribute",
+                    "ruleName": "Cloud Promote Identity Attribute"
+                }
+            }
+        ],
+        "name": "proposedOffice",
+        "displayName": "Proposed Office",
+        "standard": false,
+        "type": "string",
+        "multi": false,
+        "searchable": false,
+        "system": false
+    },
+    {
+        "sources": [
+            {
+                "type": "rule",
+                "properties": {
+                    "ruleType": "IdentityAttribute",
+                    "ruleName": "Cloud Promote Identity Attribute"
+                }
+            }
+        ],
+        "name": "prueba2",
+        "displayName": "Prueba2",
+        "standard": false,
+        "type": "string",
+        "multi": false,
+        "searchable": false,
+        "system": false
+    },
+    {
+        "sources": [
+            {
+                "type": "rule",
+                "properties": {
+                    "ruleType": "IdentityAttribute",
+                    "ruleName": "Cloud Promote Identity Attribute"
+                }
+            }
+        ],
+        "name": "pruebaidentityattribute",
+        "displayName": "PruebaIdentityAttribute",
+        "standard": false,
+        "type": "string",
+        "multi": false,
+        "searchable": false,
+        "system": false
+    },
+    {
+        "sources": [
+            {
+                "type": "rule",
+                "properties": {
+                    "ruleType": "IdentityAttribute",
+                    "ruleName": "Cloud Promote Identity Attribute"
+                }
+            }
+        ],
+        "name": "pruebamultivalued",
+        "displayName": "PruebaMultivalued",
+        "standard": false,
+        "type": "string",
+        "multi": false,
+        "searchable": false,
+        "system": false
+    },
+    {
+        "sources": [
+            {
+                "type": "rule",
+                "properties": {
+                    "ruleType": "IdentityAttribute",
+                    "ruleName": "Cloud Promote Identity Attribute"
+                }
+            }
+        ],
+        "name": "region",
+        "displayName": "Region",
+        "standard": false,
+        "type": "string",
+        "multi": false,
+        "searchable": false,
+        "system": false
+    },
+    {
+        "sources": [
+            {
+                "type": "rule",
+                "properties": {
+                    "ruleType": "IdentityAttribute",
+                    "ruleName": "Cloud Promote Identity Attribute"
+                }
+            }
+        ],
+        "name": "regionId",
+        "displayName": "Region Id",
+        "standard": false,
+        "type": "string",
+        "multi": false,
+        "searchable": false,
+        "system": false
+    },
+    {
+        "sources": [
+            {
+                "type": "rule",
+                "properties": {
+                    "ruleType": "IdentityAttribute",
+                    "ruleName": "Cloud Promote Identity Attribute"
+                }
+            }
+        ],
+        "name": "responsible",
+        "displayName": "Responsible",
+        "standard": false,
+        "type": "string",
+        "multi": false,
+        "searchable": false,
+        "system": false
+    },
+    {
+        "sources": [
+            {
+                "type": "rule",
+                "properties": {
+                    "ruleType": "IdentityAttribute",
+                    "ruleName": "Cloud Promote Identity Attribute"
+                }
+            }
+        ],
+        "name": "roomDes",
+        "displayName": "Room Des",
+        "standard": false,
+        "type": "string",
+        "multi": false,
+        "searchable": false,
+        "system": false
+    },
+    {
+        "sources": [
+            {
+                "type": "rule",
+                "properties": {
+                    "ruleType": "IdentityAttribute",
+                    "ruleName": "Cloud Promote Identity Attribute"
+                }
+            }
+        ],
+        "name": "roomNum",
+        "displayName": "Room Num",
+        "standard": false,
+        "type": "string",
+        "multi": false,
+        "searchable": false,
+        "system": false
+    },
+    {
+        "sources": [
+            {
+                "type": "rule",
+                "properties": {
+                    "ruleType": "IdentityAttribute",
+                    "ruleName": "Cloud Promote Identity Attribute"
+                }
+            }
+        ],
+        "name": "secondlastname",
+        "displayName": "secondLastName",
+        "standard": false,
+        "type": "string",
+        "multi": false,
+        "searchable": false,
+        "system": false
+    },
+    {
+        "sources": [
+            {
+                "type": "rule",
+                "properties": {
+                    "ruleType": "IdentityAttribute",
+                    "ruleName": "Cloud Promote Identity Attribute"
+                }
+            }
+        ],
+        "name": "situation",
+        "displayName": "situation",
+        "standard": false,
+        "type": "string",
+        "multi": false,
+        "searchable": false,
+        "system": false
+    },
+    {
+        "sources": [
+            {
+                "type": "rule",
+                "properties": {
+                    "ruleType": "IdentityAttribute",
+                    "ruleName": "Cloud Promote Identity Attribute"
+                }
+            }
+        ],
+        "name": "situationid",
+        "displayName": "situationId",
+        "standard": false,
+        "type": "string",
+        "multi": false,
+        "searchable": false,
+        "system": false
+    },
+    {
+        "sources": [
+            {
+                "type": "rule",
+                "properties": {
+                    "ruleType": "IdentityAttribute",
+                    "ruleName": "Cloud Promote Identity Attribute"
+                }
+            }
+        ],
+        "name": "society",
+        "displayName": "Society",
+        "standard": false,
+        "type": "string",
+        "multi": false,
+        "searchable": false,
+        "system": false
+    },
+    {
+        "sources": [
+            {
+                "type": "rule",
+                "properties": {
+                    "ruleType": "IdentityAttribute",
+                    "ruleName": "Cloud Promote Identity Attribute"
+                }
+            }
+        ],
+        "name": "street",
+        "displayName": "Street",
+        "standard": false,
+        "type": "string",
+        "multi": false,
+        "searchable": false,
+        "system": false
+    },
+    {
+        "sources": [
+            {
+                "type": "rule",
+                "properties": {
+                    "ruleType": "IdentityAttribute",
+                    "ruleName": "Cloud Promote Identity Attribute"
+                }
+            }
+        ],
+        "name": "telephoneNumber",
+        "displayName": "Telephone Number",
+        "standard": false,
+        "type": "string",
+        "multi": false,
+        "searchable": false,
+        "system": false
+    },
+    {
+        "sources": [
+            {
+                "type": "rule",
+                "properties": {
+                    "ruleType": "IdentityAttribute",
+                    "ruleName": "Cloud Promote Identity Attribute"
+                }
+            }
+        ],
+        "name": "testReglaJdbc",
+        "displayName": "Test Regla JDBC",
+        "standard": false,
+        "type": "string",
+        "multi": false,
+        "searchable": false,
+        "system": false
+    },
+    {
+        "sources": [
+            {
+                "type": "rule",
+                "properties": {
+                    "ruleType": "IdentityAttribute",
+                    "ruleName": "Cloud Promote Identity Attribute"
+                }
+            }
+        ],
+        "name": "testSearchable",
+        "displayName": "test searchable",
+        "standard": false,
+        "type": "string",
+        "multi": false,
+        "searchable": false,
+        "system": false
+    },
+    {
+        "sources": [
+            {
+                "type": "rule",
+                "properties": {
+                    "ruleType": "IdentityAttribute",
+                    "ruleName": "Cloud Promote Identity Attribute"
+                }
+            }
+        ],
+        "name": "treatment",
+        "displayName": "Treatment",
+        "standard": false,
+        "type": "string",
+        "multi": false,
+        "searchable": false,
+        "system": false
+    },
+    {
+        "sources": [
+            {
+                "type": "rule",
+                "properties": {
+                    "ruleType": "IdentityAttribute",
+                    "ruleName": "Cloud Promote Identity Attribute"
+                }
+            }
+        ],
+        "name": "treatmentId",
+        "displayName": "Treatment Id",
+        "standard": false,
+        "type": "string",
+        "multi": false,
+        "searchable": false,
+        "system": false
+    },
+    {
+        "sources": [
+            {
+                "type": "rule",
+                "properties": {
+                    "ruleType": "IdentityAttribute",
+                    "ruleName": "Cloud Promote Identity Attribute"
+                }
+            }
+        ],
+        "name": "typeBip",
+        "displayName": "type BIP",
+        "standard": false,
+        "type": "string",
+        "multi": false,
+        "searchable": false,
+        "system": false
+    },
+    {
+        "sources": [
+            {
+                "type": "rule",
+                "properties": {
+                    "ruleType": "IdentityAttribute",
+                    "ruleName": "Cloud Promote Identity Attribute"
+                }
+            }
+        ],
+        "name": "typePcm",
+        "displayName": "type PCM",
+        "standard": false,
+        "type": "string",
+        "multi": false,
+        "searchable": false,
+        "system": false
+    },
+    {
+        "sources": [
+            {
+                "type": "rule",
+                "properties": {
+                    "ruleType": "IdentityAttribute",
+                    "ruleName": "Cloud Promote Identity Attribute"
+                }
+            }
+        ],
+        "name": "typeUser",
+        "displayName": "type User",
+        "standard": false,
+        "type": "string",
+        "multi": false,
+        "searchable": false,
+        "system": false
+    },
+    {
+        "sources": [
+            {
+                "type": "rule",
+                "properties": {
+                    "ruleType": "IdentityAttribute",
+                    "ruleName": "Cloud Promote Identity Attribute"
+                }
+            }
+        ],
+        "name": "upn",
+        "displayName": "UPN",
+        "standard": false,
+        "type": "string",
+        "multi": false,
+        "searchable": false,
+        "system": false
+    },
+    {
+        "sources": [
+            {
+                "type": "rule",
+                "properties": {
+                    "ruleType": "IdentityAttribute",
+                    "ruleName": "Cloud Promote Identity Attribute"
+                }
+            }
+        ],
+        "name": "userCrc32",
+        "displayName": "USER CRC32",
+        "standard": false,
+        "type": "string",
+        "multi": false,
+        "searchable": false,
+        "system": false
+    },
+    {
+        "sources": [
+            {
+                "type": "rule",
+                "properties": {
+                    "ruleType": "IdentityAttribute",
+                    "ruleName": "Cloud Promote Identity Attribute"
+                }
+            }
+        ],
+        "name": "userId",
+        "displayName": "User ID",
+        "standard": false,
+        "type": "string",
+        "multi": false,
+        "searchable": false,
+        "system": false
+    }
+]

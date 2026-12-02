@@ -1,0 +1,12 @@
+{
+    "description": "Configuration access for Sources",
+    "owner": {
+        "displayName": "Jerry.Bennett",
+        "emailAddress": null,
+        "type": "IDENTITY",
+        "name": "Jerry.Bennett"
+    },
+    "memberCount": 1,
+    "connectionCount": 0,
+    "name": "Source Owners"
+}

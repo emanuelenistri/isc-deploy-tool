@@ -1,0 +1,50 @@
+{
+    "subtypeId": null,
+    "name": "Update Account",
+    "description": "Account Provisioning Policy",
+    "usageType": "UPDATE",
+    "fields": [
+        {
+            "name": "displayName",
+            "transform": {
+                "type": "identityAttribute",
+                "attributes": {
+                    "name": "firstname"
+                }
+            },
+            "attributes": {},
+            "isRequired": false,
+            "type": "string",
+            "isMultiValued": false
+        },
+        {
+            "name": "title",
+            "transform": {
+                "type": "identityAttribute",
+                "attributes": {
+                    "name": "situationid"
+                }
+            },
+            "attributes": {},
+            "isRequired": false,
+            "type": "string",
+            "isMultiValued": false
+        },
+        {
+            "name": "l",
+            "transform": {
+                "attributes": {
+                    "sourceName": "Active Directory LAB SIA",
+                    "attributeName": "sAMAccountName",
+                    "accountReturnFirstLink": true,
+                    "accountFilter": "(displayName.equals(\"aavla\"))"
+                },
+                "type": "accountAttribute"
+            },
+            "attributes": {},
+            "isRequired": false,
+            "type": "string",
+            "isMultiValued": false
+        }
+    ]
+}

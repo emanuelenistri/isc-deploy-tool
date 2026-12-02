@@ -1,0 +1,15 @@
+{
+    "name": "dateFormat2",
+    "type": "dateFormat",
+    "attributes": {
+        "input": {
+            "type": "identityAttribute",
+            "attributes": {
+                "name": "startDate"
+            }
+        },
+        "inputFormat": "dd/MM/yyyy",
+        "outputFormat": "ddMMyyyy"
+    },
+    "internal": false
+}

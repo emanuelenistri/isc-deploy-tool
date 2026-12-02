@@ -1,0 +1,8 @@
+{
+    "name": "Z mail",
+    "type": "static",
+    "attributes": {
+        "value": "dummy@pruebas.es"
+    },
+    "internal": false
+}

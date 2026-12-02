@@ -1,0 +1,37 @@
+{
+    "name": "Create Security Group Introduction",
+    "description": "An interactive form explaining the Create a Security Group in Active Directory workflow to the user.",
+    "owner": {
+        "type": "IDENTITY",
+        "name": "cjoglar"
+    },
+    "formInput": [],
+    "formElements": [
+        {
+            "id": "1682787735342",
+            "elementType": "SECTION",
+            "config": {
+                "alignment": "LEFT",
+                "description": "",
+                "formElements": [
+                    {
+                        "config": {
+                            "description": "<p>This interactive workflow creates a new Active Directory security group.</p>\n<p>You will be asked to provide the following group details using an interactive form:</p>\n<p><em>Name</em></p>\n<p><em>Managed By</em></p>\n<p><em>Group Type</em></p>\n<p><em>Location</em></p>\n<p>The group manager will receive a notification once the group has been created.</p>\n<p><em><strong>Note:</strong> The group name must be unique.</em></p>",
+                            "label": "Introduction",
+                            "showLabel": true
+                        },
+                        "elementType": "DESCRIPTION",
+                        "id": "99215908622",
+                        "key": "",
+                        "validations": []
+                    }
+                ],
+                "label": "Active Directory - Create Security Group",
+                "labelStyle": "h3",
+                "showLabel": true
+            },
+            "validations": []
+        }
+    ],
+    "formConditions": []
+}

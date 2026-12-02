@@ -1,0 +1,15 @@
+{
+    "name": "Z prueba dateFormat",
+    "type": "dateFormat",
+    "attributes": {
+        "input": {
+            "type": "static",
+            "attributes": {
+                "value": "20250101"
+            }
+        },
+        "inputFormat": "yyyyMMdd",
+        "outputFormat": "yyyy-MM-dd'T'HH:mm:ss'Z'"
+    },
+    "internal": false
+}

@@ -1,0 +1,50 @@
+{
+    "attributes": [
+        {
+            "displayName": "IdentityNow Username",
+            "name": "uid",
+            "target": "sAMAccountName",
+            "enabled": true
+        },
+        {
+            "displayName": "att_email",
+            "name": "email",
+            "target": "mail",
+            "enabled": true
+        },
+        {
+            "displayName": "att_last_name",
+            "name": "lastname",
+            "target": "givenName",
+            "enabled": true
+        },
+        {
+            "displayName": "Telephone Number",
+            "name": "telephoneNumber",
+            "target": "telephoneNumber",
+            "enabled": true
+        },
+        {
+            "displayName": "att_manager",
+            "name": "manager",
+            "target": "manager",
+            "enabled": true
+        },
+        {
+            "displayName": "Alias",
+            "name": "alias",
+            "target": "displayName",
+            "enabled": false
+        },
+        {
+            "displayName": "stateGID",
+            "name": "stateGID",
+            "target": "title",
+            "enabled": false
+        }
+    ],
+    "source": {
+        "name": null,
+        "type": "SOURCE"
+    }
+}

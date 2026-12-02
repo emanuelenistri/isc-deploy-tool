@@ -1,0 +1,67 @@
+{
+    "nativeObjectType": "azureADActiveGroup",
+    "identityAttribute": "id",
+    "displayAttribute": "displayName",
+    "hierarchyAttribute": null,
+    "includePermissions": false,
+    "features": [],
+    "configuration": {},
+    "attributes": [
+        {
+            "name": "description",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": "Description for the group.",
+            "isMulti": false,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+        },
+        {
+            "name": "displayName",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": "Display name for the group.",
+            "isMulti": false,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+        },
+        {
+            "name": "id",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": "The unique identifier for the group. Native ID attribute.",
+            "isMulti": false,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+        },
+        {
+            "name": "securityEnabled",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": "Specifies whether the group is a security group.",
+            "isMulti": false,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+        },
+        {
+            "name": "groupTypes",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": "Type of the group. Blank for Security and/or Unified for Office 365 type of groups. For example, Unified for Office 365 group.",
+            "isMulti": false,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+        }
+    ],
+    "name": "azureADActiveGroup"
+}

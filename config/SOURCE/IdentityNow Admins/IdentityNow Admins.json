@@ -1,0 +1,92 @@
+{
+    "description": "IdentityNow Admins",
+    "owner": {
+        "type": "IDENTITY",
+        "name": "slpt.services"
+    },
+    "cluster": null,
+    "accountCorrelationConfig": null,
+    "accountCorrelationRule": null,
+    "managerCorrelationMapping": null,
+    "managerCorrelationRule": null,
+    "beforeProvisioningRule": null,
+    "schemas": [
+        {
+            "configuration": {},
+            "type": "CONNECTOR_SCHEMA",
+            "name": "account"
+        },
+        {
+            "configuration": {},
+            "type": "CONNECTOR_SCHEMA",
+            "name": "group"
+        }
+    ],
+    "passwordPolicies": null,
+    "features": [
+        "DIRECT_PERMISSIONS",
+        "DISCOVER_SCHEMA",
+        "NO_RANDOM_ACCESS"
+    ],
+    "type": "DelimitedFile",
+    "connector": "delimited-file-angularsc",
+    "connectorClass": "sailpoint.connector.delimitedfile.DelimitedFileConnector",
+    "connectorAttributes": {
+        "mergeColumns": null,
+        "group.mergeRows": true,
+        "group.delimiter": ",",
+        "mergeRows": false,
+        "group.filetransport": "local",
+        "partitionMode": "disabled",
+        "checkDeletedDisabled": true,
+        "connectionType": "file",
+        "group.host": "local",
+        "group.indexColumn": "id",
+        "recommendationStatus": "ERROR",
+        "delimiter": ",",
+        "host": "local",
+        "commentCharacter": "#",
+        "cloudIdentityProfileName": "IdentityNow Admins",
+        "group.mergeColumns": [
+            "entitlements",
+            "groups",
+            "permissions"
+        ],
+        "hasHeader": true,
+        "filterEmptyRecords": true,
+        "filetransport": "local",
+        "deleteThresholdPercentage": 10,
+        "group.filterEmptyRecords": true,
+        "group.hasHeader": true,
+        "group.partitionMode": "disabled",
+        "cloudAuthoritativeSourcePrecedence": 10,
+        "formPath": null,
+        "group.columnNames": [
+            "id",
+            "name",
+            "displayName",
+            "created",
+            "description",
+            "modified",
+            "entitlements",
+            "groups",
+            "permissions"
+        ],
+        "templateApplication": "DelimitedFile Template",
+        "cloudDisplayName": "IdentityNow Admins",
+        "connectorName": "Delimited File",
+        "beforeProvisioningRule": null,
+        "cloudOriginalApplicationType": "Delimited File"
+    },
+    "deleteThreshold": 10,
+    "authoritative": true,
+    "connectorId": "delimited-file",
+    "connectorName": "Delimited File",
+    "connectionType": "file",
+    "connectorImplementationId": "delimited-file",
+    "managementWorkgroup": null,
+    "credentialProviderEnabled": false,
+    "category": null,
+    "meta": null,
+    "name": "IdentityNow Admins"
+}

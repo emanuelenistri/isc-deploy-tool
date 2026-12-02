@@ -1,0 +1,24 @@
+{
+    "attributes": [
+        {
+            "key": "manager",
+            "name": "Manager"
+        },
+        {
+            "key": "jobTitle",
+            "name": "Title"
+        },
+        {
+            "key": "department",
+            "name": "Department"
+        },
+        {
+            "key": "country",
+            "name": "Country"
+        },
+        {
+            "key": "location",
+            "name": "Location"
+        }
+    ]
+}

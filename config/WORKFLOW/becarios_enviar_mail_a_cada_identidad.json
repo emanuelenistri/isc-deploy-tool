@@ -1,0 +1,78 @@
+{
+    "definition": {
+        "start": "Get List of Identities",
+        "steps": {
+            "End Step - Success": {
+                "displayName": "",
+                "type": "success"
+            },
+            "Get List of Identities": {
+                "actionId": "sp:get-identities",
+                "attributes": {
+                    "inputQuery": "@accounts(source.name:\"BCC-Source-External\")",
+                    "searchBy": "searchQuery"
+                },
+                "description": "",
+                "displayName": "",
+                "nextStep": "Loop",
+                "type": "action",
+                "versionNumber": 2
+            },
+            "Loop": {
+                "actionId": "sp:loop:iterator",
+                "attributes": {
+                    "context.$": "$.getListOfIdentities.identities",
+                    "input.$": "$.getListOfIdentities.identities",
+                    "start": "Send Email",
+                    "steps": {
+                        "End Step - Success 1": {
+                            "displayName": "",
+                            "type": "success"
+                        },
+                        "Send Email": {
+                            "actionId": "sp:send-email",
+                            "attributes": {
+                                "body": "{{$.loop.loopInput.lastName}}",
+                                "context": null,
+                                "recipientEmailList": [
+                                    "smenendezp@sia.es"
+                                ]
+                            },
+                            "description": null,
+                            "displayName": "",
+                            "nextStep": "End Step - Success 1",
+                            "type": "action",
+                            "versionNumber": 2
+                        }
+                    }
+                },
+                "displayName": "",
+                "nextStep": "End Step - Success",
+                "type": "action",
+                "versionNumber": 1
+            }
+        }
+    },
+    "owner": {
+        "type": "IDENTITY",
+        "name": "smenendezp"
+    },
+    "trigger": {
+        "type": "SCHEDULED",
+        "attributes": {
+            "cronString": "0 0 * * *",
+            "dailyTimes": [
+                "1969-12-31T23:00:00.000Z"
+            ],
+            "frequency": "daily",
+            "id": "idn:cron-schedule",
+            "integrationId": null,
+            "timeZone": "Europe/Madrid"
+        }
+    },
+    "name": "becarios_enviar_mail_a_cada_identidad",
+    "description": "Envía un email a cada identidad de una determinada fuente.",
+    "executionCount": 0,
+    "failureCount": 0,
+    "enabled": false
+}

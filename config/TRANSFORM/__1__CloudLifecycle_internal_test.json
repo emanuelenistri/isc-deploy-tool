@@ -1,0 +1,353 @@
+{
+    "name": "__1__CloudLifecycle_internal_test",
+    "type": "static",
+    "attributes": {
+        "requiresPeriodicRefresh": "true",
+        "absentismo": {
+            "type": "firstValid",
+            "attributes": {
+                "ignoreErrors": "true",
+                "values": [
+                    {
+                        "type": "accountAttribute",
+                        "attributes": {
+                            "sourceName": "ZTabla - JDBC",
+                            "attributeName": "ABSENTISMO"
+                        }
+                    },
+                    "N"
+                ]
+            }
+        },
+        "startDateAfterNow": {
+            "type": "dateCompare",
+            "attributes": {
+                "firstDate": {
+                    "type": "firstValid",
+                    "attributes": {
+                        "values": [
+                            {
+                                "type": "dateFormat",
+                                "attributes": {
+                                    "input": {
+                                        "type": "conditional",
+                                        "attributes": {
+                                            "expression": "$faltaGid eq 00000000",
+                                            "positiveCondition": "$startDate",
+                                            "negativeCondition": "$faltaGid",
+                                            "faltaGid": {
+                                                "type": "accountAttribute",
+                                                "attributes": {
+                                                    "sourceName": "ZTabla - JDBC",
+                                                    "attributeName": "FALTA_GID"
+                                                }
+                                            },
+                                            "startDate": {
+                                                "type": "accountAttribute",
+                                                "attributes": {
+                                                    "sourceName": "ZTabla - JDBC",
+                                                    "attributeName": "FECHA_ALTA"
+                                                }
+                                            }
+                                        }
+                                    },
+                                    "inputFormat": "yyyyMMdd",
+                                    "outputFormat": "ISO8601"
+                                }
+                            },
+                            ""
+                        ]
+                    }
+                },
+                "secondDate": {
+                    "attributes": {
+                        "expression": "now",
+                        "roundUp": true
+                    },
+                    "type": "dateMath"
+                },
+                "operator": "gt",
+                "positiveCondition": "true",
+                "negativeCondition": "false"
+            }
+        },
+        "endDateBeforeNow": {
+            "type": "dateCompare",
+            "attributes": {
+                "firstDate": {
+                    "type": "firstValid",
+                    "attributes": {
+                        "values": [
+                            {
+                                "attributes": {
+                                    "input": {
+                                        "attributes": {
+                                            "values": [
+                                                {
+                                                    "type": "lookup",
+                                                    "attributes": {
+                                                        "input": {
+                                                            "type": "accountAttribute",
+                                                            "attributes": {
+                                                                "sourceName": "ZTabla - JDBC",
+                                                                "attributeName": "FECHA_BAJA"
+                                                            }
+                                                        },
+                                                        "table": {
+                                                            "00000000": "29991231"
+                                                        }
+                                                    }
+                                                },
+                                                {
+                                                    "attributes": {
+                                                        "sourceName": "ZTabla - JDBC",
+                                                        "attributeName": "FECHA_BAJA"
+                                                    },
+                                                    "type": "accountAttribute"
+                                                },
+                                                "29991231"
+                                            ]
+                                        },
+                                        "type": "firstValid"
+                                    },
+                                    "inputFormat": "yyyyMMdd",
+                                    "outputFormat": "ISO8601"
+                                },
+                                "type": "dateFormat"
+                            }
+                        ]
+                    }
+                },
+                "secondDate": {
+                    "attributes": {
+                        "expression": "now",
+                        "roundUp": true
+                    },
+                    "type": "dateMath"
+                },
+                "operator": "lte",
+                "positiveCondition": "true",
+                "negativeCondition": "false"
+            }
+        },
+        "cuarentenaMayor30dias": {
+            "type": "dateCompare",
+            "attributes": {
+                "firstDate": {
+                    "type": "firstValid",
+                    "attributes": {
+                        "values": [
+                            {
+                                "type": "dateMath",
+                                "attributes": {
+                                    "expression": "+30d",
+                                    "roundUp": true,
+                                    "input": {
+                                        "attributes": {
+                                            "input": {
+                                                "attributes": {
+                                                    "values": [
+                                                        {
+                                                            "type": "lookup",
+                                                            "attributes": {
+                                                                "input": {
+                                                                    "type": "accountAttribute",
+                                                                    "attributes": {
+                                                                        "sourceName": "ZTabla - JDBC",
+                                                                        "attributeName": "FECHA_BAJA"
+                                                                    }
+                                                                },
+                                                                "table": {
+                                                                    "00000000": "29991231"
+                                                                }
+                                                            }
+                                                        },
+                                                        {
+                                                            "attributes": {
+                                                                "sourceName": "ZTabla - JDBC",
+                                                                "attributeName": "FECHA_BAJA"
+                                                            },
+                                                            "type": "accountAttribute"
+                                                        },
+                                                        "29991231"
+                                                    ]
+                                                },
+                                                "type": "firstValid"
+                                            },
+                                            "inputFormat": "yyyyMMdd",
+                                            "outputFormat": "ISO8601"
+                                        },
+                                        "type": "dateFormat"
+                                    }
+                                }
+                            }
+                        ]
+                    }
+                },
+                "secondDate": {
+                    "attributes": {
+                        "expression": "now",
+                        "roundUp": true
+                    },
+                    "type": "dateMath"
+                },
+                "operator": "lte",
+                "positiveCondition": "true",
+                "negativeCondition": "false"
+            }
+        },
+        "endDate": {
+            "attributes": {
+                "input": {
+                    "attributes": {
+                        "values": [
+                            {
+                                "type": "lookup",
+                                "attributes": {
+                                    "input": {
+                                        "type": "accountAttribute",
+                                        "attributes": {
+                                            "sourceName": "ZTabla - JDBC",
+                                            "attributeName": "FECHA_BAJA"
+                                        }
+                                    },
+                                    "table": {
+                                        "00000000": "29991231"
+                                    }
+                                }
+                            },
+                            {
+                                "attributes": {
+                                    "sourceName": "ZTabla - JDBC",
+                                    "attributeName": "FECHA_BAJA"
+                                },
+                                "type": "accountAttribute"
+                            },
+                            "29991231"
+                        ]
+                    },
+                    "type": "firstValid"
+                },
+                "inputFormat": "yyyyMMdd",
+                "outputFormat": "ISO8601"
+            },
+            "type": "dateFormat"
+        },
+        "flagWhiteList": {
+            "type": "firstValid",
+            "attributes": {
+                "ignoreErrors": "true",
+                "values": [
+                    {
+                        "type": "accountAttribute",
+                        "attributes": {
+                            "sourceName": "ZTabla - JDBC",
+                            "attributeName": "WHITELIST"
+                        }
+                    },
+                    "N"
+                ]
+            }
+        },
+        "test": {
+            "type": "conditional",
+            "attributes": {
+                "expression": "$endDate eq 00000000",
+                "positiveCondition": "29991231",
+                "negativeCondition": "$endDate",
+                "endDate": {
+                    "type": "accountAttribute",
+                    "attributes": {
+                        "sourceName": "ZTabla - JDBC",
+                        "attributeName": "FECHA_BAJA"
+                    }
+                },
+                "prueba": {}
+            }
+        },
+        "excedencia": {
+            "type": "firstValid",
+            "attributes": {
+                "ignoreErrors": "true",
+                "values": [
+                    {
+                        "type": "accountAttribute",
+                        "attributes": {
+                            "sourceName": "ZTabla - JDBC",
+                            "attributeName": "ESTADO"
+                        }
+                    },
+                    "N"
+                ]
+            }
+        },
+        "excedenciaMayor180Dias": {
+            "type": "dateCompare",
+            "attributes": {
+                "firstDate": {
+                    "type": "firstValid",
+                    "attributes": {
+                        "values": [
+                            {
+                                "type": "dateMath",
+                                "attributes": {
+                                    "expression": "+180d",
+                                    "roundUp": true,
+                                    "input": {
+                                        "attributes": {
+                                            "input": {
+                                                "attributes": {
+                                                    "values": [
+                                                        {
+                                                            "type": "lookup",
+                                                            "attributes": {
+                                                                "input": {
+                                                                    "type": "accountAttribute",
+                                                                    "attributes": {
+                                                                        "sourceName": "ZTabla - JDBC",
+                                                                        "attributeName": "FECHA_BAJA"
+                                                                    }
+                                                                },
+                                                                "table": {
+                                                                    "00000000": "29991231"
+                                                                }
+                                                            }
+                                                        },
+                                                        {
+                                                            "attributes": {
+                                                                "sourceName": "ZTabla - JDBC",
+                                                                "attributeName": "FECHA_BAJA"
+                                                            },
+                                                            "type": "accountAttribute"
+                                                        },
+                                                        "29991231"
+                                                    ]
+                                                },
+                                                "type": "firstValid"
+                                            },
+                                            "inputFormat": "yyyyMMdd",
+                                            "outputFormat": "ISO8601"
+                                        },
+                                        "type": "dateFormat"
+                                    }
+                                }
+                            }
+                        ]
+                    }
+                },
+                "secondDate": {
+                    "attributes": {
+                        "expression": "now",
+                        "roundUp": true
+                    },
+                    "type": "dateMath"
+                },
+                "operator": "lte",
+                "positiveCondition": "true",
+                "negativeCondition": "false"
+            }
+        },
+        "value": "#if($startDateAfterNow == 'true' && $endDateBeforeNow == 'false')preactivo#elseif($flagWhiteList == \"S\")activo#elseif($absentismo == \"X\" && $cuarentenaMayor30dias != 'true')suspendido#elseif($excedencia == \"E\" && $excedenciaMayor180Dias != 'true')suspendido#elseif($excedencia == \"E\" && $excedenciaMayor180Dias == 'true')baja#elseif($cuarentenaMayor30dias == 'true')baja#elseif($endDateBeforeNow == 'true')suspendido#{else}activo#end"
+    },
+    "internal": false
+}

@@ -1,0 +1,22 @@
+{
+    "name": "Z Concat displayName + employeeNumber",
+    "type": "concat",
+    "attributes": {
+        "values": [
+            {
+                "type": "reference",
+                "attributes": {
+                    "id": "displayName"
+                }
+            },
+            " ",
+            {
+                "type": "identityAttribute",
+                "attributes": {
+                    "name": "employeeNumber"
+                }
+            }
+        ]
+    },
+    "internal": false
+}

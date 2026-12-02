@@ -1,0 +1,54 @@
+{
+    "name": "a",
+    "description": null,
+    "owner": {
+        "type": "IDENTITY",
+        "name": "aga4"
+    },
+    "entitlements": [],
+    "accessProfiles": [],
+    "membership": null,
+    "legacyMembershipInfo": null,
+    "enabled": false,
+    "requestable": false,
+    "accessRequestConfig": {
+        "commentsRequired": null,
+        "denialCommentsRequired": null,
+        "approvalSchemes": [],
+        "reauthorizationRequired": false,
+        "requireEndDate": false,
+        "maxPermittedAccessDuration": null,
+        "formDefinitionId": null,
+        "dimensionSchema": {
+            "dimensionAttributes": [
+                {
+                    "name": "city",
+                    "displayName": "City",
+                    "derived": true
+                },
+                {
+                    "name": "typeUser",
+                    "displayName": "type User",
+                    "derived": true
+                }
+            ]
+        }
+    },
+    "revocationRequestConfig": {
+        "approvalSchemes": []
+    },
+    "segments": [],
+    "dimensional": true,
+    "dimensionRefs": [
+        {
+            "id": "29f34a190d064a389a804e251e3ca591",
+            "type": "DIMENSION",
+            "name": "a"
+        }
+    ],
+    "accessModelMetadata": {
+        "attributes": []
+    },
+    "additionalOwners": [],
+    "privilegeLevel": null
+}

@@ -1,0 +1,114 @@
+{
+    "name": "displayName",
+    "type": "concat",
+    "attributes": {
+        "values": [
+            {
+                "type": "firstValid",
+                "attributes": {
+                    "values": [
+                        {
+                            "type": "accountAttribute",
+                            "attributes": {
+                                "sourceName": "BCC-Source-Internal",
+                                "attributeName": "firstName"
+                            }
+                        },
+                        {
+                            "type": "accountAttribute",
+                            "attributes": {
+                                "sourceName": "BCC-Source-External",
+                                "attributeName": "firstName"
+                            }
+                        },
+                        {
+                            "type": "accountAttribute",
+                            "attributes": {
+                                "sourceName": "NERM Test 2",
+                                "attributeName": "firstname_ne_attribute"
+                            }
+                        },
+                        ""
+                    ]
+                }
+            },
+            " ",
+            {
+                "type": "firstValid",
+                "attributes": {
+                    "values": [
+                        {
+                            "type": "accountAttribute",
+                            "attributes": {
+                                "sourceName": "BCC-Source-Internal",
+                                "attributeName": "lastName"
+                            }
+                        },
+                        {
+                            "type": "accountAttribute",
+                            "attributes": {
+                                "sourceName": "BCC-Source-External",
+                                "attributeName": "lastName"
+                            }
+                        },
+                        {
+                            "type": "accountAttribute",
+                            "attributes": {
+                                "sourceName": "NERM Test 2",
+                                "attributeName": "lastname_ne_attribute"
+                            }
+                        },
+                        ""
+                    ]
+                }
+            },
+            " ",
+            {
+                "type": "firstValid",
+                "attributes": {
+                    "values": [
+                        {
+                            "type": "accountAttribute",
+                            "attributes": {
+                                "sourceName": "BCC-Source-Internal",
+                                "attributeName": "secondLastName"
+                            }
+                        },
+                        {
+                            "type": "accountAttribute",
+                            "attributes": {
+                                "sourceName": "BCC-Source-External",
+                                "attributeName": "secondLastName"
+                            }
+                        },
+                        {
+                            "type": "accountAttribute",
+                            "attributes": {
+                                "sourceName": "NERM Test 2",
+                                "attributeName": "secondlastname_ne_attribute"
+                            }
+                        },
+                        ""
+                    ]
+                }
+            },
+            " ",
+            {
+                "type": "firstValid",
+                "attributes": {
+                    "values": [
+                        {
+                            "type": "accountAttribute",
+                            "attributes": {
+                                "sourceName": "BCC-Source-External",
+                                "attributeName": "dni"
+                            }
+                        },
+                        ""
+                    ]
+                }
+            }
+        ]
+    },
+    "internal": false
+}

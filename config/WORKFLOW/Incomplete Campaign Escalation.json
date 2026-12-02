@@ -1,0 +1,62 @@
+{
+    "definition": {
+        "start": "Compare Strings",
+        "steps": {
+            "Compare Strings": {
+                "choiceList": [
+                    {
+                        "comparator": "StringEquals",
+                        "nextStep": "Create Certification Campaign",
+                        "variableA.$": "$.trigger.campaign.status",
+                        "variableB": "INCOMPLETE"
+                    }
+                ],
+                "defaultStep": "failure",
+                "type": "choice"
+            },
+            "Create Certification Campaign": {
+                "actionId": "sp:create-campaign",
+                "attributes": {
+                    "activateUponCreation": true,
+                    "description": "Automatically triggered campaign due to uncertified items",
+                    "duration": "1w",
+                    "emailNotificationEnabled": true,
+                    "name": "Escalation for Incomplete Campaign",
+                    "recommendationsEnabled": true,
+                    "reviewerCertificationType": "IDENTITY",
+                    "reviewerId.$": "$.trigger.campaign.campaignOwner.id.manager",
+                    "reviewerIdentitiesToCertify.$": "$.trigger.campaign.id",
+                    "type": "REVIEWER_IDENTITY",
+                    "undecidedAccess": true
+                },
+                "description": null,
+                "nextStep": "success",
+                "type": "action",
+                "versionNumber": 2
+            },
+            "failure": {
+                "failureName": "Failure",
+                "type": "failure"
+            },
+            "success": {
+                "type": "success"
+            }
+        }
+    },
+    "owner": {
+        "type": "IDENTITY",
+        "name": "alejandro.fernandez"
+    },
+    "trigger": {
+        "type": "EVENT",
+        "attributes": {
+            "id": "idn:campaign-ended",
+            "integrationId": null
+        }
+    },
+    "name": "Incomplete Campaign Escalation",
+    "description": "",
+    "executionCount": 0,
+    "failureCount": 0,
+    "enabled": false
+}

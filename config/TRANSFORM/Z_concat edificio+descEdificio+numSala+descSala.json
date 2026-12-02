@@ -1,0 +1,36 @@
+{
+    "name": "Z_concat edificio+descEdificio+numSala+descSala",
+    "type": "concat",
+    "attributes": {
+        "values": [
+            {
+                "attributes": {
+                    "name": "building"
+                },
+                "type": "identityAttribute"
+            },
+            ".",
+            {
+                "attributes": {
+                    "name": "buildingDes"
+                },
+                "type": "identityAttribute"
+            },
+            ".",
+            {
+                "attributes": {
+                    "name": "roomNum"
+                },
+                "type": "identityAttribute"
+            },
+            ".",
+            {
+                "attributes": {
+                    "name": "roomDes"
+                },
+                "type": "identityAttribute"
+            }
+        ]
+    },
+    "internal": false
+}

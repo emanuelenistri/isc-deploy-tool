@@ -1,0 +1,56 @@
+{
+    "subtypeId": null,
+    "name": "account",
+    "description": null,
+    "usageType": "CREATE",
+    "fields": [
+        {
+            "name": "native_identity",
+            "transform": {
+                "type": "rule",
+                "attributes": {
+                    "name": "Create Unique Account ID"
+                }
+            },
+            "attributes": {
+                "template": "$(firstname).$(lastname)$(uniqueCounter)",
+                "cloudMaxUniqueChecks": "50",
+                "cloudMaxSize": "20",
+                "cloudRequired": "true"
+            },
+            "isRequired": true,
+            "type": "string",
+            "isMultiValued": false
+        },
+        {
+            "name": "password",
+            "transform": {
+                "type": "rule",
+                "attributes": {
+                    "name": "Create Password"
+                }
+            },
+            "attributes": {
+                "cloudRequired": "true"
+            },
+            "isRequired": false,
+            "type": "secret",
+            "isMultiValued": false
+        },
+        {
+            "name": "type_desc",
+            "transform": {
+                "type": "static",
+                "attributes": {
+                    "value": "SQL_LOGIN"
+                }
+            },
+            "attributes": {
+                "cloudRequired": "true"
+            },
+            "isRequired": true,
+            "type": "string",
+            "isMultiValued": false
+        }
+    ]
+}

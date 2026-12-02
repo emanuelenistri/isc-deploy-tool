@@ -1,0 +1,35 @@
+{
+    "name": "Z Prueba",
+    "type": "conditional",
+    "attributes": {
+        "expression": "$userId eq nulo",
+        "positiveCondition": "$userIdCalculado",
+        "negativeCondition": "$userId",
+        "userId": {
+            "type": "firstValid",
+            "attributes": {
+                "values": [
+                    {
+                        "type": "lower",
+                        "attributes": {
+                            "input": {
+                                "type": "identityAttribute",
+                                "attributes": {
+                                    "name": "uid"
+                                }
+                            }
+                        }
+                    },
+                    "nulo"
+                ]
+            }
+        },
+        "userIdCalculado": {
+            "values": [
+                "nuevo"
+            ]
+        },
+        "internal": false
+    },
+    "internal": false
+}

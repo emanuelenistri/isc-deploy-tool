@@ -1,0 +1,10 @@
+{
+    "name": "Z Prueba dateMath",
+    "type": "dateMath",
+    "attributes": {
+        "expression": "now",
+        "roundUp": true,
+        "input": {}
+    },
+    "internal": false
+}

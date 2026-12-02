@@ -1,0 +1,336 @@
+{
+    "version": 1,
+    "self": {
+        "type": "IDENTITY_PROFILE",
+        "name": "NERM TEST"
+    },
+    "object": {
+        "description": "NERM Test",
+        "owner": {
+            "type": "IDENTITY",
+            "name": "smenendezp"
+        },
+        "priority": 50,
+        "authoritativeSource": {
+            "type": "SOURCE",
+            "name": "NERM"
+        },
+        "identityAttributeConfig": {
+            "enabled": true,
+            "attributeTransforms": [
+                {
+                    "identityAttributeName": "uid",
+                    "transformDefinition": {
+                        "type": "accountAttribute",
+                        "attributes": {
+                            "sourceName": "NERM",
+                            "attributeName": "user_id"
+                        }
+                    }
+                },
+                {
+                    "identityAttributeName": "email",
+                    "transformDefinition": {
+                        "type": "accountAttribute",
+                        "attributes": {
+                            "sourceName": "NERM",
+                            "attributeName": "email"
+                        }
+                    }
+                },
+                {
+                    "identityAttributeName": "lastname",
+                    "transformDefinition": {
+                        "type": "accountAttribute",
+                        "attributes": {
+                            "sourceName": "NERM",
+                            "attributeName": "lastname_ne_attribute"
+                        }
+                    }
+                },
+                {
+                    "identityAttributeName": "firstname",
+                    "transformDefinition": {
+                        "type": "accountAttribute",
+                        "attributes": {
+                            "sourceName": "NERM",
+                            "attributeName": "firstname_ne_attribute"
+                        }
+                    }
+                },
+                {
+                    "identityAttributeName": "absentismo",
+                    "transformDefinition": {
+                        "type": "reference",
+                        "attributes": {
+                            "id": "TEST",
+                            "input": {
+                                "type": "accountAttribute",
+                                "attributes": {
+                                    "sourceName": "NERM",
+                                    "attributeName": "user_id"
+                                }
+                            }
+                        }
+                    }
+                },
+                {
+                    "identityAttributeName": "phone",
+                    "transformDefinition": {
+                        "type": "reference",
+                        "attributes": {
+                            "id": "pre-noEmail",
+                            "input": {
+                                "type": "accountAttribute",
+                                "attributes": {
+                                    "sourceName": "NERM",
+                                    "attributeName": "user_id"
+                                }
+                            }
+                        }
+                    }
+                },
+                {
+                    "identityAttributeName": "assignedOffice",
+                    "transformDefinition": {
+                        "type": "accountAttribute",
+                        "attributes": {
+                            "sourceName": "NERM",
+                            "attributeName": "assignedOffice_ne_attribute"
+                        }
+                    }
+                },
+                {
+                    "identityAttributeName": "assignedOfficeManager",
+                    "transformDefinition": {
+                        "type": "accountAttribute",
+                        "attributes": {
+                            "sourceName": "NERM",
+                            "attributeName": "assignedofficemanager_ne_attribute"
+                        }
+                    }
+                },
+                {
+                    "identityAttributeName": "contractNumber",
+                    "transformDefinition": {
+                        "type": "accountAttribute",
+                        "attributes": {
+                            "sourceName": "NERM",
+                            "attributeName": "contracnumber_ne_attribute"
+                        }
+                    }
+                },
+                {
+                    "identityAttributeName": "deliveryAddress",
+                    "transformDefinition": {
+                        "type": "accountAttribute",
+                        "attributes": {
+                            "sourceName": "NERM",
+                            "attributeName": "deliveryaddress_ne_attribute"
+                        }
+                    }
+                },
+                {
+                    "identityAttributeName": "displayName",
+                    "transformDefinition": {
+                        "type": "reference",
+                        "attributes": {
+                            "id": "displayName",
+                            "input": {
+                                "type": "accountAttribute",
+                                "attributes": {
+                                    "sourceName": "NERM",
+                                    "attributeName": "firstname_ne_attribute"
+                                }
+                            }
+                        }
+                    }
+                },
+                {
+                    "identityAttributeName": "dni",
+                    "transformDefinition": {
+                        "type": "accountAttribute",
+                        "attributes": {
+                            "sourceName": "NERM",
+                            "attributeName": "dni_ne_attribute"
+                        }
+                    }
+                },
+                {
+                    "identityAttributeName": "endDate",
+                    "transformDefinition": {
+                        "type": "accountAttribute",
+                        "attributes": {
+                            "sourceName": "NERM",
+                            "attributeName": "enddate_ne_attribute"
+                        }
+                    }
+                },
+                {
+                    "identityAttributeName": "entity",
+                    "transformDefinition": {
+                        "type": "accountAttribute",
+                        "attributes": {
+                            "sourceName": "NERM",
+                            "attributeName": "entity_ne_attribute"
+                        }
+                    }
+                },
+                {
+                    "identityAttributeName": "externalCompany",
+                    "transformDefinition": {
+                        "type": "accountAttribute",
+                        "attributes": {
+                            "sourceName": "NERM",
+                            "attributeName": "externalcompany_ne_attribute"
+                        }
+                    }
+                },
+                {
+                    "identityAttributeName": "externalNumber",
+                    "transformDefinition": {
+                        "type": "accountAttribute",
+                        "attributes": {
+                            "sourceName": "NERM",
+                            "attributeName": "externalnumber_ne_attribute"
+                        }
+                    }
+                },
+                {
+                    "identityAttributeName": "job",
+                    "transformDefinition": {
+                        "type": "accountAttribute",
+                        "attributes": {
+                            "sourceName": "NERM",
+                            "attributeName": "job_ne_attribute"
+                        }
+                    }
+                },
+                {
+                    "identityAttributeName": "jobDate",
+                    "transformDefinition": {
+                        "type": "accountAttribute",
+                        "attributes": {
+                            "sourceName": "NERM",
+                            "attributeName": "jobDate_ne_attribute"
+                        }
+                    }
+                },
+                {
+                    "identityAttributeName": "jobId",
+                    "transformDefinition": {
+                        "type": "accountAttribute",
+                        "attributes": {
+                            "sourceName": "NERM",
+                            "attributeName": "jobId_ne_attribute"
+                        }
+                    }
+                },
+                {
+                    "identityAttributeName": "officialIdentityType",
+                    "transformDefinition": {
+                        "type": "accountAttribute",
+                        "attributes": {
+                            "sourceName": "NERM",
+                            "attributeName": "officialIdentityType_ne_attribute"
+                        }
+                    }
+                },
+                {
+                    "identityAttributeName": "physicalOffice",
+                    "transformDefinition": {
+                        "type": "accountAttribute",
+                        "attributes": {
+                            "sourceName": "NERM",
+                            "attributeName": "physicaloffice_ne_attribute"
+                        }
+                    }
+                },
+                {
+                    "identityAttributeName": "pruebaidentityattribute",
+                    "transformDefinition": {
+                        "type": "reference",
+                        "attributes": {
+                            "id": "TEST_STREETS",
+                            "input": {
+                                "type": "accountAttribute",
+                                "attributes": {
+                                    "sourceName": "NERM",
+                                    "attributeName": "user_id"
+                                }
+                            }
+                        }
+                    }
+                },
+                {
+                    "identityAttributeName": "secondlastname",
+                    "transformDefinition": {
+                        "type": "accountAttribute",
+                        "attributes": {
+                            "sourceName": "NERM",
+                            "attributeName": "secondlastname_ne_attribute"
+                        }
+                    }
+                },
+                {
+                    "identityAttributeName": "startDate",
+                    "transformDefinition": {
+                        "type": "accountAttribute",
+                        "attributes": {
+                            "sourceName": "NERM",
+                            "attributeName": "startdate_ne_attribute"
+                        }
+                    }
+                },
+                {
+                    "identityAttributeName": "telephoneNumber",
+                    "transformDefinition": {
+                        "type": "accountAttribute",
+                        "attributes": {
+                            "sourceName": "NERM",
+                            "attributeName": "telephonenumber_ne_attribute"
+                        }
+                    }
+                },
+                {
+                    "identityAttributeName": "testSearchable",
+                    "transformDefinition": {
+                        "type": "reference",
+                        "attributes": {
+                            "id": "TEST_NAMES",
+                            "input": {
+                                "type": "accountAttribute",
+                                "attributes": {
+                                    "sourceName": "NERM",
+                                    "attributeName": "user_id"
+                                }
+                            }
+                        }
+                    }
+                },
+                {
+                    "identityAttributeName": "userCrc32",
+                    "transformDefinition": {
+                        "type": "accountAttribute",
+                        "attributes": {
+                            "sourceName": "NERM",
+                            "attributeName": "user_crc32_ne_attribute"
+                        }
+                    }
+                },
+                {
+                    "identityAttributeName": "userId",
+                    "transformDefinition": {
+                        "type": "accountAttribute",
+                        "attributes": {
+                            "sourceName": "NERM",
+                            "attributeName": "user_id"
+                        }
+                    }
+                }
+            ]
+        },
+        "hasTimeBasedAttr": true,
+        "name": "NERM TEST"
+    }
+}

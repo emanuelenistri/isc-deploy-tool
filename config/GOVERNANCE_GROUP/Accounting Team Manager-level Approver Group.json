@@ -1,0 +1,12 @@
+{
+    "description": "Accounting Team Managers ",
+    "owner": {
+        "displayName": "Jerry.Bennett",
+        "emailAddress": null,
+        "type": "IDENTITY",
+        "name": "Jerry.Bennett"
+    },
+    "memberCount": 2,
+    "connectionCount": 0,
+    "name": "Accounting Team Manager-level Approver Group"
+}

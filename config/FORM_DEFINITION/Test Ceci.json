@@ -1,0 +1,44 @@
+{
+    "name": "Test Ceci",
+    "description": "",
+    "owner": {
+        "type": "IDENTITY",
+        "name": "cjoglar"
+    },
+    "formInput": [],
+    "formElements": [
+        {
+            "id": "1059701702496",
+            "elementType": "SECTION",
+            "config": {
+                "alignment": "LEFT",
+                "description": "",
+                "formElements": [
+                    {
+                        "config": {
+                            "default": "",
+                            "description": "",
+                            "helpText": "",
+                            "label": "Nombre",
+                            "placeholder": "",
+                            "required": true
+                        },
+                        "elementType": "TEXT",
+                        "id": "389473345478",
+                        "key": "nombre",
+                        "validations": [
+                            {
+                                "validationType": "REQUIRED"
+                            }
+                        ]
+                    }
+                ],
+                "label": "Section",
+                "labelStyle": "h2",
+                "showLabel": true
+            },
+            "validations": []
+        }
+    ],
+    "formConditions": []
+}

@@ -1,0 +1,45 @@
+{
+    "name": "DN_internal",
+    "type": "static",
+    "attributes": {
+        "officeType": {
+            "type": "upper",
+            "attributes": {
+                "input": {
+                    "type": "accountAttribute",
+                    "attributes": {
+                        "sourceName": "BCC-Source-Internal",
+                        "attributeName": "officeType"
+                    }
+                }
+            }
+        },
+        "assignedOffice": {
+            "type": "accountAttribute",
+            "attributes": {
+                "sourceName": "BCC-Source-Internal",
+                "attributeName": "assignedOffice"
+            }
+        },
+        "participada": {
+            "type": "static",
+            "attributes": {
+                "value": "cajamar.int/Cajamar/EMPRESAS-PARTICIPADAS"
+            }
+        },
+        "bbc_dt_sscc": {
+            "type": "static",
+            "attributes": {
+                "value": "cajamar.int/Cajamar/DT/"
+            }
+        },
+        "oficina_red": {
+            "type": "static",
+            "attributes": {
+                "value": "cajamar.int/Cajamar/Oficinas/"
+            }
+        },
+        "value": "#if($officeType == \"PARTICIPADA\")$participada#elseif($officeType == \"BCC\" || $officeType == \"DT\" || $officeType == \"SSCC\")$bbc_dt_sscc$assignedOffice#elseif($officeType == \"OFICINA RED\")$oficina_red$assignedOffice \"-00\"#end"
+    },
+    "internal": false
+}

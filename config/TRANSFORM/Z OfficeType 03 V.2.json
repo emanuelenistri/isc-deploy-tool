@@ -1,0 +1,24 @@
+{
+    "name": "Z OfficeType 03 V.2",
+    "type": "firstValid",
+    "attributes": {
+        "values": [
+            {
+                "type": "conditional",
+                "attributes": {
+                    "expression": "$officeType eq 'SSCC'",
+                    "positiveCondition": "Oficina",
+                    "negativeCondition": "No oficina",
+                    "officeType": {
+                        "type": "identityAttribute",
+                        "attributes": {
+                            "name": "officeType"
+                        }
+                    }
+                }
+            },
+            "Vacio"
+        ]
+    },
+    "internal": false
+}

@@ -1,0 +1,389 @@
+{
+    "subtypeId": null,
+    "name": "Account",
+    "description": null,
+    "usageType": "CREATE",
+    "fields": [
+        {
+            "name": "distinguishedName",
+            "transform": {
+                "type": "rule",
+                "attributes": {
+                    "name": "Create Unique Account ID"
+                }
+            },
+            "attributes": {
+                "template": "CN=$(firstname).$(lastname)$(uniqueCounter),CN=Domain Users,CN=Users,DC=seri,DC=sailpointdemo,DC=com",
+                "cloudMaxUniqueChecks": "50",
+                "cloudRequired": "true"
+            },
+            "isRequired": false,
+            "type": "string",
+            "isMultiValued": false
+        },
+        {
+            "name": "ObjectType",
+            "transform": {
+                "type": "static",
+                "attributes": {
+                    "value": "User"
+                }
+            },
+            "attributes": {
+                "cloudRequired": "true"
+            },
+            "isRequired": false,
+            "type": "string",
+            "isMultiValued": false
+        },
+        {
+            "name": "sAMAccountName",
+            "transform": {
+                "type": "identityAttribute",
+                "attributes": {
+                    "name": "uid"
+                }
+            },
+            "attributes": {
+                "cloudMaxUniqueChecks": "50",
+                "cloudMaxSize": "20",
+                "cloudRequired": "true"
+            },
+            "isRequired": false,
+            "type": "string",
+            "isMultiValued": false
+        },
+        {
+            "name": "displayName",
+            "transform": {
+                "type": "identityAttribute",
+                "attributes": {
+                    "name": "alias"
+                }
+            },
+            "attributes": {},
+            "isRequired": false,
+            "type": "string",
+            "isMultiValued": false
+        },
+        {
+            "name": "password",
+            "transform": {
+                "type": "static",
+                "attributes": {
+                    "value": "123456.aA"
+                }
+            },
+            "attributes": {
+                "cloudRequired": "true"
+            },
+            "isRequired": false,
+            "type": "secret",
+            "isMultiValued": false
+        },
+        {
+            "name": "manager",
+            "transform": {
+                "type": "identityAttribute",
+                "attributes": {
+                    "name": "manager"
+                }
+            },
+            "attributes": {
+                "cloudRequired": "true"
+            },
+            "isRequired": false,
+            "type": "string",
+            "isMultiValued": false
+        },
+        {
+            "name": "mail",
+            "transform": {
+                "type": "static",
+                "attributes": {
+                    "value": "test@dummy.es"
+                }
+            },
+            "attributes": {},
+            "isRequired": false,
+            "type": "string",
+            "isMultiValued": false
+        },
+        {
+            "name": "givenName",
+            "transform": {
+                "type": "identityAttribute",
+                "attributes": {
+                    "name": "lastname"
+                }
+            },
+            "attributes": {},
+            "isRequired": false,
+            "type": "string",
+            "isMultiValued": false
+        },
+        {
+            "name": "sn",
+            "transform": null,
+            "attributes": {},
+            "isRequired": false,
+            "type": "string",
+            "isMultiValued": false
+        },
+        {
+            "name": "pwdLastSet",
+            "transform": null,
+            "attributes": {},
+            "isRequired": false,
+            "type": "boolean",
+            "isMultiValued": false
+        },
+        {
+            "name": "IIQDisabled",
+            "transform": null,
+            "attributes": {},
+            "isRequired": false,
+            "type": "boolean",
+            "isMultiValued": false
+        },
+        {
+            "name": "primaryGroupDN",
+            "transform": {
+                "type": "static",
+                "attributes": {
+                    "value": "CN=Domain Users,CN=Users,DC=seri,DC=sailpointdemo,DC=com"
+                }
+            },
+            "attributes": {},
+            "isRequired": false,
+            "type": "string",
+            "isMultiValued": false
+        },
+        {
+            "name": "description",
+            "transform": null,
+            "attributes": {},
+            "isRequired": false,
+            "type": "string",
+            "isMultiValued": false
+        },
+        {
+            "name": "telephoneNumber",
+            "transform": {
+                "type": "identityAttribute",
+                "attributes": {
+                    "name": "telephoneNumber"
+                }
+            },
+            "attributes": {},
+            "isRequired": false,
+            "type": "string",
+            "isMultiValued": false
+        },
+        {
+            "name": "msNPAllowDialin",
+            "transform": null,
+            "attributes": {},
+            "isRequired": false,
+            "type": "string",
+            "isMultiValued": false
+        },
+        {
+            "name": "homeMDB",
+            "transform": null,
+            "attributes": {},
+            "isRequired": false,
+            "type": "string",
+            "isMultiValued": false
+        },
+        {
+            "name": "mailNickname",
+            "transform": null,
+            "attributes": {},
+            "isRequired": false,
+            "type": "string",
+            "isMultiValued": false
+        },
+        {
+            "name": "shadowAccountDN",
+            "transform": null,
+            "attributes": {},
+            "isRequired": false,
+            "type": "string",
+            "isMultiValued": false
+        },
+        {
+            "name": "msExchHideFromAddressLists",
+            "transform": null,
+            "attributes": {},
+            "isRequired": false,
+            "type": "boolean",
+            "isMultiValued": false
+        },
+        {
+            "name": "SipAddress",
+            "transform": null,
+            "attributes": {},
+            "isRequired": false,
+            "type": "string",
+            "isMultiValued": false
+        },
+        {
+            "name": "SipDomain",
+            "transform": null,
+            "attributes": {},
+            "isRequired": false,
+            "type": "string",
+            "isMultiValued": false
+        },
+        {
+            "name": "SipAddressType",
+            "transform": null,
+            "attributes": {},
+            "isRequired": false,
+            "type": "string",
+            "isMultiValued": false
+        },
+        {
+            "name": "msNPCallingStationID",
+            "transform": null,
+            "attributes": {},
+            "isRequired": false,
+            "type": "string",
+            "isMultiValued": true
+        },
+        {
+            "name": "msRADIUSCallbackNumber",
+            "transform": null,
+            "attributes": {},
+            "isRequired": false,
+            "type": "string",
+            "isMultiValued": false
+        },
+        {
+            "name": "msRADIUSFramedRoute",
+            "transform": null,
+            "attributes": {},
+            "isRequired": false,
+            "type": "string",
+            "isMultiValued": true
+        },
+        {
+            "name": "msRADIUSFramedIPAddress",
+            "transform": null,
+            "attributes": {},
+            "isRequired": false,
+            "type": "string",
+            "isMultiValued": false
+        },
+        {
+            "name": "RegistrarPool",
+            "transform": null,
+            "attributes": {},
+            "isRequired": false,
+            "type": "string",
+            "isMultiValued": false
+        },
+        {
+            "name": "dNSHostName",
+            "transform": null,
+            "attributes": {},
+            "isRequired": false,
+            "type": "string",
+            "isMultiValued": false
+        },
+        {
+            "name": "msDS-SupportedEncryptionTypes",
+            "transform": null,
+            "attributes": {},
+            "isRequired": false,
+            "type": "string",
+            "isMultiValued": true
+        },
+        {
+            "name": "msDS-ManagedPasswordInterval",
+            "transform": null,
+            "attributes": {},
+            "isRequired": false,
+            "type": "string",
+            "isMultiValued": false
+        },
+        {
+            "name": "msDS-GroupMSAMembership",
+            "transform": null,
+            "attributes": {},
+            "isRequired": false,
+            "type": "string",
+            "isMultiValued": true
+        },
+        {
+            "name": "msDS-AllowedToActOnBehalfOfOtherIdentity",
+            "transform": null,
+            "attributes": {},
+            "isRequired": false,
+            "type": "string",
+            "isMultiValued": true
+        },
+        {
+            "name": "servicePrincipalName",
+            "transform": null,
+            "attributes": {},
+            "isRequired": false,
+            "type": "string",
+            "isMultiValued": true
+        },
+        {
+            "name": "externalEmailAddress",
+            "transform": null,
+            "attributes": {},
+            "isRequired": false,
+            "type": "string",
+            "isMultiValued": false
+        },
+        {
+            "name": "userPrincipalName",
+            "transform": null,
+            "attributes": {},
+            "isRequired": false,
+            "type": "string",
+            "isMultiValued": false
+        },
+        {
+            "name": "title",
+            "transform": {
+                "type": "identityAttribute",
+                "attributes": {
+                    "name": "stateGID"
+                }
+            },
+            "attributes": {},
+            "isRequired": false,
+            "type": "string",
+            "isMultiValued": false
+        },
+        {
+            "name": "department",
+            "transform": null,
+            "attributes": {},
+            "isRequired": false,
+            "type": "string",
+            "isMultiValued": false
+        },
+        {
+            "name": "employeeID",
+            "transform": null,
+            "attributes": {},
+            "isRequired": false,
+            "type": "string",
+            "isMultiValued": false
+        },
+        {
+            "name": "company",
+            "transform": null,
+            "attributes": {},
+            "isRequired": false,
+            "type": "string",
+            "isMultiValued": false
+        }
+    ]
+}

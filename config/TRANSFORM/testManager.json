@@ -1,0 +1,9 @@
+{
+    "name": "testManager",
+    "type": "static",
+    "attributes": {
+        "managerName": "$identity.getManager().getStringAttribute(\"displayName\")",
+        "value": "$managerName"
+    },
+    "internal": false
+}

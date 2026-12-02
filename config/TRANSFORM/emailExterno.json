@@ -1,0 +1,44 @@
+{
+    "name": "emailExterno",
+    "type": "concat",
+    "attributes": {
+        "requiresPeriodicRefresh": "true",
+        "values": [
+            {
+                "type": "firstValid",
+                "attributes": {
+                    "values": [
+                        {
+                            "type": "accountAttribute",
+                            "attributes": {
+                                "sourceName": "BCC-Source-Internal",
+                                "attributeName": "name"
+                            }
+                        },
+                        {
+                            "type": "accountAttribute",
+                            "attributes": {
+                                "sourceName": "BCC-Source-External",
+                                "attributeName": "name"
+                            }
+                        },
+                        {
+                            "type": "identityAttribute",
+                            "attributes": {
+                                "name": "dni"
+                            }
+                        }
+                    ]
+                }
+            },
+            "@",
+            {
+                "attributes": {
+                    "id": "emailDomain"
+                },
+                "type": "reference"
+            }
+        ]
+    },
+    "internal": false
+}

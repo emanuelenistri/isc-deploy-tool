@@ -1,0 +1,12 @@
+{
+    "description": "Grupo de aprobadores de la capability Helpdesk",
+    "owner": {
+        "displayName": "cjoglar cjoglar",
+        "emailAddress": "cjoglar@sia.es",
+        "type": "IDENTITY",
+        "name": "cjoglar"
+    },
+    "memberCount": 1,
+    "connectionCount": 1,
+    "name": "HelpDesk Approver Gobernance Group"
+}

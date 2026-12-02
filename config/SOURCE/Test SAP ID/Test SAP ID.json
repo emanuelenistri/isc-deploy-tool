@@ -1,0 +1,69 @@
+{
+    "description": "test sap id",
+    "owner": {
+        "type": "IDENTITY",
+        "name": "cjoglar"
+    },
+    "cluster": {
+        "type": "CLUSTER",
+        "name": "sp_connect_proxy_cluster"
+    },
+    "accountCorrelationConfig": {
+        "type": "ACCOUNT_CORRELATION_CONFIG",
+        "name": "37915c79f9d2439aa0e8ba05f4f7df78 Account Correlation Config"
+    },
+    "accountCorrelationRule": null,
+    "managerCorrelationMapping": null,
+    "managerCorrelationRule": null,
+    "beforeProvisioningRule": null,
+    "schemas": [
+        {
+            "configuration": {},
+            "type": "CONNECTOR_SCHEMA",
+            "name": "account"
+        },
+        {
+            "configuration": {},
+            "type": "CONNECTOR_SCHEMA",
+            "name": "group"
+        }
+    ],
+    "passwordPolicies": null,
+    "features": [],
+    "type": "13f6b8f1-d7d0-4eeb-8de5-e52954f6e244",
+    "connector": "sapidentitydirectory-saas",
+    "connectorClass": "",
+    "connectorAttributes": {
+        "healthCheckTimeout": 30,
+        "spConnectorSupportsCustomSchemas": true,
+        "supportsDeltaAgg": true,
+        "idnProxyType": "sp-connect",
+        "deltaAggregationEnabled": false,
+        "pageSize": "100",
+        "connectionType": "direct",
+        "scim0_grant_type": "client_credentials",
+        "scim0_usePatch": "true",
+        "deleteThresholdPercentage": 10,
+        "formPath": null,
+        "templateApplication": "SAP Identity Directory SAAS",
+        "provisionMultivaluedRFCCompatible": "true",
+        "encrypted": "scim0_password, scim0_client_secret, oauth_token_info",
+        "scim0_authType": "Basic",
+        "relaxConfiguration": "true",
+        "cloudDisplayName": "Test SAP ID",
+        "connectorName": "SAP Identity Directory SAAS",
+        "beforeProvisioningRule": null,
+        "entitlementDeltaAggregationEnabled": false
+    },
+    "deleteThreshold": 10,
+    "authoritative": false,
+    "connectorId": "sapidentitydirectory-saas",
+    "connectorName": "SAP Identity Directory SAAS",
+    "connectionType": "direct",
+    "connectorImplementationId": "sapidentitydirectory-saas",
+    "managementWorkgroup": null,
+    "credentialProviderEnabled": false,
+    "category": null,
+    "meta": null,
+    "name": "Test SAP ID"
+}

@@ -1,0 +1,89 @@
+{
+    "nativeObjectType": "accessPackage",
+    "identityAttribute": "id",
+    "displayAttribute": "displayName",
+    "hierarchyAttribute": null,
+    "includePermissions": false,
+    "features": [],
+    "configuration": {},
+    "attributes": [
+        {
+            "name": "id",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": "Unique identifier of the Access Package.",
+            "isMulti": false,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+        },
+        {
+            "name": "displayName",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": "Display name made by combining Access Package name and Policy name.",
+            "isMulti": false,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+        },
+        {
+            "name": "description",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": "Description of the Access Package.",
+            "isMulti": false,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+        },
+        {
+            "name": "policyDescription",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": "Description of the Access Package's policy.",
+            "isMulti": false,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+        },
+        {
+            "name": "expiration",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": "Expiration time for the Access Package's policy.",
+            "isMulti": false,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+        },
+        {
+            "name": "isHidden",
+            "nativeName": null,
+            "type": "BOOLEAN",
+            "schema": null,
+            "description": "Indicates whether the Access Package is hidden from end users on My Access portal.",
+            "isMulti": false,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+        },
+        {
+            "name": "catalog",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": "Container where the Access Package resides",
+            "isMulti": false,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+        }
+    ],
+    "name": "accessPackage"
+}

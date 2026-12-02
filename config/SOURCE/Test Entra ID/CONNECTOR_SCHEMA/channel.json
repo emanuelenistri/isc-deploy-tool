@@ -1,0 +1,122 @@
+{
+    "nativeObjectType": "channel",
+    "identityAttribute": "id",
+    "displayAttribute": "displayName",
+    "hierarchyAttribute": null,
+    "includePermissions": false,
+    "features": [],
+    "configuration": {},
+    "attributes": [
+        {
+            "name": "displayName",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": "Display name of the channel",
+            "isMulti": false,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+        },
+        {
+            "name": "description",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": "Decription of the channel",
+            "isMulti": false,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+        },
+        {
+            "name": "id",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": "The channel's unique identifier",
+            "isMulti": false,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+        },
+        {
+            "name": "email",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": "Email address of the channel",
+            "isMulti": false,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+        },
+        {
+            "name": "webUrl",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": "Hyperlink of the channel",
+            "isMulti": false,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+        },
+        {
+            "name": "membershipType",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": "Type of the channel",
+            "isMulti": false,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+        },
+        {
+            "name": "owners",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": "The list of owners of the private channel",
+            "isMulti": true,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+        },
+        {
+            "name": "createdDateTime",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": "Creation timestamp of the channel ",
+            "isMulti": false,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+        },
+        {
+            "name": "isFavoriteByDefault",
+            "nativeName": null,
+            "type": "BOOLEAN",
+            "schema": null,
+            "description": "Indicates whether the channel should automatically be marked 'favorite' for all members of the team",
+            "isMulti": false,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+        },
+        {
+            "name": "teamEmail",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": "The email address of the parent team",
+            "isMulti": false,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+        }
+    ],
+    "name": "channel"
+}

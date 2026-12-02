@@ -1,0 +1,22 @@
+{
+    "name": "Z Concat acceso + DNI en mayusculas",
+    "type": "concat",
+    "attributes": {
+        "values": [
+            "acceso",
+            ".",
+            {
+                "type": "upper",
+                "attributes": {
+                    "input": {
+                        "type": "identityAttribute",
+                        "attributes": {
+                            "name": "dni"
+                        }
+                    }
+                }
+            }
+        ]
+    },
+    "internal": false
+}

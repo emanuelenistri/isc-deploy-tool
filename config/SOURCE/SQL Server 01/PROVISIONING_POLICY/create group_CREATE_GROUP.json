@@ -1,0 +1,32 @@
+{
+    "subtypeId": null,
+    "name": "create group",
+    "description": null,
+    "usageType": "CREATE_GROUP",
+    "fields": [
+        {
+            "name": "native_identity",
+            "transform": null,
+            "attributes": {},
+            "isRequired": true,
+            "type": "string",
+            "isMultiValued": false
+        },
+        {
+            "name": "type_desc",
+            "transform": null,
+            "attributes": {},
+            "isRequired": true,
+            "type": "string",
+            "isMultiValued": false
+        },
+        {
+            "name": "password",
+            "transform": null,
+            "attributes": {},
+            "isRequired": false,
+            "type": "secret",
+            "isMultiValued": false
+        }
+    ]
+}

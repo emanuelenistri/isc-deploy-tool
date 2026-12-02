@@ -1,0 +1,100 @@
+{
+    "nativeObjectType": "group",
+    "identityAttribute": "groupId",
+    "displayAttribute": "name",
+    "hierarchyAttribute": null,
+    "includePermissions": false,
+    "features": [],
+    "configuration": {},
+    "attributes": [
+        {
+            "name": "groupId",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": "Unique key for group",
+            "isMulti": false,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+        },
+        {
+            "name": "name",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": "Name of the group",
+            "isMulti": false,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+        },
+        {
+            "name": "created",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": "Timestamp when group was created",
+            "isMulti": false,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+        },
+        {
+            "name": "description",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": "Description of the group",
+            "isMulti": false,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+        },
+        {
+            "name": "lastMembershipUpdated",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": "Timestamp when group’s memberships were last updated",
+            "isMulti": false,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+        },
+        {
+            "name": "type",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": "Determines how a group’s profile and memberships are managed",
+            "isMulti": false,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+        },
+        {
+            "name": "lastUpdated",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": "Timestamp when group’s profile was last updated",
+            "isMulti": false,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+        },
+        {
+            "name": "objectClass",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": "Determines the group’s profile",
+            "isMulti": true,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+        }
+    ],
+    "name": "group"
+}

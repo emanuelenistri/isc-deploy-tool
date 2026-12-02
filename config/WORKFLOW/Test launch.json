@@ -1,0 +1,42 @@
+{
+    "definition": {
+        "start": "Interactive Form",
+        "steps": {
+            "End Step - Success": {
+                "actionId": "sp:operator-success",
+                "displayName": "",
+                "type": "success"
+            },
+            "Interactive Form": {
+                "actionId": "sp:interactive-form",
+                "attributes": {
+                    "formDefinitionId": "Test Ceci",
+                    "interactiveProcessId.$": "$.trigger.interactiveProcessId",
+                    "ownerId.$": "$.trigger.launchedBy.id",
+                    "title": "Rellenar formulario"
+                },
+                "displayName": "",
+                "nextStep": "End Step - Success",
+                "type": "action",
+                "versionNumber": 1
+            }
+        }
+    },
+    "owner": {
+        "type": "IDENTITY",
+        "name": "cjoglar"
+    },
+    "trigger": {
+        "type": "EVENT",
+        "attributes": {
+            "filter.$": "$[?(@.workflowId == 'Test launch')]",
+            "id": "idn:interactive-process-launched",
+            "integrationId": null
+        }
+    },
+    "name": "Test launch",
+    "description": "",
+    "executionCount": 0,
+    "failureCount": 0,
+    "enabled": true
+}

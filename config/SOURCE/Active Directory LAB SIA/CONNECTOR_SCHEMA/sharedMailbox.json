@@ -1,0 +1,155 @@
+{
+    "nativeObjectType": "sharedMailbox",
+    "identityAttribute": "distinguishedName",
+    "displayAttribute": "msDS-PrincipalName",
+    "hierarchyAttribute": null,
+    "includePermissions": false,
+    "features": [],
+    "configuration": {},
+    "attributes": [
+        {
+            "name": "cn",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": "common name(s) for which the entity is known by",
+            "isMulti": false,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+        },
+        {
+            "name": "distinguishedName",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": "distinguished name for which the entity is known by",
+            "isMulti": false,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+        },
+        {
+            "name": "description",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": "descriptive information",
+            "isMulti": false,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+        },
+        {
+            "name": "objectSid",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": "Windows Security Identifier",
+            "isMulti": false,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+        },
+        {
+            "name": "objectguid",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": "Object globally unique identifier ",
+            "isMulti": false,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+        },
+        {
+            "name": "mailNickname",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": "Exchange Distribution Group Name",
+            "isMulti": false,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+        },
+        {
+            "name": "msDS-PrincipalName",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": "Name of the entity in the format \"NetBIOS domain name\\sAMAccountName\"",
+            "isMulti": false,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+        },
+        {
+            "name": "fullAccess",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": "List of user mailbox having full access permission on the Shared Mailbox",
+            "isMulti": true,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+        },
+        {
+            "name": "sendAs",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": "List of user mailbox having 'Send As' permission on the Shared Mailbox",
+            "isMulti": true,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+        },
+        {
+            "name": "sendOnBehalf",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": "List of user mailbox having 'Send on behalf' permission on the Shared Mailbox",
+            "isMulti": true,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+        },
+        {
+            "name": "memberOf",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": "Group Memberships",
+            "isMulti": true,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+        },
+        {
+            "name": "sAMAccountName",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": "sAMAccountName of the Shared Mailbox",
+            "isMulti": false,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+        },
+        {
+            "name": "homeMDB",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": "Exchange Database",
+            "isMulti": false,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+        }
+    ],
+    "name": "sharedMailbox"
+}

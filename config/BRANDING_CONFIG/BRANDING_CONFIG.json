@@ -1,0 +1,15 @@
+[
+    {
+        "name": "default",
+        "productName": "Sailpoint",
+        "actionButtonColor": "0074D9",
+        "activeLinkColor": "0074D9",
+        "navigationColor": "011E69",
+        "emailFromAddress": null,
+        "darkStandardLogoURL": null,
+        "darkActionButtonColor": null,
+        "darkActiveLinkColor": null,
+        "darkNavigationColor": null,
+        "loginInformationalMessage": null
+    }
+]

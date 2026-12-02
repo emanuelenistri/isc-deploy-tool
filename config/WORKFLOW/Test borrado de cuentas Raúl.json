@@ -1,0 +1,15 @@
+{
+    "definition": {
+        "steps": {}
+    },
+    "owner": {
+        "type": "IDENTITY",
+        "name": "rcgalvez"
+    },
+    "trigger": null,
+    "name": "Test borrado de cuentas Raúl",
+    "description": "",
+    "executionCount": 0,
+    "failureCount": 0,
+    "enabled": false
+}

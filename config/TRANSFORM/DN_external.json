@@ -1,0 +1,8 @@
+{
+    "name": "DN_external",
+    "type": "static",
+    "attributes": {
+        "value": "cajamar.int/Cajamar/EMPRESAS-EXTERNAS"
+    },
+    "internal": false
+}

@@ -1,0 +1,21 @@
+{
+    "name": "Format GCP Email",
+    "type": "concat",
+    "attributes": {
+        "values": [
+            {
+                "attributes": {
+                    "input": {
+                        "attributes": {
+                            "name": "uid"
+                        },
+                        "type": "identityAttribute"
+                    }
+                },
+                "type": "lower"
+            },
+            "@se-gcp.sailpointtechnologies.com"
+        ]
+    },
+    "internal": false
+}

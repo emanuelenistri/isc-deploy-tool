@@ -1,0 +1,41 @@
+{
+    "name": "Z dateIfHasNotADEmail",
+    "type": "static",
+    "attributes": {
+        "requiresPeriodicRefresh": "true",
+        "name": {
+            "type": "firstValid",
+            "attributes": {
+                "values": [
+                    {
+                        "type": "identityAttribute",
+                        "attributes": {
+                            "name": "lastname"
+                        }
+                    },
+                    "nulo"
+                ]
+            }
+        },
+        "date": {
+            "attributes": {
+                "expresion": "now+2h",
+                "roundUp": true
+            },
+            "type": "dateMath"
+        },
+        "cloudLifeCycleState": {
+            "attributes": {
+                "input": {
+                    "type": "identityAttribute",
+                    "attributes": {
+                        "name": "cloudLifeCycleState"
+                    }
+                }
+            },
+            "value": "#if($name== \"nulo\")prueba$date#{else}#end"
+        },
+        "internal": false
+    },
+    "internal": false
+}

@@ -1,0 +1,16 @@
+{
+    "name": "Z Concat Modificado por IDM: + ModifyDate",
+    "type": "concat",
+    "attributes": {
+        "values": [
+            "Modificado por IDM: ",
+            {
+                "type": "identityAttribute",
+                "attributes": {
+                    "name": "modifydate"
+                }
+            }
+        ]
+    },
+    "internal": false
+}

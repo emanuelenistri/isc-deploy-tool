@@ -1,0 +1,68 @@
+{
+    "name": "EDP prueba2",
+    "description": "Prueba creacion Rol patch",
+    "owner": {
+        "type": "IDENTITY",
+        "name": "cjoglar"
+    },
+    "entitlements": [],
+    "accessProfiles": [
+        {
+            "type": "ACCESS_PROFILE",
+            "name": "Default All Employees"
+        }
+    ],
+    "membership": {
+        "type": "IDENTITY_LIST",
+        "criteria": null,
+        "identities": [
+            {
+                "type": "IDENTITY",
+                "name": "cjoglar",
+                "aliasName": null
+            },
+            {
+                "type": "IDENTITY",
+                "name": "vmayo",
+                "aliasName": null
+            }
+        ]
+    },
+    "legacyMembershipInfo": null,
+    "enabled": false,
+    "requestable": false,
+    "accessRequestConfig": {
+        "commentsRequired": false,
+        "denialCommentsRequired": false,
+        "approvalSchemes": [
+            {
+                "approverType": "OWNER",
+                "approverId": null
+            },
+            {
+                "approverType": "OWNER",
+                "approverId": null
+            }
+        ],
+        "reauthorizationRequired": false,
+        "requireEndDate": false,
+        "maxPermittedAccessDuration": null,
+        "formDefinitionId": null
+    },
+    "revocationRequestConfig": {
+        "approvalSchemes": [
+            {
+                "approverType": "OWNER",
+                "approverId": null
+            }
+        ]
+    },
+    "segments": [],
+    "dimensional": false,
+    "dimensionRefs": [],
+    "accessModelMetadata": {
+        "attributes": []
+    },
+    "additionalOwners": [],
+    "privilegeLevel": null
+}

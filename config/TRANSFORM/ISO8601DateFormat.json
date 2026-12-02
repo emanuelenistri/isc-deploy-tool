@@ -1,0 +1,9 @@
+{
+    "name": "ISO8601DateFormat",
+    "type": "dateFormat",
+    "attributes": {
+        "inputFormat": "MM/dd/yyyy",
+        "outputFormat": "ISO8601"
+    },
+    "internal": false
+}

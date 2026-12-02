@@ -1,0 +1,26 @@
+{
+    "enabled": false,
+    "technicalName": "terminated",
+    "description": null,
+    "emailNotificationOption": {
+        "notifyManagers": false,
+        "notifyAllAdmins": false,
+        "notifySpecificUsers": false,
+        "emailAddressList": []
+    },
+    "accountActions": [
+        {
+            "action": "DISABLE",
+            "sourceIds": null,
+            "excludeSourceIds": null,
+            "allSources": true
+        }
+    ],
+    "accessProfileIds": [],
+    "identityState": "INACTIVE_SHORT_TERM",
+    "accessActionConfiguration": {
+        "removeAllAccessEnabled": true
+    },
+    "priority": 40,
+    "name": "Terminated"
+}

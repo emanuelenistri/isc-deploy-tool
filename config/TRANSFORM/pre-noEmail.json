@@ -1,0 +1,36 @@
+{
+    "name": "pre-noEmail",
+    "type": "static",
+    "attributes": {
+        "email": {
+            "type": "firstValid",
+            "attributes": {
+                "ignoreErrors": "true",
+                "values": [
+                    {
+                        "type": "identityAttribute",
+                        "attributes": {
+                            "name": "email"
+                        }
+                    },
+                    "null"
+                ]
+            }
+        },
+        "user_id": {
+            "type": "accountAttribute",
+            "attributes": {
+                "sourceName": "NERM",
+                "attributeName": "user_id"
+            }
+        },
+        "dominio": {
+            "type": "static",
+            "attributes": {
+                "value": "@cajamar.int"
+            }
+        },
+        "value": "#if($email == \"null\")$user_id$dominio#{else}$email#end"
+    },
+    "internal": false
+}

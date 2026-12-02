@@ -1,0 +1,43 @@
+{
+    "name": "Prueba",
+    "description": null,
+    "owner": {
+        "type": "IDENTITY",
+        "name": "dmedinay"
+    },
+    "entitlements": [
+        {
+            "sourceName": "SAP LAB",
+            "name": "S_ENQU07",
+            "value": "S_ENQU07",
+            "attribute": "Profiles"
+        }
+    ],
+    "accessProfiles": [],
+    "membership": null,
+    "legacyMembershipInfo": null,
+    "enabled": false,
+    "requestable": false,
+    "accessRequestConfig": {
+        "commentsRequired": null,
+        "denialCommentsRequired": null,
+        "approvalSchemes": [],
+        "reauthorizationRequired": false,
+        "requireEndDate": false,
+        "maxPermittedAccessDuration": null,
+        "formDefinitionId": null
+    },
+    "revocationRequestConfig": {
+        "approvalSchemes": []
+    },
+    "segments": [
+        "ab3ad559-c0c7-405e-a35a-fee0e99f5464"
+    ],
+    "dimensional": false,
+    "dimensionRefs": [],
+    "accessModelMetadata": {
+        "attributes": []
+    },
+    "additionalOwners": [],
+    "privilegeLevel": null
+}

@@ -1,0 +1,16 @@
+{
+    "name": "Z hasCoreEntitlements Dani2",
+    "type": "static",
+    "attributes": {
+        "entitlementExists": {
+            "type": "accountAttribute",
+            "attributes": {
+                "sourceName": "Cajamar-IDNow",
+                "attributeName": "firstName",
+                "accountPropertyFilter": "perfilTF == true)"
+            }
+        },
+        "value": "#if($entitlementExists) true #else false #end"
+    },
+    "internal": false
+}

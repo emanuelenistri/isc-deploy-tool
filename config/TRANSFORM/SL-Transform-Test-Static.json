@@ -1,0 +1,8 @@
+{
+    "name": "SL-Transform-Test-Static",
+    "type": "static",
+    "attributes": {
+        "value": "55"
+    },
+    "internal": false
+}

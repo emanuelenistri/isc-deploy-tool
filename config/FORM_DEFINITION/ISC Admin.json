@@ -1,0 +1,11 @@
+{
+    "name": "ISC Admin",
+    "description": "ISC Admin",
+    "owner": {
+        "type": "IDENTITY",
+        "name": "alejandro.fernandez"
+    },
+    "formInput": [],
+    "formElements": [],
+    "formConditions": []
+}

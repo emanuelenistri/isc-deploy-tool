@@ -1,0 +1,12 @@
+{
+    "description": "HR Approvers",
+    "owner": {
+        "displayName": "Amanda.Ross",
+        "emailAddress": null,
+        "type": "IDENTITY",
+        "name": "Amanda.Ross"
+    },
+    "memberCount": 0,
+    "connectionCount": 0,
+    "name": "HR Approvers"
+}

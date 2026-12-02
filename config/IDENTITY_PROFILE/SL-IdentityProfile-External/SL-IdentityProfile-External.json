@@ -1,0 +1,122 @@
+{
+    "version": 1,
+    "self": {
+        "type": "IDENTITY_PROFILE",
+        "name": "SL-IdentityProfile-External"
+    },
+    "object": {
+        "description": "Perfil de identidad para SL",
+        "owner": {
+            "type": "IDENTITY",
+            "name": "rcgalvez"
+        },
+        "priority": 70,
+        "authoritativeSource": {
+            "type": "SOURCE",
+            "name": "SL-Source-External"
+        },
+        "identityAttributeConfig": {
+            "enabled": true,
+            "attributeTransforms": [
+                {
+                    "identityAttributeName": "uid",
+                    "transformDefinition": {
+                        "type": "accountAttribute",
+                        "attributes": {
+                            "sourceName": "SL-Source-External",
+                            "attributeName": "id"
+                        }
+                    }
+                },
+                {
+                    "identityAttributeName": "email",
+                    "transformDefinition": {
+                        "type": "accountAttribute",
+                        "attributes": {
+                            "sourceName": "SL-Source-External",
+                            "attributeName": "correo"
+                        }
+                    }
+                },
+                {
+                    "identityAttributeName": "lastname",
+                    "transformDefinition": {
+                        "type": "accountAttribute",
+                        "attributes": {
+                            "sourceName": "SL-Source-External",
+                            "attributeName": "apellido"
+                        }
+                    }
+                },
+                {
+                    "identityAttributeName": "firstname",
+                    "transformDefinition": {
+                        "type": "accountAttribute",
+                        "attributes": {
+                            "sourceName": "SL-Source-External",
+                            "attributeName": "nombre"
+                        }
+                    }
+                },
+                {
+                    "identityAttributeName": "displayName",
+                    "transformDefinition": {
+                        "type": "reference",
+                        "attributes": {
+                            "id": "SL-Transform-displayName",
+                            "input": {
+                                "type": "accountAttribute",
+                                "attributes": {
+                                    "sourceName": "SL-Source-External",
+                                    "attributeName": "nombre"
+                                }
+                            }
+                        }
+                    }
+                },
+                {
+                    "identityAttributeName": "fechaDeBaja",
+                    "transformDefinition": {
+                        "type": "accountAttribute",
+                        "attributes": {
+                            "sourceName": "SL-Source-External",
+                            "attributeName": "fechaDeBaja"
+                        }
+                    }
+                },
+                {
+                    "identityAttributeName": "fechaDeInicio",
+                    "transformDefinition": {
+                        "type": "accountAttribute",
+                        "attributes": {
+                            "sourceName": "SL-Source-External",
+                            "attributeName": "fechaDeInicio"
+                        }
+                    }
+                },
+                {
+                    "identityAttributeName": "manager",
+                    "transformDefinition": {
+                        "type": "accountAttribute",
+                        "attributes": {
+                            "sourceName": "SL-Source-External",
+                            "attributeName": "manager"
+                        }
+                    }
+                },
+                {
+                    "identityAttributeName": "nif",
+                    "transformDefinition": {
+                        "type": "accountAttribute",
+                        "attributes": {
+                            "sourceName": "SL-Source-External",
+                            "attributeName": "NIF"
+                        }
+                    }
+                }
+            ]
+        },
+        "hasTimeBasedAttr": false,
+        "name": "SL-IdentityProfile-External"
+    }
+}

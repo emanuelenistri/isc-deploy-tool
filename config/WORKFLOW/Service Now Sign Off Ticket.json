@@ -1,0 +1,51 @@
+{
+    "definition": {
+        "start": "Manage ServiceNow Ticket",
+        "steps": {
+            "Manage ServiceNow Ticket": {
+                "actionId": "sp:snow",
+                "attributes": {
+                    "action": "create"
+                },
+                "nextStep": "Wait",
+                "type": "action",
+                "versionNumber": 1
+            },
+            "Manage ServiceNow Ticket 1": {
+                "actionId": "sp:snow",
+                "attributes": {
+                    "action": "update",
+                    "stateUpdate": "7"
+                },
+                "type": "action",
+                "versionNumber": 1
+            },
+            "Wait": {
+                "actionId": "sp:sleep",
+                "attributes": {
+                    "duration": "10m",
+                    "type": "waitFor"
+                },
+                "nextStep": "Manage ServiceNow Ticket 1",
+                "type": "action",
+                "versionNumber": 1
+            }
+        }
+    },
+    "owner": {
+        "type": "IDENTITY",
+        "name": "alejandro.fernandez"
+    },
+    "trigger": {
+        "type": "EVENT",
+        "attributes": {
+            "id": "idn:certification-signed-off",
+            "integrationId": null
+        }
+    },
+    "name": "Service Now Sign Off Ticket",
+    "description": "",
+    "executionCount": 0,
+    "failureCount": 0,
+    "enabled": false
+}

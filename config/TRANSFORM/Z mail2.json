@@ -1,0 +1,28 @@
+{
+    "name": "Z mail2",
+    "type": "concat",
+    "attributes": {
+        "values": [
+            {
+                "type": "replace",
+                "attributes": {
+                    "input": {
+                        "type": "identityAttribute",
+                        "attributes": {
+                            "name": "email"
+                        }
+                    },
+                    "regex": "@.*"
+                }
+            },
+            "@",
+            {
+                "attributes": {
+                    "id": "emailDomain"
+                },
+                "type": "reference"
+            }
+        ]
+    },
+    "internal": false
+}

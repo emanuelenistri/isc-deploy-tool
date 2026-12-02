@@ -1,0 +1,17 @@
+{
+    "enabled": false,
+    "bypassIDP": false,
+    "federationProtocolDetails": [
+        {
+            "role": "SAML_IDP"
+        },
+        {
+            "role": "SAML_SP",
+            "entityId": "https://partner8943.identitynow-demo.com/sp",
+            "alias": "partner8943-sp",
+            "callbackUrl": "https://partner8943.login.identitynow-demo.com/saml/SSO/alias/partner8943-sp",
+            "legacyAcsUrl": null
+        }
+    ],
+    "samlConfigurationValid": false
+}

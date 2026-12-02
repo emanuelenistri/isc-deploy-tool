@@ -1,0 +1,25 @@
+{
+    "attributeAssignments": [
+        {
+            "complex": false,
+            "property": "uid",
+            "operation": "EQ",
+            "value": "ID",
+            "ignoreCase": true,
+            "matchMode": null,
+            "filterString": null,
+            "sequence": 1
+        },
+        {
+            "complex": false,
+            "property": "email",
+            "operation": "EQ",
+            "value": "Email",
+            "ignoreCase": true,
+            "matchMode": null,
+            "filterString": null,
+            "sequence": 2
+        }
+    ],
+    "name": "37915c79f9d2439aa0e8ba05f4f7df78 Account Correlation Config"
+}

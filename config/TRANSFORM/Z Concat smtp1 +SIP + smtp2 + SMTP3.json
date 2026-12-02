@@ -1,0 +1,71 @@
+{
+    "name": "Z Concat smtp1 +SIP + smtp2 + SMTP3",
+    "type": "concat",
+    "attributes": {
+        "values": [
+            {
+                "type": "concat",
+                "attributes": {
+                    "values": [
+                        "smtp:",
+                        {
+                            "type": "identityAttribute",
+                            "attributes": {
+                                "name": "uid"
+                            }
+                        },
+                        "@dummy.int"
+                    ]
+                }
+            },
+            ",",
+            {
+                "type": "concat",
+                "attributes": {
+                    "values": [
+                        "SIP:",
+                        {
+                            "type": "identityAttribute",
+                            "attributes": {
+                                "name": "uid"
+                            }
+                        },
+                        "@dummy.int"
+                    ]
+                }
+            },
+            ",",
+            {
+                "type": "concat",
+                "attributes": {
+                    "values": [
+                        "smtp:",
+                        {
+                            "type": "identityAttribute",
+                            "attributes": {
+                                "name": "uid"
+                            }
+                        },
+                        "@dummy.gcc.es"
+                    ]
+                }
+            },
+            ",",
+            {
+                "type": "concat",
+                "attributes": {
+                    "values": [
+                        "SMTP:",
+                        {
+                            "type": "identityAttribute",
+                            "attributes": {
+                                "name": "email"
+                            }
+                        }
+                    ]
+                }
+            }
+        ]
+    },
+    "internal": false
+}

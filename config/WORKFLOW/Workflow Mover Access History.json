@@ -1,0 +1,57 @@
+{
+    "definition": {
+        "start": "IsJobTitleChange",
+        "steps": {
+            "Get Identity History": {
+                "actionId": "sp:get-identity-history",
+                "attributes": {
+                    "eventTypes": null,
+                    "from.$": null,
+                    "id.$": "$.trigger.identity.id"
+                },
+                "description": null,
+                "nextStep": "Send Email",
+                "type": "action"
+            },
+            "IsJobTitleChange": {
+                "choiceList": [
+                    {
+                        "comparator": "StringEquals",
+                        "nextStep": "Get Identity History",
+                        "variableA.$": "$.changes[?(@.attribute=='jobTitle')].attribute",
+                        "variableB": "jobTitle"
+                    }
+                ],
+                "defaultStep": "success",
+                "type": "choice"
+            },
+            "Send Email": {
+                "actionId": "sp:send-email",
+                "attributes": {
+                    "body": null,
+                    "recipientId.$": null
+                },
+                "type": "action"
+            },
+            "success": {
+                "type": "success"
+            }
+        }
+    },
+    "owner": {
+        "type": "IDENTITY",
+        "name": "alejandro.fernandez"
+    },
+    "trigger": {
+        "type": "EVENT",
+        "attributes": {
+            "id": "idn:identity-attributes-changed",
+            "integrationId": null
+        }
+    },
+    "name": "Workflow Mover Access History",
+    "description": "Workflow when an identity moves within an organization to another team, changing managers, etc.\n\nSend access history to new manager.",
+    "executionCount": 0,
+    "failureCount": 0,
+    "enabled": false
+}

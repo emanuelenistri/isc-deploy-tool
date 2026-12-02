@@ -1,0 +1,13 @@
+// source code
+
+import sailpoint.connector.*;
+
+    Map map = JDBCConnector.buildMapFromResultSet(result, schema);
+
+    String managerId = (String) map.get("manager");
+
+    if ("00000".equals(managerId)) {
+        map.put("manager", "");
+    }
+
+    return map;

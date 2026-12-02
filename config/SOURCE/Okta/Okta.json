@@ -1,0 +1,118 @@
+{
+    "description": "Okta connector",
+    "owner": {
+        "type": "IDENTITY",
+        "name": "cjoglar"
+    },
+    "cluster": {
+        "type": "CLUSTER",
+        "name": "SL-LAB-CLUSTER"
+    },
+    "accountCorrelationConfig": {
+        "type": "ACCOUNT_CORRELATION_CONFIG",
+        "name": "Okta Account Correlation Config"
+    },
+    "accountCorrelationRule": null,
+    "managerCorrelationMapping": null,
+    "managerCorrelationRule": null,
+    "beforeProvisioningRule": null,
+    "schemas": [
+        {
+            "configuration": {},
+            "type": "CONNECTOR_SCHEMA",
+            "name": "account"
+        },
+        {
+            "configuration": {},
+            "type": "CONNECTOR_SCHEMA",
+            "name": "group"
+        }
+    ],
+    "passwordPolicies": null,
+    "features": [
+        "APPLICATION_DISCOVERY",
+        "AUTHENTICATE",
+        "CURRENT_PASSWORD",
+        "DELETE",
+        "DISCOVER_SCHEMA",
+        "ENABLE",
+        "PASSWORD",
+        "PROVISIONING",
+        "SEARCH",
+        "SYNC_PROVISIONING",
+        "UNLOCK"
+    ],
+    "type": "Okta",
+    "connector": "okta-angularsc",
+    "connectorClass": "sailpoint.connector.OpenConnectorAdapter",
+    "connectorAttributes": {
+        "healthCheckTimeout": 30,
+        "supportsDeltaAgg": "true",
+        "deltaAggregationEnabled": "true",
+        "logsPageSize": "1000",
+        "pageSize": "200",
+        "connectionType": "direct",
+        "connectorClass": "openconnector.connector.okta.OktaConnector",
+        "groupAggFilter": "type eq \"BUILT_IN\" or type eq \"OKTA_GROUP\"",
+        "enableProvisioningFeature": true,
+        "restEndPointMap": {
+            "currentUser": "/api/v1/users/me",
+            "auth": "/api/v1/authn",
+            "schemas": "/api/v1/meta/schemas/user/default",
+            "groups": "/api/v1/groups",
+            "type": "/api/v1/meta/types/user",
+            "logs": "/api/v1/logs",
+            "users": "/api/v1/users",
+            "apps": "/api/v1/apps"
+        },
+        "appTemplateData": "{\"whiteListedAttributes\":[\"enableProvisioningFeature\"]}",
+        "appsPageSize": "200",
+        "provisioningTimeout": "60",
+        "deleteThresholdPercentage": 10,
+        "private_key": null,
+        "accessToken": null,
+        "accountReadOnlyAttribute": [
+            "id",
+            "activated",
+            "created",
+            "status",
+            "lastLogin",
+            "lastUpdated",
+            "passwordChanged",
+            "statusChanged"
+        ],
+        "groupReadOnlyAttribute": [
+            "id",
+            "lastUpdated",
+            "created",
+            "lastMembershipUpdated",
+            "type",
+            "objectClass"
+        ],
+        "labels": [
+            "AppDiscovery"
+        ],
+        "formPath": null,
+        "groupsPageSize": "10000",
+        "aggregateTimeout": "900",
+        "templateApplication": "Okta",
+        "apiToken": null,
+        "encrypted": "apiToken,private_key,private_key_password,accessToken",
+        "maxPermissibleCalls": "90",
+        "private_key_password": null,
+        "cloudDisplayName": "Okta",
+        "connectorName": "Okta",
+        "beforeProvisioningRule": null
+    },
+    "deleteThreshold": 10,
+    "authoritative": false,
+    "connectorId": "okta-angularsc",
+    "connectorName": "Okta",
+    "connectionType": "direct",
+    "connectorImplementationId": "okta-angularsc",
+    "managementWorkgroup": null,
+    "credentialProviderEnabled": false,
+    "category": null,
+    "meta": null,
+    "name": "Okta"
+}

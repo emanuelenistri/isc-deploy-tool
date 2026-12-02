@@ -1,0 +1,40 @@
+{
+    "subtypeId": null,
+    "name": "Update Group",
+    "description": null,
+    "usageType": "UPDATE_GROUP",
+    "fields": [
+        {
+            "name": "GroupType",
+            "transform": null,
+            "attributes": {},
+            "isRequired": false,
+            "type": "string",
+            "isMultiValued": false
+        },
+        {
+            "name": "GroupScope",
+            "transform": null,
+            "attributes": {},
+            "isRequired": false,
+            "type": "string",
+            "isMultiValued": false
+        },
+        {
+            "name": "description",
+            "transform": null,
+            "attributes": {},
+            "isRequired": false,
+            "type": "string",
+            "isMultiValued": false
+        },
+        {
+            "name": "mailNickname",
+            "transform": null,
+            "attributes": {},
+            "isRequired": false,
+            "type": "string",
+            "isMultiValued": false
+        }
+    ]
+}

@@ -1,0 +1,127 @@
+{
+    "definition": {
+        "start": "HTTP Request",
+        "steps": {
+            "Compare Strings": {
+                "choiceList": [
+                    {
+                        "comparator": "StringEquals",
+                        "nextStep": "HTTP Request 1",
+                        "variableA.$": "$.defineVariable.sodpolicy",
+                        "variableB": ""
+                    }
+                ],
+                "defaultStep": "HTTP Request 2",
+                "displayName": "Check if SoD Policy is Empty",
+                "type": "choice"
+            },
+            "Define Variable": {
+                "attributes": {
+                    "id": "sp:define-variable",
+                    "variables": [
+                        {
+                            "description": "",
+                            "name": "sodpolicy",
+                            "transforms": [],
+                            "variableA.$": "$.hTTPRequest.body[?(@.accessRequestId == \"{{$.trigger.accessRequestId}}\")].sodViolationContext.violationCheckResult.violatedPolicies[0].id"
+                        }
+                    ]
+                },
+                "displayName": "Get SoD Policy",
+                "nextStep": "Compare Strings",
+                "type": "Mutation"
+            },
+            "End Step - Success": {
+                "displayName": "End Workflow",
+                "type": "success"
+            },
+            "HTTP Request": {
+                "actionId": "sp:http",
+                "attributes": {
+                    "authenticationType": "OAuth",
+                    "method": "get",
+                    "oAuthClientId": "%%CLIENT_ID%%",
+                    "oAuthCredentialLocation": "oAuthInBody",
+                    "oAuthTokenUrl": "https://partner8943.identitynow-demo.com/oauth/token",
+                    "url": "https://partner8943.identitynow-demo.com/v3/access-request-status",
+                    "urlParams": {
+                        "requested-for": "{{$.trigger.requestedFor.id}}"
+                    }
+                },
+                "description": "/beta/access-request-status",
+                "displayName": "Get Access Request Status",
+                "nextStep": "Define Variable",
+                "type": "action",
+                "versionNumber": 2
+            },
+            "HTTP Request 1": {
+                "actionId": "sp:http",
+                "attributes": {
+                    "authenticationType": "OAuth",
+                    "jsonRequestBody": {
+                        "output": {
+                            "id": "",
+                            "name": "",
+                            "type": ""
+                        },
+                        "secret": "{{$.trigger._metadata.secret}}"
+                    },
+                    "method": "post",
+                    "oAuthClientId": "%%CLIENT_ID%%",
+                    "oAuthCredentialLocation": "oAuthInBody",
+                    "oAuthTokenUrl": "https://partner8943.identitynow-demo.com/oauth/token",
+                    "requestContentType": "json",
+                    "url.$": "$.trigger._metadata.callbackURL"
+                },
+                "displayName": "No Approvals",
+                "nextStep": "End Step - Success",
+                "type": "action",
+                "versionNumber": 2
+            },
+            "HTTP Request 2": {
+                "actionId": "sp:http",
+                "attributes": {
+                    "authenticationType": "OAuth",
+                    "jsonRequestBody": {
+                        "output": {
+                            "id": "30a94434-3fab-4eef-9b51-b4cf3a5a0c53",
+                            "name": "SOD Violation Team",
+                            "type": "GOVERNANCE_GROUP"
+                        },
+                        "secret": "{{$.trigger._metadata.secret}}"
+                    },
+                    "method": "post",
+                    "oAuthClientId": "%%CLIENT_ID%%",
+                    "oAuthCredentialLocation": "oAuthInBody",
+                    "oAuthTokenUrl": "https://partner8943.identitynow-demo.com/oauth/token",
+                    "requestContentType": "json",
+                    "url.$": "$.trigger._metadata.callbackURL"
+                },
+                "displayName": "Add New Approval",
+                "nextStep": "End Step - Success",
+                "type": "action",
+                "versionNumber": 2
+            }
+        }
+    },
+    "owner": {
+        "type": "IDENTITY",
+        "name": "rcgalvez"
+    },
+    "trigger": {
+        "displayName": "Access Request Dynamic Approver",
+        "type": "EXTERNAL",
+        "attributes": {
+            "clientId": "37e079b6-ff9b-44e2-8a12-fb636ec15607",
+            "description": "External Trigger Called by the ETS Access Request Dynamic Approver",
+            "id": "idn:external-http",
+            "integrationId": null,
+            "url": "/beta/workflows/execute/external/SoD Additional Approval Raul"
+        }
+    },
+    "name": "SoD Additional Approval Raul",
+    "description": "SoD Additional Approval",
+    "executionCount": 0,
+    "failureCount": 0,
+    "enabled": false
+}

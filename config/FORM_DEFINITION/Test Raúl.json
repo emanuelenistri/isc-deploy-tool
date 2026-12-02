@@ -1,0 +1,133 @@
+{
+    "name": "Test Raúl",
+    "description": "Prueba",
+    "owner": {
+        "type": "IDENTITY",
+        "name": "rcgalvez"
+    },
+    "formInput": [
+        {
+            "id": "nombreUsuario",
+            "type": "STRING",
+            "label": "Nombre usuario",
+            "description": ""
+        }
+    ],
+    "formElements": [
+        {
+            "id": "1286282515983",
+            "elementType": "SECTION",
+            "config": {
+                "alignment": "LEFT",
+                "description": "Inserte los datos de usuario aqui",
+                "formElements": [
+                    {
+                        "config": {
+                            "default": "",
+                            "description": "",
+                            "helpText": "Nombre del usuario (id)",
+                            "label": "Nombre de usuario",
+                            "placeholder": "",
+                            "required": true
+                        },
+                        "elementType": "TEXT",
+                        "id": "142499033072",
+                        "key": "id",
+                        "validations": [
+                            {
+                                "validationType": "REQUIRED"
+                            }
+                        ]
+                    },
+                    {
+                        "config": {
+                            "default": "",
+                            "description": "",
+                            "helpText": "Nombre de pila (nombre)",
+                            "label": "Nombre",
+                            "placeholder": "",
+                            "required": true
+                        },
+                        "elementType": "TEXT",
+                        "id": "457464910030",
+                        "key": "nombre",
+                        "validations": [
+                            {
+                                "validationType": "REQUIRED"
+                            }
+                        ]
+                    },
+                    {
+                        "config": {
+                            "default": "",
+                            "description": "",
+                            "helpText": "Apellido",
+                            "label": "Apellido",
+                            "placeholder": "",
+                            "required": true
+                        },
+                        "elementType": "TEXT",
+                        "id": "1297003800090",
+                        "key": "apellido",
+                        "validations": [
+                            {
+                                "validationType": "REQUIRED"
+                            }
+                        ]
+                    },
+                    {
+                        "config": {
+                            "default": "",
+                            "description": "",
+                            "helpText": "El correo electronico",
+                            "label": "Correo",
+                            "placeholder": "",
+                            "required": true
+                        },
+                        "elementType": "EMAIL",
+                        "id": "217581104803",
+                        "key": "correo",
+                        "validations": [
+                            {
+                                "validationType": "EMAIL"
+                            },
+                            {
+                                "validationType": "REQUIRED"
+                            }
+                        ]
+                    },
+                    {
+                        "config": {
+                            "default": "",
+                            "description": "",
+                            "helpText": "Documento de identificación del usuario",
+                            "label": "Documento de Identifiacion",
+                            "placeholder": "",
+                            "required": true
+                        },
+                        "elementType": "TEXT",
+                        "id": "777447571959",
+                        "key": "dni",
+                        "validations": [
+                            {
+                                "validationType": "REQUIRED"
+                            },
+                            {
+                                "config": {
+                                    "message": "DNI/NIE no válido",
+                                    "regex": "^([0-9]{8}|[XYZ][0-9]{7})[TRWAGMYFPDXBNJZSQVHLCKE]$"
+                                },
+                                "validationType": "REGEX"
+                            }
+                        ]
+                    }
+                ],
+                "label": "Datos de usuario",
+                "labelStyle": "h2",
+                "showLabel": true
+            },
+            "validations": []
+        }
+    ],
+    "formConditions": []
+}

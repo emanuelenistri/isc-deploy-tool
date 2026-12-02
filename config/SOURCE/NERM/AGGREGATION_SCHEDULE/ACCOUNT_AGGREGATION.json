@@ -1,0 +1,5 @@
+{
+    "type": "ACCOUNT_AGGREGATION",
+    "cronExpression": "0 0 12 ? * 2",
+    "config": null
+}

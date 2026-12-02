@@ -1,0 +1,89 @@
+{
+    "nativeObjectType": "adminConsentedPermission",
+    "identityAttribute": "id",
+    "displayAttribute": "displayName",
+    "hierarchyAttribute": null,
+    "includePermissions": false,
+    "features": [],
+    "configuration": {},
+    "attributes": [
+        {
+            "name": "displayName",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": "The display name for the admin consented permission",
+            "isMulti": false,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+        },
+        {
+            "name": "spn_description",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": "Description of service principal",
+            "isMulti": false,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+        },
+        {
+            "name": "permission_description",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": "Description of admin consented permission",
+            "isMulti": false,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+        },
+        {
+            "name": "id",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": "The unique identifier for the admin consented permission",
+            "isMulti": false,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+        },
+        {
+            "name": "type",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": "Allowed types for admin consented permission",
+            "isMulti": false,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+        },
+        {
+            "name": "isEnabled",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": "States whether the admin consented permission is enabled or not",
+            "isMulti": false,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+        },
+        {
+            "name": "value",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": "Value of the admin consented permission",
+            "isMulti": false,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+        }
+    ],
+    "name": "adminConsentedPermission"
+}

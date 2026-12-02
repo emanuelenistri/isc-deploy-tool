@@ -1,0 +1,16 @@
+{
+    "name": "Z_concat Oficina + -00",
+    "type": "concat",
+    "attributes": {
+        "values": [
+            {
+                "attributes": {
+                    "name": "assignedOffice"
+                },
+                "type": "identityAttribute"
+            },
+            "-00"
+        ]
+    },
+    "internal": false
+}

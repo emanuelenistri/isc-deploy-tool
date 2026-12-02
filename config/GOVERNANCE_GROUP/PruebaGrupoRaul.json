@@ -1,0 +1,12 @@
+{
+    "description": "Prueba",
+    "owner": {
+        "displayName": "rcgalvez rcgalvez",
+        "emailAddress": "rcgalvez@sia.es",
+        "type": "IDENTITY",
+        "name": "rcgalvez"
+    },
+    "memberCount": 2,
+    "connectionCount": 0,
+    "name": "PruebaGrupoRaul"
+}

@@ -1,0 +1,86 @@
+{
+    "subtypeId": null,
+    "name": "Account",
+    "description": null,
+    "usageType": "CREATE",
+    "fields": [
+        {
+            "name": "User Name",
+            "transform": {
+                "type": "identityAttribute",
+                "attributes": {
+                    "name": "uid"
+                }
+            },
+            "attributes": {},
+            "isRequired": true,
+            "type": "string",
+            "isMultiValued": false
+        },
+        {
+            "name": "First Name",
+            "transform": {
+                "type": "identityAttribute",
+                "attributes": {
+                    "name": "firstname"
+                }
+            },
+            "attributes": {},
+            "isRequired": true,
+            "type": "string",
+            "isMultiValued": false
+        },
+        {
+            "name": "Last Name",
+            "transform": {
+                "type": "identityAttribute",
+                "attributes": {
+                    "name": "lastname"
+                }
+            },
+            "attributes": {},
+            "isRequired": true,
+            "type": "string",
+            "isMultiValued": false
+        },
+        {
+            "name": "Display Name",
+            "transform": {
+                "type": "identityAttribute",
+                "attributes": {
+                    "name": "displayName"
+                }
+            },
+            "attributes": {},
+            "isRequired": true,
+            "type": "string",
+            "isMultiValued": false
+        },
+        {
+            "name": "Email",
+            "transform": {
+                "type": "identityAttribute",
+                "attributes": {
+                    "name": "email"
+                }
+            },
+            "attributes": {},
+            "isRequired": true,
+            "type": "string",
+            "isMultiValued": false
+        },
+        {
+            "name": "User Type",
+            "transform": {
+                "type": "identityAttribute",
+                "attributes": {
+                    "name": "userType"
+                }
+            },
+            "attributes": {},
+            "isRequired": false,
+            "type": "string",
+            "isMultiValued": false
+        }
+    ]
+}

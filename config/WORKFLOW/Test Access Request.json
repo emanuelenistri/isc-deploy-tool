@@ -1,0 +1,33 @@
+{
+    "definition": {
+        "start": "Approve Access Request",
+        "steps": {
+            "Approve Access Request": {
+                "actionId": "sp:approve-request",
+                "attributes": {
+                    "approvalId.$": "$.trigger.accessRequestId",
+                    "comment": "Prueba"
+                },
+                "displayName": "",
+                "type": "action",
+                "versionNumber": 1
+            }
+        }
+    },
+    "owner": {
+        "type": "IDENTITY",
+        "name": "cjoglar"
+    },
+    "trigger": {
+        "type": "AccessRequestTrigger",
+        "attributes": {
+            "id": "idn:access-request-trigger",
+            "integrationId": null
+        }
+    },
+    "name": "Test Access Request",
+    "description": "",
+    "executionCount": 0,
+    "failureCount": 0,
+    "enabled": false
+}

@@ -1,0 +1,58 @@
+{
+    "name": "emailExternoConditional",
+    "type": "conditional",
+    "attributes": {
+        "requiresPeriodicRefresh": "true",
+        "expression": "$username eq cnavarro",
+        "positiveCondition": "rcgalvez@minsait.com",
+        "negativeCondition": "$emailOriginal",
+        "username": {
+            "type": "identityAttribute",
+            "attributes": {
+                "name": "uid"
+            }
+        },
+        "emailOriginal": {
+            "type": "concat",
+            "attributes": {
+                "values": [
+                    {
+                        "type": "firstValid",
+                        "attributes": {
+                            "values": [
+                                {
+                                    "type": "accountAttribute",
+                                    "attributes": {
+                                        "sourceName": "BCC-Source-Internal",
+                                        "attributeName": "name"
+                                    }
+                                },
+                                {
+                                    "type": "accountAttribute",
+                                    "attributes": {
+                                        "sourceName": "BCC-Source-External",
+                                        "attributeName": "name"
+                                    }
+                                },
+                                {
+                                    "type": "identityAttribute",
+                                    "attributes": {
+                                        "name": "dni"
+                                    }
+                                }
+                            ]
+                        }
+                    },
+                    "@",
+                    {
+                        "type": "reference",
+                        "attributes": {
+                            "id": "emailDomain"
+                        }
+                    }
+                ]
+            }
+        }
+    },
+    "internal": false
+}

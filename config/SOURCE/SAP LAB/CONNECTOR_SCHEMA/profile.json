@@ -1,0 +1,78 @@
+{
+    "nativeObjectType": "profile",
+    "identityAttribute": "ID",
+    "displayAttribute": "Name",
+    "hierarchyAttribute": null,
+    "includePermissions": false,
+    "features": [],
+    "configuration": {},
+    "attributes": [
+        {
+            "name": "ID",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": "Profile Name along with its Description",
+            "isMulti": false,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+        },
+        {
+            "name": "Name",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": "The Profile's name",
+            "isMulti": false,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+        },
+        {
+            "name": "Type",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": "The Profile's type",
+            "isMulti": false,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+        },
+        {
+            "name": "Description",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": "A description of the Profile",
+            "isMulti": false,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+        },
+        {
+            "name": "Subsystem",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": "System Name for CUA System Aggregation",
+            "isMulti": false,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+        },
+        {
+            "name": "Child Profiles",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": "A list of sub-profiles",
+            "isMulti": true,
+            "isEntitlement": true,
+            "isGroup": false,
+            "isManaged": false
+        }
+    ],
+    "name": "profile"
+}

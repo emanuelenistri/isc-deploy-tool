@@ -1,0 +1,31 @@
+{
+    "name": "modify",
+    "type": "concat",
+    "attributes": {
+        "values": [
+            "Modificado por IDM: ",
+            {
+                "type": "firstValid",
+                "attributes": {
+                    "values": [
+                        {
+                            "type": "accountAttribute",
+                            "attributes": {
+                                "sourceName": "BCC-Source-Internal",
+                                "attributeName": "modifyDate"
+                            }
+                        },
+                        {
+                            "type": "accountAttribute",
+                            "attributes": {
+                                "sourceName": "BCC-Source-External",
+                                "attributeName": "modifyDate"
+                            }
+                        }
+                    ]
+                }
+            }
+        ]
+    },
+    "internal": false
+}

@@ -1,0 +1,39 @@
+{
+    "name": "Test",
+    "description": null,
+    "owner": {
+        "type": "IDENTITY",
+        "name": "cjoglar"
+    },
+    "entitlements": [],
+    "accessProfiles": [
+        {
+            "type": "ACCESS_PROFILE",
+            "name": "Default All Employees"
+        }
+    ],
+    "membership": null,
+    "legacyMembershipInfo": null,
+    "enabled": true,
+    "requestable": true,
+    "accessRequestConfig": {
+        "commentsRequired": false,
+        "denialCommentsRequired": false,
+        "approvalSchemes": [],
+        "reauthorizationRequired": false,
+        "requireEndDate": false,
+        "maxPermittedAccessDuration": null,
+        "formDefinitionId": null
+    },
+    "revocationRequestConfig": {
+        "approvalSchemes": []
+    },
+    "segments": [],
+    "dimensional": false,
+    "dimensionRefs": [],
+    "accessModelMetadata": {
+        "attributes": []
+    },
+    "additionalOwners": [],
+    "privilegeLevel": null
+}

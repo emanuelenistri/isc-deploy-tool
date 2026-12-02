@@ -1,0 +1,156 @@
+{
+    "definition": {
+        "start": "Get List of Identities 1",
+        "steps": {
+            "End Step - Success 2": {
+                "displayName": "",
+                "type": "success"
+            },
+            "Get List of Identities 1": {
+                "actionId": "sp:get-identities",
+                "attributes": {
+                    "inputManagedBy": null,
+                    "inputManagerOf.$": "$.trigger.attributes.firstname",
+                    "inputQuery": "@accounts(source.name:\"BCC-Source-External\")",
+                    "searchBy": "searchQuery"
+                },
+                "displayName": "",
+                "nextStep": "Loop",
+                "type": "action",
+                "versionNumber": 2
+            },
+            "Loop": {
+                "actionId": "sp:loop:iterator",
+                "attributes": {
+                    "context.$": "",
+                    "input.$": "$.getListOfIdentities1.identities",
+                    "start": "Define Variable 1",
+                    "steps": {
+                        "Compare Strings": {
+                            "choiceList": [
+                                {
+                                    "comparator": "StringEquals",
+                                    "nextStep": "Send Email",
+                                    "variableA.$": "$.defineVariable1.prueba",
+                                    "variableB.$": "$.getIdentity1.attributes.firstname"
+                                }
+                            ],
+                            "defaultStep": "Send Email 1",
+                            "displayName": "",
+                            "type": "choice"
+                        },
+                        "Define Variable 1": {
+                            "attributes": {
+                                "id": "sp:define-variable",
+                                "variables": [
+                                    {
+                                        "description": "",
+                                        "name": "firstname_variable",
+                                        "transforms": [],
+                                        "variableA.$": "$.trigger.attributes.firstname"
+                                    },
+                                    {
+                                        "description": "",
+                                        "name": "prueba",
+                                        "transforms": [],
+                                        "variableA": "Sia_test12"
+                                    }
+                                ]
+                            },
+                            "displayName": "",
+                            "nextStep": "Get Identity 1",
+                            "type": "Mutation"
+                        },
+                        "End Step - Success": {
+                            "displayName": "",
+                            "type": "success"
+                        },
+                        "End Step - Success 1": {
+                            "displayName": "",
+                            "type": "success"
+                        },
+                        "Get Identity 1": {
+                            "actionId": "sp:get-identity",
+                            "attributes": {
+                                "id.$": "$.loop.loopInput.id"
+                            },
+                            "description": null,
+                            "displayName": "",
+                            "nextStep": "Compare Strings",
+                            "type": "action",
+                            "versionNumber": 2
+                        },
+                        "Send Email": {
+                            "actionId": "sp:send-email",
+                            "attributes": {
+                                "body": "Ya existía",
+                                "context": {},
+                                "from.$": "",
+                                "recipientEmailList": [
+                                    "mgmontejo@sia.es",
+                                    "smenendezp@sia.es"
+                                ],
+                                "subject": null
+                            },
+                            "displayName": "",
+                            "nextStep": "End Step - Success",
+                            "type": "action",
+                            "versionNumber": 2
+                        },
+                        "Send Email 1": {
+                            "actionId": "sp:send-email",
+                            "attributes": {
+                                "body": "No existía",
+                                "context": {},
+                                "from.$": "",
+                                "recipientEmailList": [
+                                    "mgmontejo@sia.es",
+                                    "smenendezp@sia.es"
+                                ],
+                                "subject": null
+                            },
+                            "displayName": "",
+                            "nextStep": "End Step - Success 1",
+                            "type": "action",
+                            "versionNumber": 2
+                        }
+                    }
+                },
+                "displayName": "",
+                "nextStep": "End Step - Success 2",
+                "type": "action",
+                "versionNumber": 1
+            }
+        }
+    },
+    "owner": {
+        "type": "IDENTITY",
+        "name": "mgmontejo"
+    },
+    "trigger": {
+        "type": "EVENT",
+        "mode": "basic",
+        "attributes": {
+            "filter.$": "$.attributes[?(@.firstname == \"Sia_test12\")]",
+            "filterDefinition": {
+                "conditions": [
+                    {
+                        "operator": "==",
+                        "path": "firstname",
+                        "type": "string",
+                        "value": "Sia_test12"
+                    }
+                ],
+                "logic": "and",
+                "path": "attributes"
+            },
+            "id": "idn:identity-created",
+            "integrationId": null
+        }
+    },
+    "name": "PruebaMarcos_desactivarCicloVida",
+    "description": "",
+    "executionCount": 0,
+    "failureCount": 0,
+    "enabled": false
+}

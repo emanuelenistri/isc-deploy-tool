@@ -1,0 +1,83 @@
+{
+    "definition": {
+        "start": "Compare Strings",
+        "steps": {
+            "Compare Strings": {
+                "choiceList": [
+                    {
+                        "comparator": "StringEquals",
+                        "nextStep": "Get Accounts",
+                        "variableA.$": "$.trigger.changes[?(@.attribute===\"cloudLifecycleState\")].newValue",
+                        "variableB": "baja"
+                    }
+                ],
+                "defaultStep": "End Step - Success",
+                "displayName": "",
+                "type": "choice"
+            },
+            "End Step - Success": {
+                "displayName": "",
+                "type": "success"
+            },
+            "End Step - Success 2": {
+                "displayName": "",
+                "type": "success"
+            },
+            "Get Accounts": {
+                "actionId": "sp:get-accounts",
+                "attributes": {
+                    "filterCriteria": "sourceId",
+                    "getAccountsBy": "specificIdentity",
+                    "identity.$": "$.trigger.identity.id",
+                    "operator": "eq",
+                    "value": null
+                },
+                "displayName": "",
+                "nextStep": "Manage Accounts",
+                "type": "action",
+                "versionNumber": 1
+            },
+            "Manage Accounts": {
+                "actionId": "sp:manage-account",
+                "attributes": {
+                    "accountIds.$": "$.getAccounts.accounts[?(@.sourceName == \"Active Directory LAB SIA\")].id",
+                    "operation": "disable"
+                },
+                "displayName": "",
+                "nextStep": "End Step - Success 2",
+                "type": "action",
+                "versionNumber": 1
+            }
+        }
+    },
+    "owner": {
+        "type": "IDENTITY",
+        "name": "mgmontejo"
+    },
+    "trigger": {
+        "type": "EVENT",
+        "mode": "basic",
+        "attributes": {
+            "filter.$": "$.changes[?(@.attribute == \"cloudLifecycleState\")]",
+            "filterDefinition": {
+                "conditions": [
+                    {
+                        "operator": "==",
+                        "path": "attribute",
+                        "type": "string",
+                        "value": "cloudLifecycleState"
+                    }
+                ],
+                "logic": "and",
+                "path": "changes"
+            },
+            "id": "idn:identity-attributes-changed",
+            "integrationId": null
+        }
+    },
+    "name": "Prueba deshabilitar una cuenta",
+    "description": "",
+    "executionCount": 0,
+    "failureCount": 0,
+    "enabled": false
+}

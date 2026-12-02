@@ -1,0 +1,86 @@
+{
+    "definition": {
+        "start": "Get Identity",
+        "steps": {
+            "End Step - Success": {
+                "actionId": "sp:operator-success",
+                "displayName": "",
+                "type": "success"
+            },
+            "Form": {
+                "actionId": "sp:forms",
+                "attributes": {
+                    "formDefinitionId": "Test Formulario Modificación 2",
+                    "inputForForm_apellido.$": "$.getIdentity.attributes.firstname",
+                    "inputForForm_correo.$": "$.getIdentity.attributes.email",
+                    "inputForForm_nif.$": "$.getIdentity.attributes.dni",
+                    "inputForForm_nombre.$": "$.getIdentity.attributes.firstname",
+                    "recipient.$": "$.trigger.submittedBy.id"
+                },
+                "displayName": "",
+                "nextStep": "HTTP Request",
+                "type": "action",
+                "versionNumber": 1
+            },
+            "Get Identity": {
+                "actionId": "sp:get-identity",
+                "attributes": {
+                    "id.$": "$.trigger.formData.username"
+                },
+                "displayName": "",
+                "nextStep": "Form",
+                "type": "action",
+                "versionNumber": 2
+            },
+            "HTTP Request": {
+                "actionId": "sp:http",
+                "attributes": {
+                    "jsonRequestBody.$": "$.getIdentity.attributes.firstname",
+                    "method": "post",
+                    "param_authenticationRef": "oauth",
+                    "param_oauth": {
+                        "mapping": {
+                            "auth_client_id": "clientId",
+                            "auth_client_secret": "clientSecret",
+                            "auth_credential_location": "credentialLocation",
+                            "auth_token_url": "tokenURL"
+                        },
+                        "paramType": "1.4"
+                    },
+                    "param_oauth_scopes": {
+                        "mapping": {
+                            "auth_scopes": "scopes"
+                        },
+                        "paramType": "3.1"
+                    },
+                    "requestContentType": "json",
+                    "requestHeaders": {},
+                    "url": "https://partner8943.api.identitynow-demo.com/v2025/accounts"
+                },
+                "displayName": "",
+                "nextStep": "End Step - Success",
+                "type": "action",
+                "versionNumber": 3
+            }
+        }
+    },
+    "owner": {
+        "type": "IDENTITY",
+        "name": "rcgalvez"
+    },
+    "trigger": {
+        "type": "EVENT",
+        "mode": "basic",
+        "attributes": {
+            "filter.$": "$[?(@.formDefinitionId == 'Test Formulario Moficiación')]",
+            "formDefinitionId": "Test Formulario Moficiación",
+            "id": "sp:form-submitted",
+            "integrationId": null
+        }
+    },
+    "name": "Test Raul Formularios Modificacion",
+    "description": "Workflow para modificar usuarios cuando se lance un formulario",
+    "executionCount": 0,
+    "failureCount": 0,
+    "enabled": false
+}

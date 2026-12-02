@@ -1,0 +1,50 @@
+{
+    "description": "This rule is used by the JDBC connector to build a map representation of the Resultset",
+    "type": "JDBCBuildMap",
+    "signature": {
+        "input": [
+            {
+                "name": "log",
+                "description": "The log object associated with the SailPointContext.",
+                "type": null
+            },
+            {
+                "name": "context",
+                "description": "A sailpoint.api.SailPointContext object that can be used to query the database if necessary.",
+                "type": null
+            },
+            {
+                "name": "application",
+                "description": "The application whose data file is being processed.",
+                "type": null
+            },
+            {
+                "name": "state",
+                "description": "A Map containing state information.",
+                "type": null
+            },
+            {
+                "name": "result",
+                "description": "The ResultSet from database.",
+                "type": null
+            },
+            {
+                "name": "connection",
+                "description": "A connection object to connect to database.",
+                "type": null
+            }
+        ],
+        "output": {
+            "name": "map",
+            "description": "A Map of the resource object assembled from the data.",
+            "type": null
+        }
+    },
+    "sourceCode": {
+        "version": "1.0"
+    },
+    "attributes": {
+        "sourceVersion": "1.0"
+    },
+    "name": "BCC-JDBC-Map-ZTabla"
+}

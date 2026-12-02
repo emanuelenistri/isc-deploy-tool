@@ -1,0 +1,11 @@
+{
+    "name": "managerUID",
+    "type": "rule",
+    "attributes": {
+        "name": "Cloud Services Deployment Utility",
+        "operation": "getReferenceIdentityAttribute",
+        "uid": "manager",
+        "attributeName": "dn"
+    },
+    "internal": false
+}

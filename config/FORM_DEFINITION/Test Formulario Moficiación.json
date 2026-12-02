@@ -1,0 +1,57 @@
+{
+    "name": "Test Formulario Moficiación",
+    "description": "Formulario para modificar usuarios",
+    "owner": {
+        "type": "IDENTITY",
+        "name": "rcgalvez"
+    },
+    "formInput": [],
+    "formElements": [
+        {
+            "id": "198110064673",
+            "elementType": "SECTION",
+            "config": {
+                "alignment": "LEFT",
+                "description": "",
+                "formElements": [
+                    {
+                        "config": {
+                            "dataSource": {
+                                "config": {
+                                    "aggregationBucketField": "attributes.uid",
+                                    "indices": [
+                                        "identities"
+                                    ],
+                                    "query": "*"
+                                },
+                                "dataSourceType": "SEARCH"
+                            },
+                            "forceSelect": true,
+                            "helpText": "",
+                            "label": "Nombre de usuario",
+                            "maximum": 1,
+                            "placeholder": "",
+                            "required": true
+                        },
+                        "elementType": "SELECT",
+                        "id": "664375729740",
+                        "key": "username",
+                        "validations": [
+                            {
+                                "validationType": "DATA_SOURCE"
+                            },
+                            {
+                                "validationType": "REQUIRED"
+                            }
+                        ]
+                    }
+                ],
+                "label": "Datos del usuario",
+                "labelStyle": "h2",
+                "showLabel": true
+            },
+            "validations": []
+        }
+    ],
+    "formConditions": []
+}

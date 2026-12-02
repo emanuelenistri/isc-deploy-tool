@@ -1,0 +1,34 @@
+{
+    "nativeObjectType": "ContractualUserType",
+    "identityAttribute": "User Type Id",
+    "displayAttribute": "Name",
+    "hierarchyAttribute": null,
+    "includePermissions": false,
+    "features": [],
+    "configuration": {},
+    "attributes": [
+        {
+            "name": "User Type Id",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": "User Type Id or License ID",
+            "isMulti": false,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+        },
+        {
+            "name": "Name",
+            "nativeName": null,
+            "type": "STRING",
+            "schema": null,
+            "description": "License Description",
+            "isMulti": false,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false
+        }
+    ],
+    "name": "contractualusertype"
+}

@@ -1,0 +1,7 @@
+
+			
+				import sailpoint.thunderbolt.service.ConnectorService;
+
+				return ConnectorService.applyStandardFlatFileCustomizations(context, application, connector, object);
+			
+		

@@ -1,0 +1,76 @@
+{
+    "definition": {
+        "start": "Send Email",
+        "steps": {
+            "End Step - Success": {
+                "actionId": "sp:operator-success",
+                "displayName": "",
+                "type": "success"
+            },
+            "HTTP Request": {
+                "actionId": "sp:http",
+                "attributes": {
+                    "authenticationType": "OAuth",
+                    "jsonPatchRequestBody": null,
+                    "jsonRequestBody": {
+                        "output": {
+                            "id": "826cf702-2147-47aa-845c-4eaaa9df3f2f",
+                            "name": "Test CJP",
+                            "type": "GOVERNANCE_GROUP"
+                        },
+                        "secret": "{{$.trigger._metadata.secret}}"
+                    },
+                    "method": "post",
+                    "oAuthClientId": "cdcc941bb12042709244f2d924227e91",
+                    "oAuthClientSecret": "",
+                    "oAuthCredentialLocation": "oAuthInHeader",
+                    "oAuthTokenUrl": "https://partner8943.api.identitynow-demo.com/oauth/token",
+                    "requestContentType": "json",
+                    "requestHeaders": {
+                        "content-type": "application/json"
+                    },
+                    "url.$": "$.trigger._metadata.callbackURL"
+                },
+                "displayName": "",
+                "nextStep": "End Step - Success",
+                "type": "action",
+                "versionNumber": 2
+            },
+            "Send Email": {
+                "actionId": "sp:send-email",
+                "attributes": {
+                    "body": "<p>${body}</p>\n<p>{{$.trigger._metadata.callbackURL}}</p>\n<p>{{$.trigger}}</p>",
+                    "context": {
+                        "body.$": "$"
+                    },
+                    "from": null,
+                    "recipientEmailList": [
+                        "cjoglar@minsait.com"
+                    ],
+                    "replyTo": null,
+                    "subject": "Test"
+                },
+                "displayName": "",
+                "nextStep": "HTTP Request",
+                "type": "action",
+                "versionNumber": 2
+            }
+        }
+    },
+    "owner": {
+        "type": "IDENTITY",
+        "name": "cjoglar"
+    },
+    "trigger": {
+        "type": "EXTERNAL",
+        "attributes": {
+            "id": "idn:external-http",
+            "integrationId": null
+        }
+    },
+    "name": "Copy of Dynamic Approval Dani",
+    "description": "Prueba",
+    "executionCount": 0,
+    "failureCount": 0,
+    "enabled": false
+}

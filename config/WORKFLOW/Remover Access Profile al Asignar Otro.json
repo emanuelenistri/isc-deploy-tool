@@ -1,0 +1,54 @@
+{
+    "definition": {
+        "start": "Get Access",
+        "steps": {
+            "End Step - Success": {
+                "displayName": "",
+                "type": "success"
+            },
+            "Get Access": {
+                "actionId": "sp:access:get",
+                "attributes": {
+                    "accessprofiles": true,
+                    "entitlements": false,
+                    "getAccessBy": "specificIdentity",
+                    "identityToReturn.$": "$.trigger.requestedFor.id",
+                    "roles": false
+                },
+                "displayName": "Obtener Access Profiles Actuales",
+                "nextStep": "Remove Access",
+                "type": "action",
+                "versionNumber": 1
+            },
+            "Remove Access": {
+                "actionId": "sp:access:manage",
+                "attributes": {
+                    "addIdentities.$": "$.trigger.requestedFor.id",
+                    "comments": "Removiendo access profile anterior debido a nueva asignación",
+                    "requestType": "REVOKE_ACCESS",
+                    "requestedItems.$": "$.getAccess"
+                },
+                "displayName": "Remover Access Profile Anterior",
+                "nextStep": "End Step - Success",
+                "type": "action",
+                "versionNumber": 1
+            }
+        }
+    },
+    "owner": {
+        "type": "IDENTITY",
+        "name": "cjoglar"
+    },
+    "trigger": {
+        "type": "EVENT",
+        "attributes": {
+            "id": "idn:access-request-post-approval",
+            "integrationId": null
+        }
+    },
+    "name": "Remover Access Profile al Asignar Otro",
+    "description": "Workflow que remueve un access profile cuando se asigna otro mediante una petición de acceso",
+    "executionCount": 0,
+    "failureCount": 0,
+    "enabled": false
+}

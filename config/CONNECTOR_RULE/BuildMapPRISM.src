@@ -1,0 +1,26 @@
+
+import sailpoint.connector.JDBCConnector;
+import sailpoint.connector.Connector;
+import java.util.HashMap;
+
+
+HashMap map = JDBCConnector.buildMapFromResultSet(result);
+if (schema.getObjectType().compareTo(Connector.TYPE_ACCOUNT) == 0) {
+    String active = map.get("status");
+    if (active.equals("A")) {
+        map.put("IIQDisabled", false);
+        } else {
+        map.put("IIQDisabled", true);
+    }
+
+    String locked = map.get("locked");
+    if (locked.equals("N")) {
+        map.put("IIQLocked", false);
+        } else {
+        map.put("IIQLocked", true);
+    }
+
+} else if (schema.getObjectType().compareTo(Connector.TYPE_GROUP) == 0) {
+    // Handle Groups here...    
+}
+return map;

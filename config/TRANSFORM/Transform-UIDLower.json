@@ -1,0 +1,40 @@
+{
+    "name": "Transform-UIDLower",
+    "type": "conditional",
+    "attributes": {
+        "expression": "$userId eq nulo",
+        "positiveCondition": "$userIdCalculado",
+        "negativeCondition": "$userId",
+        "userId": {
+            "type": "firstValid",
+            "attributes": {
+                "values": [
+                    {
+                        "type": "upper",
+                        "attributes": {
+                            "input": {
+                                "type": "identityAttribute",
+                                "attributes": {
+                                    "name": "uid"
+                                }
+                            }
+                        }
+                    },
+                    "nulo"
+                ]
+            }
+        },
+        "userIdCalculado": {
+            "type": "upper",
+            "attributes": {
+                "input": {
+                    "attributes": {
+                        "id": "displayName"
+                    },
+                    "type": "reference"
+                }
+            }
+        }
+    },
+    "internal": false
+}

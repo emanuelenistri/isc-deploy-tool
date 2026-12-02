@@ -1,0 +1,15 @@
+{
+    "attributeAssignments": [
+        {
+            "complex": false,
+            "property": "name",
+            "operation": "EQ",
+            "value": "name",
+            "ignoreCase": false,
+            "matchMode": null,
+            "filterString": null,
+            "sequence": 1
+        }
+    ],
+    "name": "SQL Server 01 Account Correlation Config"
+}

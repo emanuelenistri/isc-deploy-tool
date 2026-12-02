@@ -1,0 +1,399 @@
+{
+    "definition": {
+        "start": "Interactive Form",
+        "steps": {
+            "Compare Strings 2": {
+                "actionId": "sp:compare-strings",
+                "choiceList": [
+                    {
+                        "comparator": "StringEquals",
+                        "nextStep": "End Step - Success",
+                        "variableA.$": "$.defineVariable2.patchBody",
+                        "variableB": ""
+                    }
+                ],
+                "defaultStep": "Compare Strings 3",
+                "displayName": "Compare Strings (No Changes)",
+                "type": "choice"
+            },
+            "Compare Strings 3": {
+                "actionId": "sp:compare-strings",
+                "choiceList": [
+                    {
+                        "comparator": "StringEquals",
+                        "nextStep": "HTTP Request 3",
+                        "variableA.$": "$.defineVariable2.patchBody.op",
+                        "variableB": "add"
+                    }
+                ],
+                "defaultStep": "HTTP Request 1",
+                "displayName": "Compare Strings (Single Operation)",
+                "type": "choice"
+            },
+            "Define Variable 2": {
+                "actionId": "sp:define-variable",
+                "attributes": {
+                    "id": "sp:define-variable",
+                    "variables": [
+                        {
+                            "description": "Collects valid structured JSON Patch operations as an array",
+                            "name": "patchBody",
+                            "transforms": [],
+                            "variableA.$": "$.loop.loopOutput.successfulItems[?(@.defineVariable1.patchOperationString && @.defineVariable1.patchOperationString != 'SKIP')].defineVariable1.patchOperationObject"
+                        }
+                    ]
+                },
+                "displayName": "Define Variable (Build Patch Body)",
+                "nextStep": "Compare Strings 2",
+                "type": "Mutation"
+            },
+            "End Step - Success": {
+                "actionId": "sp:operator-success",
+                "displayName": "",
+                "type": "success"
+            },
+            "Get Identity": {
+                "actionId": "sp:get-identity",
+                "attributes": {
+                    "id.$": "$.interactiveForm.formData.selectedUser"
+                },
+                "description": "Retrieves the selected SL user identity",
+                "displayName": "",
+                "nextStep": "HTTP Request",
+                "type": "action",
+                "versionNumber": 2
+            },
+            "HTTP Request": {
+                "actionId": "sp:http",
+                "attributes": {
+                    "method": "get",
+                    "param_authenticationRef": "oauth",
+                    "param_oauth": {
+                        "mapping": {
+                            "auth_client_id": "clientId",
+                            "auth_client_secret": "clientSecret",
+                            "auth_credential_location": "credentialLocation",
+                            "auth_token_url": "tokenURL"
+                        },
+                        "paramID": "SL-Parameter-APISailPointOAuth2Credentials",
+                        "paramType": "1.4",
+                        "refID": "106f3733-48f4-402d-b811-37965f17aa68"
+                    },
+                    "requestContentType": "json",
+                    "url": "https://partner8943.api.identitynow-demo.com/accounts/v1",
+                    "urlParams": {
+                        "filters": "identityId eq \"{{$.getIdentity.id}}\" and sourceId eq \"a57560a1baaa487f81ec2acfae52d0c0\""
+                    }
+                },
+                "description": "Retrieves the current attributes of the SL source account",
+                "displayName": "HTTP Request (Get SL Account)",
+                "nextStep": "Interactive Form 1",
+                "type": "action",
+                "versionNumber": 3
+            },
+            "HTTP Request 1": {
+                "actionId": "sp:http",
+                "attributes": {
+                    "jsonPatchRequestBody.$": "$.defineVariable2.patchBody",
+                    "method": "patch",
+                    "param_authenticationRef": "oauth",
+                    "param_oauth": {
+                        "mapping": {
+                            "auth_client_id": "clientId",
+                            "auth_client_secret": "clientSecret",
+                            "auth_credential_location": "credentialLocation",
+                            "auth_token_url": "tokenURL"
+                        },
+                        "paramID": "SL-Parameter-APISailPointOAuth2Credentials",
+                        "paramType": "1.4",
+                        "refID": "106f3733-48f4-402d-b811-37965f17aa68"
+                    },
+                    "requestContentType": "json-patch+json",
+                    "requestHeaders": {
+                        "Content-Type": "application/json-patch+json"
+                    },
+                    "url": "https://partner8943.api.identitynow-demo.com/accounts/v1/{{$.hTTPRequest.body[0].id}}"
+                },
+                "description": "Updates the modified attributes of the SL source account",
+                "displayName": "HTTP Request (Update Account)",
+                "nextStep": "End Step - Success",
+                "type": "action",
+                "versionNumber": 3
+            },
+            "HTTP Request 2": {
+                "actionId": "sp:http",
+                "attributes": {
+                    "method": "get",
+                    "param_authenticationRef": "oauth",
+                    "param_oauth": {
+                        "mapping": {
+                            "auth_client_id": "clientId",
+                            "auth_client_secret": "clientSecret",
+                            "auth_credential_location": "credentialLocation",
+                            "auth_token_url": "tokenURL"
+                        },
+                        "paramID": "SL-Parameter-APISailPointOAuth2Credentials",
+                        "paramType": "1.4",
+                        "refID": "106f3733-48f4-402d-b811-37965f17aa68"
+                    },
+                    "requestContentType": "json",
+                    "url": "https://partner8943.api.identitynow-demo.com/sources/v1/a57560a1baaa487f81ec2acfae52d0c0/schemas/c6f142eb39214eb78d23197f75ba8c92"
+                },
+                "description": "Retrieves the account schema attributes of the SL source",
+                "displayName": "HTTP Request (Get SL Schema)",
+                "nextStep": "Loop",
+                "type": "action",
+                "versionNumber": 3
+            },
+            "HTTP Request 3": {
+                "actionId": "sp:http",
+                "attributes": {
+                    "jsonPatchRequestBody": [
+                        {
+                            "op": "add",
+                            "path.$": "$.defineVariable2.patchBody.path",
+                            "value.$": "$.defineVariable2.patchBody.value"
+                        }
+                    ],
+                    "method": "patch",
+                    "param_authenticationRef": "oauth",
+                    "param_oauth": {
+                        "mapping": {
+                            "auth_client_id": "clientId",
+                            "auth_client_secret": "clientSecret",
+                            "auth_credential_location": "credentialLocation",
+                            "auth_token_url": "tokenURL"
+                        },
+                        "paramID": "SL-Parameter-APISailPointOAuth2Credentials",
+                        "paramType": "1.4",
+                        "refID": "106f3733-48f4-402d-b811-37965f17aa68"
+                    },
+                    "requestContentType": "json-patch+json",
+                    "requestHeaders": {
+                        "Content-Type": "application/json-patch+json"
+                    },
+                    "url": "https://partner8943.api.identitynow-demo.com/accounts/v1/{{$.hTTPRequest.body[0].id}}"
+                },
+                "description": "Updates the modified attributes of the SL source account",
+                "displayName": "HTTP Request (Update Account - Single Operation)",
+                "nextStep": "End Step - Success",
+                "type": "action",
+                "versionNumber": 3
+            },
+            "Interactive Form": {
+                "actionId": "sp:interactive-form",
+                "attributes": {
+                    "formDefinitionId": "SL-Form-SelectUser",
+                    "interactiveProcessId.$": "$.trigger.interactiveProcessId",
+                    "message": "<p>Select the existing SL existing user whose information you want to modify</p>",
+                    "ownerId.$": "$.trigger.launchedBy.id",
+                    "title": "Select User"
+                },
+                "displayName": "Interactive Form (Select User)",
+                "nextStep": "Get Identity",
+                "type": "action",
+                "versionNumber": 1
+            },
+            "Interactive Form 1": {
+                "actionId": "sp:interactive-form",
+                "attributes": {
+                    "formDefinitionId": "SL-Form-ModifyUser",
+                    "inputForForm_apellido.$": "$.hTTPRequest.body[0].attributes.apellido",
+                    "inputForForm_correo.$": "$.hTTPRequest.body[0].attributes.correo",
+                    "inputForForm_curentManager.$": "$.getIdentity.managerRef.name",
+                    "inputForForm_nif.$": "$.hTTPRequest.body[0].attributes.NIF",
+                    "inputForForm_nombre.$": "$.hTTPRequest.body[0].attributes.nombre",
+                    "inputForForm_userId.$": "$.hTTPRequest.body[0].attributes.id",
+                    "interactiveProcessId.$": "$.trigger.interactiveProcessId",
+                    "message": "<p>Review the current user information and modify only the fields you want to change</p>",
+                    "ownerId.$": "$.trigger.launchedBy.id",
+                    "title": "Modify User Information"
+                },
+                "description": "Displays the current user information and allows modifications",
+                "displayName": "Interactive Form (Modify User)",
+                "nextStep": "HTTP Request 2",
+                "type": "action",
+                "versionNumber": 1
+            },
+            "Loop": {
+                "actionId": "sp:loop:iterator",
+                "attributes": {
+                    "context.$": "$.interactiveForm1",
+                    "input.$": "$.hTTPRequest2.body.attributes",
+                    "start": "Compare Strings",
+                    "steps": {
+                        "Compare Strings": {
+                            "actionId": "sp:compare-strings",
+                            "choiceList": [
+                                {
+                                    "comparator": "StringEquals",
+                                    "nextStep": "End Step - Success 1",
+                                    "variableA.$": "$.loop.loopInput.name",
+                                    "variableB": "id"
+                                }
+                            ],
+                            "defaultStep": "Define Variable",
+                            "description": "Checks whether the attribute is the account identifier.",
+                            "displayName": "",
+                            "type": "choice"
+                        },
+                        "Compare Strings 1": {
+                            "actionId": "sp:compare-strings",
+                            "choiceList": [
+                                {
+                                    "comparator": "StringEquals",
+                                    "nextStep": "End Step - Success 3",
+                                    "variableA.$": "$.defineVariable.originalValue",
+                                    "variableB.$": "$.defineVariable.modifiedValue"
+                                }
+                            ],
+                            "defaultStep": "Define Variable 1",
+                            "description": "Compare Original and Modified Values of changed atrributtes",
+                            "displayName": "Compare Strings (Original and modified values)",
+                            "type": "choice"
+                        },
+                        "Define Variable": {
+                            "actionId": "sp:define-variable",
+                            "attributes": {
+                                "id": "sp:define-variable",
+                                "variables": [
+                                    {
+                                        "description": "Extracts the modified attribute value without surrounding quotes",
+                                        "name": "modifiedValue",
+                                        "transforms": [
+                                            {
+                                                "id": "sp:transform:replace:string",
+                                                "input": {
+                                                    "pattern": "(?s)^.*?\"{{$.loop.loopInput.name}}\"\\s*:\\s*(\"(?:\\\\.|[^\"\\\\])*\"|null).*$",
+                                                    "replacement": "$1"
+                                                }
+                                            },
+                                            {
+                                                "id": "sp:transform:replace:string",
+                                                "input": {
+                                                    "pattern": "^\"(.*)\"$",
+                                                    "replacement": "$1"
+                                                }
+                                            }
+                                        ],
+                                        "variableA": "{{$.loop.context.formData.JSON()}}"
+                                    },
+                                    {
+                                        "description": "Extracts the original attribute value without surrounding quotes",
+                                        "name": "originalValue",
+                                        "transforms": [
+                                            {
+                                                "id": "sp:transform:replace:string",
+                                                "input": {
+                                                    "pattern": "(?is)^.*?\"{{$.loop.loopInput.name}}\"\\s*:\\s*(\"(?:\\\\.|[^\"\\\\])*\"|null).*$",
+                                                    "replacement": "$1"
+                                                }
+                                            },
+                                            {
+                                                "id": "sp:transform:replace:string",
+                                                "input": {
+                                                    "pattern": "^\"(.*)\"$",
+                                                    "replacement": "$1"
+                                                }
+                                            }
+                                        ],
+                                        "variableA": "{{$.loop.context.formInput.JSON()}}"
+                                    }
+                                ]
+                            },
+                            "displayName": "",
+                            "nextStep": "Compare Strings 1",
+                            "type": "Mutation"
+                        },
+                        "Define Variable 1": {
+                            "actionId": "sp:define-variable",
+                            "attributes": {
+                                "id": "sp:define-variable",
+                                "variables": [
+                                    {
+                                        "description": "Generates the JSON Patch operation",
+                                        "name": "patchOperationString",
+                                        "transforms": [
+                                            {
+                                                "id": "sp:transform:replace:string",
+                                                "input": {
+                                                    "pattern": "(?s)^.*?\"({{$.loop.loopInput.name}})\"\\s*:\\s*(\"(?:\\\\.|[^\"\\\\])+\").*$",
+                                                    "replacement": "PATCH:$1|$2"
+                                                }
+                                            },
+                                            {
+                                                "id": "sp:transform:replace:string",
+                                                "input": {
+                                                    "pattern": "(?s)^\\{.*$",
+                                                    "replacement": "SKIP"
+                                                }
+                                            },
+                                            {
+                                                "id": "sp:transform:replace:string",
+                                                "input": {
+                                                    "pattern": "^PATCH:([A-Za-z0-9_]+)\\|(\"(?:\\\\.|[^\"\\\\])+\")$",
+                                                    "replacement": "{\"op\":\"add\",\"path\":\"/attributes/$1\",\"value\":$2}"
+                                                }
+                                            }
+                                        ],
+                                        "variableA": "{{$.loop.context.formData.JSON()}}"
+                                    },
+                                    {
+                                        "description": "Stores the structured JSON Patch operation for the modified account attribute",
+                                        "name": "patchOperationObject",
+                                        "transforms": [],
+                                        "variableA": {
+                                            "op": "add",
+                                            "path": "/attributes/{{$.loop.loopInput.name}}",
+                                            "value.$": "$.defineVariable.modifiedValue"
+                                        }
+                                    }
+                                ]
+                            },
+                            "displayName": "Define Variable (Generate Patch Operation)",
+                            "nextStep": "End Step - Success 2",
+                            "type": "Mutation"
+                        },
+                        "End Step - Success 1": {
+                            "actionId": "sp:operator-success",
+                            "displayName": "End Step - Success (Skip Account SL ID)",
+                            "type": "success"
+                        },
+                        "End Step - Success 2": {
+                            "actionId": "sp:operator-success",
+                            "displayName": "End Step - Success (Process Attribute)",
+                            "type": "success"
+                        },
+                        "End Step - Success 3": {
+                            "actionId": "sp:operator-success",
+                            "displayName": "End Step - Success (Skip  Unchanged Attribute)",
+                            "type": "success"
+                        }
+                    }
+                },
+                "description": "Processes user attribute modifications.",
+                "displayName": "",
+                "nextStep": "Define Variable 2",
+                "type": "action",
+                "versionNumber": 1
+            }
+        }
+    },
+    "owner": {
+        "type": "IDENTITY",
+        "name": "dmedinay"
+    },
+    "trigger": {
+        "type": "EVENT",
+        "attributes": {
+            "filter.$": "$[?(@.workflowId == 'SL-Workflow-ModifyUserViaForm')]",
+            "id": "idn:interactive-process-launched",
+            "integrationId": null
+        }
+    },
+    "name": "SL-Workflow-ModifyUserViaForm",
+    "description": "Workflow to modify existing SL user",
+    "executionCount": 0,
+    "failureCount": 0,
+    "enabled": false
+}

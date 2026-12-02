@@ -1,0 +1,15 @@
+{
+    "name": "emailDomain",
+    "type": "firstValid",
+    "attributes": {
+        "values": [
+            {
+                "type": "static",
+                "attributes": {
+                    "value": "dummy.externos.cajamar.es"
+                }
+            }
+        ]
+    },
+    "internal": false
+}

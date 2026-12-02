@@ -1,0 +1,75 @@
+{
+    "name": "Prueba_rol01",
+    "description": null,
+    "owner": {
+        "type": "IDENTITY",
+        "name": "lmmartinez"
+    },
+    "entitlements": [],
+    "accessProfiles": [],
+    "membership": {
+        "type": "STANDARD",
+        "criteria": {
+            "operation": "OR",
+            "key": null,
+            "values": null,
+            "stringValue": null,
+            "children": [
+                {
+                    "operation": "AND",
+                    "key": null,
+                    "values": null,
+                    "stringValue": null,
+                    "children": [
+                        {
+                            "operation": "EQUALS",
+                            "key": {
+                                "type": "IDENTITY",
+                                "property": "attribute.assignedOffice",
+                                "sourceId": null
+                            },
+                            "values": null,
+                            "stringValue": "03",
+                            "children": null
+                        },
+                        {
+                            "operation": "EQUALS",
+                            "key": {
+                                "type": "IDENTITY",
+                                "property": "attribute.cloudLifecycleState",
+                                "sourceId": null
+                            },
+                            "values": null,
+                            "stringValue": "activo",
+                            "children": null
+                        }
+                    ]
+                }
+            ]
+        },
+        "identities": null
+    },
+    "legacyMembershipInfo": null,
+    "enabled": false,
+    "requestable": false,
+    "accessRequestConfig": {
+        "commentsRequired": null,
+        "denialCommentsRequired": null,
+        "approvalSchemes": [],
+        "reauthorizationRequired": false,
+        "requireEndDate": false,
+        "maxPermittedAccessDuration": null,
+        "formDefinitionId": null
+    },
+    "revocationRequestConfig": {
+        "approvalSchemes": []
+    },
+    "segments": [],
+    "dimensional": false,
+    "dimensionRefs": [],
+    "accessModelMetadata": {
+        "attributes": []
+    },
+    "additionalOwners": [],
+    "privilegeLevel": null
+}

@@ -1,0 +1,12 @@
+{
+    "description": "Group for reviewing policy violations and exceptions",
+    "owner": {
+        "displayName": "Jerry.Bennett",
+        "emailAddress": null,
+        "type": "IDENTITY",
+        "name": "Jerry.Bennett"
+    },
+    "memberCount": 5,
+    "connectionCount": 0,
+    "name": "IT Security"
+}

@@ -1,0 +1,29 @@
+{
+    "name": "Concat lastname + secondLastName de Identidad",
+    "type": "concat",
+    "attributes": {
+        "values": [
+            {
+                "attributes": {
+                    "name": "FirstName"
+                },
+                "type": "identityAttribute"
+            },
+            ".",
+            {
+                "attributes": {
+                    "name": "lastname"
+                },
+                "type": "identityAttribute"
+            },
+            ".",
+            {
+                "attributes": {
+                    "name": "secondlastname"
+                },
+                "type": "identityAttribute"
+            }
+        ]
+    },
+    "internal": false
+}
