@@ -72,8 +72,13 @@ const exportForms = async apiConfig => {
         winston.info(`Exporting Form: ${form.name} (${form.id})`);
         //Update owner to alias for lookup when migrating
         if (form.owner) {
+            /*const owner = await getIdentityById(apiConfig, form.owner.id);
+            form.owner.name = owner.alias;*/
             const owner = await getIdentityById(apiConfig, form.owner.id);
-            form.owner.name = owner.alias;
+
+            if (owner?.alias) {
+                form.owner.name = owner.alias;
+            }
         }
 
         writeConfigFile(FORM, form.name, form);

@@ -47,7 +47,11 @@ const getIdentityById = async (apiConfig, identityId) => {
         });
 
     if (!identityResponse || identityResponse.data.length === 0) {
-        throw new Error(`Could not find identity for id [${identityId}] in tenant: ${apiConfig.basePath}`);
+       //throw new Error(`Could not find identity for id [${identityId}] in tenant: ${apiConfig.basePath}`);
+        winston.warn(
+            `Could not find identity for id [${identityId}] in tenant: ${apiConfig.basePath}`
+        );
+        return null;
     }
 
     return identityResponse.data[0];
@@ -79,7 +83,7 @@ const getGovGroupById = async (apiConfig, govGroupId) => {
 
     const govGroupApi = new GovernanceGroupsApi(apiConfig);
     const govGroupResponse = await govGroupApi
-        .getWorkgroup({
+        .getWorkgroupV1({
             id: govGroupId,
         })
         .catch(error => {

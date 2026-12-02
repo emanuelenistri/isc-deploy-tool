@@ -1,0 +1,1 @@
+export default ["CONNECTOR_RULE:Test Rule", "CONNECTOR_RULE:WebServiceBeforeOperationRule"];

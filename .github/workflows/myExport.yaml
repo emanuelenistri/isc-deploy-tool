@@ -1,0 +1,49 @@
+name: Export ISC
+
+on:
+  workflow_dispatch:
+
+jobs:
+  export:
+    runs-on: ubuntu-latest
+
+    env:
+      BASE_URL: ${{ vars.BASE_URL }}
+      TOKEN_URL: ${{ vars.TOKEN_URL }}
+      CLIENT_ID: ${{ vars.CLIENT_ID }}
+      CLIENT_SECRET: ${{ secrets.CLIENT_SECRET }}
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Checkout ODT
+        uses: actions/checkout@v4
+        with:
+          repository: emanuelenistri/isc-deploy-tool
+          path: odt
+
+      - name: Setup Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: 18
+
+      - name: Prepare ODT
+        run: |
+          cp -R ./odt/src ./src
+          cp ./odt/package.json .
+          cp ./odt/export-config.js .
+
+      - name: Install dependencies
+        run: npm install
+
+      - name: Export from ISC
+        run: npm run export -- --src_env=partner185
+
+      - name: Commit exported files
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add config/
+          git commit -m "Automatic export" || echo "No changes"
+          git push
